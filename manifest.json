@@ -1479,6 +1479,10 @@
     "bytes": 109064,
     "sha256": "4547d3232fee529e440d627a71e3e4bccf4c2b39126442abb8f46f4ce1dea571"
   },
+  "catalog/files/GTA-VI-Card-GUID-Pairings-R01-R23.tsv": {
+    "bytes": 113427,
+    "sha256": "e211609c1a6346d76105cc094c122fe384466f36816356b2db51ad66b1f14464"
+  },
   "catalog/files/GTA-VI-Extra-Card-IDs-Review.tsv": {
     "bytes": 3948,
     "sha256": "2f7955bc0734da5af25429c38aec70a61c1ad3c546f0de6956f67126f3931f2d"
@@ -3220,8 +3224,8 @@
     "sha256": "cb8c945c3b36888ac1ff454e463d82adf7283dc8a8f2e4161c1d35e48f3d7cc5"
   },
   "CHANGELOG.md": {
-    "bytes": 243,
-    "sha256": "5a5812c02fdf5b13bec844b81207514e041f148bd27645884ac5ad6ff55283cc"
+    "bytes": 431,
+    "sha256": "e9c4d0b09ce7ea2ce053ab9a524cc5d81737c6805a370207b2d9a70c02518909"
   },
   "Hashmap.txt": {
     "bytes": 49594935,
@@ -3258,6 +3262,10 @@
   "lookup/files/GTA-VI-Card-GUID-Pairings-R01-R22.tsv": {
     "bytes": 109064,
     "sha256": "4547d3232fee529e440d627a71e3e4bccf4c2b39126442abb8f46f4ce1dea571"
+  },
+  "lookup/files/GTA-VI-Card-GUID-Pairings-R01-R23.tsv": {
+    "bytes": 113427,
+    "sha256": "e211609c1a6346d76105cc094c122fe384466f36816356b2db51ad66b1f14464"
   },
   "lookup/files/GTA-VI-Extra-Card-IDs-Review.tsv": {
     "bytes": 3948,
@@ -3489,7 +3497,7 @@
   },
   "README.md": {
     "bytes": 1400,
-    "sha256": "8115eaf4c9eb4b96f6fac0f90b5fad1ff43202fd991b830750c3004ab6fe5a57"
+    "sha256": "46fbacaf866b33012ae7427c8a1cee7e74a4bf8b7e50a85e41fd44ca12ca60ff"
   },
   "research/card-family-definitions-without-exported-point.js": {
     "bytes": 1254,
