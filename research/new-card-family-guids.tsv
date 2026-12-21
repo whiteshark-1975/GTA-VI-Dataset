@@ -1,0 +1,39 @@
+﻿World GUID	Scenario definition ID	Scenario definition ordinal	World type multiplicity	Local atlas label	Local collectible ID	Local inventory ID	Local prop ID	Local X	Local Y	Local Z	Related known GUIDs sharing type	Related local atlas labels	Source key	Source file hash	Archive-relative path	Ambient-source-types.csv line	Scenario-definitions.csv line
+0x4bb2660fabe2010a	0x69cf7241	7	1										levels.rpf@109c700010	0x8233400cf32d35c0	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tr_wky_02.zmt	41775	1166
+0x287f2cbf98d29f07	0xa1d6729d	16	1										levels.rpf@109ca7f010	0xc752404e56b50403	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw7_19.zmt	49654	1270
+0xe3ebc6124f9b92a7	0x697c50be	28	1										levels.rpf@109c6c6010	0x6b3a318320a74cdf	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tr_sby_01.zmt	41516	1165
+0xd3ecc14de3bb0051	0xf1f0c3a7	31	1										levels.rpf@109bce8010	0x374efbe4251891bc	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_nb_23.zmt	24894	1423
+0x415a3fb45c7a0b98	0x49f6afd7	35	1										levels.rpf@109c829010	0x30ef5e32f7d5d2f1	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw2_08.zmt	44773	1103
+0x8a5ef97b34e09b57	0xa0854715	42	1										levels.rpf@109c8b4010	0xc933ad87922aaf77	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw3_08.zmt	45969	1266
+0x276510156c1df4b3	0x7807aba6	43	1										levels.rpf@109c197010	0xd61435d8e7fbb23a	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_sb_23.zmt	32798	1192
+0x0c3df45d499fc5f4	0x2fcac28b	49	2								0x0e6c393d7b096e0a	Victor Maravilla (Standard) · Los Santos Corkers card	levels.rpf@109c89b010	0x98441d77b68aa44d	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw3_05.zmt	45729	1048
+0xe5673bb94f756ed7	0xae916429	53	1										levels.rpf@109c829010	0x30ef5e32f7d5d2f1	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw2_08.zmt	44808	1299
+0x90f340ea155a822b	0xa2102dd6	59	1										levels.rpf@109c5ae010	0x41382542d0c2ea8f	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_ss_72.zmt	40379	1271
+0x9afb6f49b2924113	0xda83a87a	72	2								0xddff95f1697f9a65	Bryson Powers (Standard) · Vice City Narcos card	levels.rpf@109bcab010	0xb46e27663be99380	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_nb_16.zmt	24483	1380
+0x277a063e8f32125e	0x14b7b59f	81	1										levels.rpf@109c880010	0x2844392909e990e4	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw2_23.zmt	45512	997
+0x6eca3cd12693c34b	0xfbcddb74	121	1										levels.rpf@69c510010	0xe3a7a16bac5618c7	levels.rpf/levels/americas/map/environment/island_01/ma_marsh/tw7/tw7_metadata.rpf/tw7_11_hd_14_40_60.zmap	86236	1437
+0x06fd0f2f50565073	0xd2ff8543	127	1										levels.rpf@6596a4010	0x4099e1bb8a1de122	levels.rpf/levels/americas/map/environment/island_01/ma_marsh/tw2/tw2_metadata.rpf/4099e1bb8a1de122.zmap	84069	1361
+0xf9281cbbecfc7cfe	0xdc6f7119	143	1										levels.rpf@109c5ba010	0xb931c6e646b7b159	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tr_abi_01.zmt	40499	1386
+0x24ed9e241e8959e6	0x0a0fd47d	157	1										levels.rpf@109b92c010	0x5c7b0280bf2667a1	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_ma_mar_03c.zmt	19372	980
+0x5e4ade9a83e838ab	0x5e372b8b	175	1										levels.rpf@65995f010	0xdf3fc9709394ad1a	levels.rpf/levels/americas/map/environment/island_01/ma_marsh/tw2/tw2_metadata.rpf/df3fc9709394ad1a.zmap	84230	1142
+0x2a87ec3f3c31b97c	0x91bccd02	191	1										levels.rpf@109ca5a010	0xc322210116f8a124	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw7_11.zmt	49331	1246
+0x8d8a2d09e4e46c13	0x14094023	202	1										levels.rpf@109b8f4010	0x8b4d4e40a2c131c1	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_ma_mar_02c.zmt	19081	995
+0xa0f7b424fd677354	0x360c7bcd	204	1										levels.rpf@6f83f5010	0x09a05539b3964363	levels.rpf/levels/americas/map/environment/island_01/tr_tropics/tr_abi/tr_abi_metadata.rpf/tr_abi_02_hd_15_47_60.zmap	88331	1062
+0x0f5f24903fb2347d	0x150b634f	222	1										levels.rpf@109c2e9010	0x9646275bcedf7507	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_sb_42.zmt	34417	999
+0xd0e7d36c1d16b0ad	0x6a4cbd0c	234	1										levels.rpf@109ba9c010	0x5e81599480d59933	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_ma_sfm_15.zmt	21336	1167
+0x0ceba9020bcce902	0xe1e0a584	259	2								0x5b7788d36c067352	Chastity (Standard) · America's Next Top Hooker card	levels.rpf@109bedf010	0x924fd9314fc90370	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_nm_03.zmt	27948	1397
+0xcb0b606d73bb5f3f	0xdf721045	260	2								0x8667a7958ce836ea	Crystal (Standard) · America's Next Top Hooker card	levels.rpf@109c7ca010	0xcff1f540f57397b9	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw10_10b.zmt	43849	1388
+0x8444379315d31088	0x5853c473	301	1										levels.rpf@109c6eb010	0xddf4c5c838602506	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tr_wky_01.zmt	41665	1132
+0xd2c8e7da35c2b2cb	0x4e10daa9	341	1										levels.rpf@109c385010	0x6b073b91b34b138f	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_sea_tr_04.zmt	35372	1111
+0x5e6c874aa676592d	0xf4934249	349	1										levels.rpf@109c6eb010	0xddf4c5c838602506	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tr_wky_01.zmt	41728	1429
+0xb91085ec456c02c5	0x17db4c3b	385	1										levels.rpf@72a697010	0xac5e944530a3543c	levels.rpf/levels/americas/map/environment/island_01/tr_tropics/tr_psb/tr_psb_metadata.rpf/ac5e944530a3543c.zmap	90219	1005
+0xe95d3b69d3d02828	0xa45cefe2	397	1										levels.rpf@69c9ce010	0xf568c60193f505a3	levels.rpf/levels/americas/map/environment/island_01/ma_marsh/tw7/tw7_metadata.rpf/f568c60193f505a3.zmap	86493	1276
+0x7d39776ade3ebdfa	0x89c5e274	411	2								0x5c681a94d1135fa6	Right Wing (Red) · Right Wing: America's Hero card	levels.rpf@5ede4c010	0x0f7e7474cba338e4	levels.rpf/levels/americas/map/environment/island_01/ma_marsh/ma_mar/ma_mar_metadata.rpf/0f7e7474cba338e4.zmap	82853	1223
+0xeed21569e29de74e	0x97ddf1dd	429	1										levels.rpf@73b8db010	0xb8b06593591646af	levels.rpf/levels/americas/map/environment/island_01/tr_tropics/tr_wky/tr_wky_metadata.rpf/b8b06593591646af.zmap	90372	1253
+0x3330d83fdca62da3	0x87a02dd2	451	1										levels.rpf@109baa2010	0x2069232e3b9475ed	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_ma_sps_01.zmt	21429	1219
+0x6d16e7923e4bebab	0xfe42e718	452	1										levels.rpf@109c6c6010	0x6b3a318320a74cdf	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tr_sby_01.zmt	41594	1442
+0xacbaece18a7c62d3	0xe51074a6	456	1										levels.rpf@109c84d010	0x388a0b7d39169691	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw2_15.zmt	45176	1400
+0x25bb741f6934c91c	0x3ba205f4	468	2								0x3906f138b2b106ea	Funny Bones (Light Blue) · Ed Comics Universe card	levels.rpf@109b7dc010	0xb3db54da5038fc1c	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_lo_spl_04.zmt	17510	1078
+0xe373665fcaba92b9	0x345b3b3c	471	1										levels.rpf@109c700010	0x8233400cf32d35c0	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tr_wky_02.zmt	41757	1058
+0x62c26c5014f23c06	0xb004fec0	474	1										levels.rpf@3dd387010	0x9ffced9f1291e19d	levels.rpf/levels/americas/map/environment/island_01/city/suburbs_north/sn_metadata.rpf/sn_19_hd_8_47_67.zmap	72601	1303
+0xbfc8ec0d32e2428a	0x98fdcdee	475	1										levels.rpf@109c846010	0x3e2447995962e6fb	levels.rpf/levels/americas/scenario/scenarioregions.rpf/spr_tw2_14.zmt	45087	1257

@@ -1,0 +1,10 @@
+﻿Area	Baseline	Gain	Limit
+Card world points	436 known	38 additional GUIDs • 474 total	No new verified pickups
+Card identity	312 previous links	152 candidate locations • 10 remain unnamed	Retest on a separate save
+Garage	96,197 candidates	6,420 model and slot matches • 306 models	Catalog links only
+Liveries	Within those 6,420	2,924 parts with 9,020 option records	Check conditions and layout
+Weapon presets	85 spec IDs in parts catalog	62 specs • 725 presets • 8,465 rows	Separate from inventory slots
+Wardrobe	2,117 unknown IDs across library	387 IDs linked to 125 drawables	No guaranteed wearable combination
+Mission records	137 source records	17 optional layouts • 12 internal names	No stage or branch writes
+Stats	393 external screen labels	393 match existing combinations	No additional counters
+Audit	400 tables	359 external tables screened	Matches need context

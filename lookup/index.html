@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Browse and download GTA VI reference datasets maintained by Whiteshark.">
+  <title>GTA VI Dataset Library · Whiteshark</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-label="Whiteshark dataset library home"><span aria-hidden="true">VI</span> WHITESHARK</a>
+      <a class="utility" href="https://borderlands.be/string-search.html">String search <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <h1>GTA VI Dataset Library</h1>
+      <p>Search, inspect, and download the reference tables.</p>
+    </div>
+    <div class="workspace">
+      <aside class="catalog" aria-label="Dataset catalog">
+        <h2>Datasets</h2>
+        <p id="catalog-status" role="status">Loading catalog…</p>
+        <nav id="catalog" aria-label="Datasets by group"></nav>
+      </aside>
+      <section class="dataset" aria-labelledby="table-title" aria-busy="true">
+        <div class="dataset-heading">
+          <div>
+            <p class="group" id="table-group" hidden></p>
+            <h2 id="table-title">Dataset viewer</h2>
+            <p class="description" id="description" hidden></p>
+          </div>
+          <div class="links" id="dataset-links" hidden>
+            <a id="raw" class="button" download hidden>Download raw data</a>
+            <a id="source" class="utility" target="_blank" rel="noopener noreferrer" hidden>Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="controls" id="controls" hidden>
+          <label for="filter">Filter rows</label>
+          <input type="search" id="filter" placeholder="Search any column" autocomplete="off" spellcheck="false">
+          <p id="range" role="status"></p>
+        </div>
+        <p class="message" id="message" role="status">Loading datasets…</p>
+        <div class="table-wrap" id="table-wrap" role="region" aria-label="Dataset rows" tabindex="0" hidden>
+          <table><thead id="columns"></thead><tbody id="rows"></tbody></table>
+        </div>
+        <nav class="pager" id="pager" aria-label="Table pages" hidden>
+          <button type="button" id="prev">← Previous</button>
+          <label for="page">Page
+            <input id="page" type="number" inputmode="numeric" min="1" value="1">
+          </label>
+          <span id="page-total"></span>
+          <button type="button" id="next">Next →</button>
+        </nav>
+      </section>
+    </div>
+  </main>
+  <footer class="shell">
+    <div class="credits">
+      <p>Whiteshark · Kerosene · NotHGM · ItsMK1 / Florinida · KLVS &amp; Z-ROX · SixNG / holdmysocks · Puyodead1</p>
+      <a href="credits.txt">Full credits</a>
+      <a href="https://github.com/ItsMK1/florinida-research-library/releases/download/v2026.12.15.62/florinida-research-library-v2026.12.15.62.zip">Download the complete Florinida library</a>
+    </div>
+  </footer>
+</body>
+</html>

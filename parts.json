@@ -1,0 +1,27 @@
+{
+  "catalog/sources/ItsMK1.zip": {
+    "sha256": "09592304f07a4b0323eb704d9f70df25398cf7216f50ddd24748804dbba7c271",
+    "parts": [
+      "parts/ItsMK1.zip.000",
+      "parts/ItsMK1.zip.001",
+      "parts/ItsMK1.zip.002",
+      "parts/ItsMK1.zip.003"
+    ]
+  },
+  "catalog/tables/puyodead1-129.js": {
+    "sha256": "aeeaeecb8c32aed6b6c7a32c5523c70d8981ea16213d82cb9a8fbb7e2ffe7bb8",
+    "parts": [
+      "parts/puyodead1-129.js.000",
+      "parts/puyodead1-129.js.001"
+    ]
+  },
+  "catalog/tables/puyodead1-133.js": {
+    "sha256": "e21facb187eb5401a35a0348b0c7528df19b788f17e74c22b083aede4ae57a88",
+    "parts": [
+      "parts/puyodead1-133.js.000",
+      "parts/puyodead1-133.js.001",
+      "parts/puyodead1-133.js.002",
+      "parts/puyodead1-133.js.003"
+    ]
+  }
+}

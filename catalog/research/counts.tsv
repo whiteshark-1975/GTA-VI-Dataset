@@ -1,0 +1,77 @@
+﻿Scope	Metric	Count
+All pairs	Rows	128853
+All pairs	Rows with a label	112903
+All pairs	Exact editor mod matches	15958
+All pairs	Exact library mod matches	15564
+All pairs	Exact stock/recipe-only matches	16698
+All pairs	No exact local model association	96197
+All pairs	Label: No source label	15950
+All pairs	Label: New to garage labels	98672
+All pairs	Label: Different	2639
+All pairs	Label: Same	11592
+Tyres	Rows	3993
+Tyres	No exact local model association	3201
+Tyres	Exact editor mod matches	1
+Tyres	New to garage labels	3967
+Tyres	No source label	25
+Tyres	Tyres	46
+Tyres	Tyres without exact local model association	29
+Tyres	Same	1
+Glass and tint	Rows	2735
+Glass and tint	No exact local model association	1986
+Glass and tint	Exact editor mod matches	30
+Glass and tint	New to garage labels	2656
+Glass and tint	Same	30
+Glass and tint	No source label	49
+Glass and tint	Glass and tint	26
+Glass and tint	Glass and tint without exact local model association	10
+Glass trim and decals	Rows	555
+Glass trim and decals	No exact local model association	538
+Glass trim and decals	Exact editor mod matches	0
+Glass trim and decals	No source label	309
+Glass trim and decals	New to garage labels	246
+Glass trim and decals	Glass trim and decals	5
+Glass trim and decals	Glass trim and decals without exact local model association	5
+Tyre lettering	Rows	258
+Tyre lettering	No exact local model association	46
+Tyre lettering	Exact editor mod matches	211
+Tyre lettering	New to garage labels	47
+Tyre lettering	Same	211
+Tyre lettering	Tyre lettering	4
+Tyre lettering	Tyre lettering without exact local model association	0
+gauntlet4	Rows	708
+gauntlet4	No exact local model association	439
+gauntlet4	Exact editor mod matches	97
+gauntlet4	New to garage labels	552
+gauntlet4	Different	14
+gauntlet4	No source label	68
+gauntlet4	Same	74
+gauntlet4	Tyres	32
+gauntlet4	Tyres without exact local model association	23
+gauntlet4	Glass and tint	19
+gauntlet4	Glass and tint without exact local model association	10
+gauntlet4	Tyre lettering	3
+gauntlet4	Tyre lettering without exact local model association	0
+gauntlet4	Glass trim and decals	1
+gauntlet4	Glass trim and decals without exact local model association	1
+gauntlet5	Rows	459
+gauntlet5	No exact local model association	220
+gauntlet5	Exact editor mod matches	93
+gauntlet5	No source label	71
+gauntlet5	Same	73
+gauntlet5	New to garage labels	296
+gauntlet5	Different	19
+gauntlet5	Glass trim and decals	4
+gauntlet5	Glass trim and decals without exact local model association	4
+gauntlet5	Tyres	14
+gauntlet5	Tyres without exact local model association	6
+gauntlet5	Glass and tint	7
+gauntlet5	Glass and tint without exact local model association	0
+gauntlet5	Tyre lettering	1
+gauntlet5	Tyre lettering without exact local model association	0
+Output	Model/part gains	115108
+Output	Focused rows	8627
+Output	Global label rows	16644
+Output	Slot definitions	196
+Output	Kit rows	365
+Output	Kit/preset rows after expansion	3378

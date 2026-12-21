@@ -1,0 +1,394 @@
+﻿Base	Qualifier	Owner	Screen	Base name	Qualifier name	Owner name	Library sections
+0213173c	125b4637	5b5eeffe	SHOTS FIRED	numused	ammo	story000	stats
+0213173c	12e74b83	25350e5c	ZOMBIX TAKEN (Jason)	numused	zombix	charjason	stats
+0213173c	12e74b83	5b5eeffe	ZOMBIX TAKEN	numused	zombix	story000	stats
+0213173c	12e74b83	b3634b85	ZOMBIX TAKEN (Lucia)	numused	zombix	charlucia	stats
+0213173c	35884494	5b5eeffe	CIGARETTES SMOKED	numused	cigarettes	story000	stats
+0213173c	57bdaca7	5b5eeffe	VAPES USED	numused	vape	story000	stats
+0213173c	cf7bbf34	5b5eeffe	CIGARS SMOKED	numused	cigars	story000	stats
+0213173c	d93d54af	5b5eeffe	WEED SMOKED	numused	weed	story000	stats
+0213173c	dc517de9	5b5eeffe	ADRENALINE TAKEN	numused	adrenaline	story000	stats
+051410db	612920b7	5b5eeffe	FISHING: LARGEST FISH CAUGHT	biggestcaughtid	fish	story000	animals
+055577d5	9858a1a4	5b5eeffe	IMPOUNDED STASH BAG VALUE RECOVERED	lifetimemoneyrecovered	stashbag	story000	stats
+06907d0c	00000000	5b5eeffe	VAULTS HIT	robbedvaultsunique		story000	robberies
+0a5c48b6	00000000	25350e5c	GYM EXERCISES COMPLETED (Jason)	numworkoutscompleted		charjason	activities
+0a5c48b6	00000000	5b5eeffe	GYM EXERCISES COMPLETED	numworkoutscompleted		story000	activities
+0a5c48b6	00000000	b3634b85	GYM EXERCISES COMPLETED (Lucia)	numworkoutscompleted		charlucia	activities
+17ae107f	72e6ef74	5b5eeffe	ARMOR EQUIPPED	numtimesused	armor	story000	inventory
+17ae107f	7505ef42	5b5eeffe	MASKS EQUIPPED	numtimesused	masks	story000	inventory
+18a68431	80b814c4	5b5eeffe	COP VEHICLES STOLEN	stolen	copveh	story000	stats
+18a68431	dd245b9c	25350e5c	VEHICLES STOLEN (Jason)	stolen	vehicle	charjason	stats
+18a68431	dd245b9c	b3634b85	VEHICLES STOLEN (Lucia)	stolen	vehicle	charlucia	stats
+1ac5ed92	37a41bb6	5b5eeffe	LOST ON DEATH	lifetimemoneylost	wasted	story000	money
+1ac5ed92	3eb4e114	5b5eeffe	TOTAL BUCKME FUNDS LOST	lifetimemoneylost	buckme	story000	money
+1ac5ed92	91f9a755	5b5eeffe	LOST ON ARREST	lifetimemoneylost	busted	story000	money
+1ac5ed92	9858a1a4	25350e5c	STASH BAG VALUE LOST (Jason)	lifetimemoneylost	stashbag	charjason	money
+1ac5ed92	9858a1a4	5b5eeffe	IMPOUNDED STASH BAG VALUE LOST	lifetimemoneylost	stashbag	story000	money
+1ac5ed92	9858a1a4	b3634b85	STASH BAG VALUE LOST (Lucia)	lifetimemoneylost	stashbag	charlucia	money
+1ac5ed92	a20abac2	5b5eeffe	TOTAL POCKET CASH LOST	lifetimemoneylost	pocket	story000	money
+2494118a	00000000	5b5eeffe	OPTIONAL TASKS COMPLETED	sidetaskscompleted		story000	stats
+24f4b38d	4cea18f5	5b5eeffe	VEHICLES STOLEN BY BREAKING IN	stolenvehiclesbymethod	smashedwindow	story000	stats
+24f4b38d	6a41b3e8	5b5eeffe	KEYS CLONED	stolenvehiclesbymethod	clonekey	story000	stats
+24f4b38d	c2fd74e5	5b5eeffe	VEHICLES STOLEN WITH SLIM JIM	stolenvehiclesbymethod	slimjim	story000	stats
+294bde17	00000000	5b5eeffe	CASH REGISTERS ROBBED	robbedtills		story000	robberies
+2984a514	5d32a699	5b5eeffe	HIT 'N' RUN VC: RACES WON	raceswon	vcgroup	story000	racing
+2a038a8b	dd245b9c	5b5eeffe	VEHICLES HOTWIRED	hotwired	vehicle	story000	stats
+2b5d6907	ed8353cd	5b5eeffe	BINOCULARS: TIME USED	timeused	binoculars	story000	inventory
+2bacc26b	29e48687	5b5eeffe	BASEBALL BAT: TIME EQUIPPED	heldduration	weaponspec_melee_bat_default	story000	guns
+2bacc26b	82ace2d4	5b5eeffe	FLASH GRENADE: TIME EQUIPPED	heldduration	weaponspec_thrown_flashbang_default	story000	guns
+2becc89c	00000000	5b5eeffe	GYM MEMBERSHIPS PURCHASED	gymmembershipowned		story000	activities
+2ca26a52	198530f1	5b5eeffe	PLANES STOLEN	stolenvehicletype	plane	story000	stats
+2ca26a52	41f5c8c8	5b5eeffe	ATVS STOLEN	stolenvehicletype	quadbike	story000	stats
+2ca26a52	6910f770	5b5eeffe	WATERCRAFT STOLEN	stolenvehicletype	boat	story000	stats
+2ca26a52	69697274	5b5eeffe	CARS STOLEN	stolenvehicletype	car	story000	stats
+2ca26a52	9b943939	5b5eeffe	BICYCLES STOLEN	stolenvehicletype	bicycle	story000	stats
+2ca26a52	d3f50e77	5b5eeffe	HELICOPTERS STOLEN	stolenvehicletype	heli	story000	stats
+2ca26a52	e77840dc	5b5eeffe	MOTORCYCLES STOLEN	stolenvehicletype	bike	story000	stats
+2e2b4701	3a0eb4fd	5b5eeffe	BRET VOGEL: ANIMALS SOLD	huntinganimalssold	animal	story000	animals
+348d8fa4	08dcb100	5b5eeffe	TAXIS TAKEN	numpurchased	taxis	story000	money
+348d8fa4	1a10b2a1	5b5eeffe	PUBLIC TRANSPORT TAKEN	numpurchased	transport	story000	money
+348d8fa4	2c71251f	5b5eeffe	VEHICLES RENTED	numpurchased	rentals	story000	money
+348d8fa4	57c2e5f7	5b5eeffe	RYDEME TRIPS	numpurchased	rydeme	story000	money
+348d8fa4	b6bbefd4	5b5eeffe	VEHICLES RECHARGED	numpurchased	vehiclerecharge	story000	money
+348d8fa4	eef65fe1	5b5eeffe	TOTAL VEHICLES REGISTERED	numpurchased	vehicleregistration	story000	money
+348d8fa4	f29e8ad2	5b5eeffe	VEHICLES REFUELED	numpurchased	vehiclerefuel	story000	money
+3568f5fe	00000000	5b5eeffe	SHOOTING RANGE GOLD MEDALS	shootingrangegoldmedals		story000	ranges
+358351b9	003bdf3c	5b5eeffe	ALCOHOLIC DRINKS CONSUMED	numconsumed	alcoholicdrink	story000	stats
+358351b9	543652ce	5b5eeffe	DRINKS CONSUMED	numconsumed	drink	story000	stats
+358351b9	a34b1939	5b5eeffe	FOOD EATEN	numconsumed	food	story000	stats
+39e665be	7f850cc4	5b5eeffe	KINGFISHERS: ENCOUNTERS	uniqueencounters	kingfishers	story000	gangs
+3cc7fbb1	19c84ad5	5b5eeffe	CONVENIENCE STORES: TOTAL ROBBERIES	robbed	conveniencestorerobberylocations	story000	robberies
+3cc7fbb1	61cf93d6	25350e5c	CLEAN ROBBERIES (Jason)	robbed	clean	charjason	robberies
+3cc7fbb1	61cf93d6	5b5eeffe	CLEAN ROBBERIES COMMITTED	robbed	clean	story000	robberies
+3cc7fbb1	61cf93d6	b3634b85	CLEAN ROBBERIES (Lucia)	robbed	clean	charlucia	robberies
+3cc7fbb1	dbe4bf79	25350e5c	ROBBERIES COMMITTED (Jason)	robbed	shop	charjason	robberies
+3cc7fbb1	dbe4bf79	a305bf01	ROBBERIES TOGETHER	robbed	shop	withpartner	robberies
+3cc7fbb1	dbe4bf79	b3634b85	ROBBERIES COMMITTED (Lucia)	robbed	shop	charlucia	robberies
+41f14d28	57682bab	5b5eeffe	BASKETBALL HOOPS	hoopscored	basketballhoopalllocations	story000	activities
+42cf676b	00000000	25350e5c	TIME IN COMBAT (Jason)	timeincombat		charjason	stats
+42cf676b	00000000	b3634b85	TIME IN COMBAT (Lucia)	timeincombat		charlucia	stats
+44c9b543	0a1a8fe7	5b5eeffe	STUNTS COMPLETED	uniquestuntscompleted	totalstunts	story000	stunts
+44c9b543	3cd8dd9f	5b5eeffe	STUNT JUMPS: COMPLETED	uniquestuntscompleted	stuntjumps	story000	stunts
+4771a1ee	e067fc5a	5b5eeffe	TIME SPENT WITH A 6-STAR WANTED LEVEL	timeinwantedlevel	level6	story000	stats
+4c54d4c8	00000000	5b5eeffe	TIME SPENT IN HEAT AREAS	lifetimeheatareaduration		story000	stats
+4e653980	5d32a699	5b5eeffe	HIT 'N' RUN VC: RACES LOST	raceslost	vcgroup	story000	racing
+53f5b035	00000000	25350e5c	STATS BUFFED (Jason)	buffs		charjason	stats
+53f5b035	00000000	b3634b85	STATS BUFFED (Lucia)	buffs		charlucia	stats
+53f5b035	650f93d8	5b5eeffe	STAMINA BUFFS	buffs	stamina	story000	stats
+53f5b035	d94afe36	5b5eeffe	HEALTH BUFFS	buffs	health	story000	stats
+53f5b035	e391e9e5	5b5eeffe	FOCUS BUFFS	buffs	focus	story000	stats
+5534050d	001db47a	5b5eeffe	WATERCRAFT DESTROYED	destroyed	watercraft	story000	stats
+5534050d	1d793667	5b5eeffe	CCTV FOOTAGE DESTROYED	destroyed	cctv	story000	stats
+5534050d	4538c3b2	5b5eeffe	AIRCRAFT DESTROYED	destroyed	aircraft	story000	stats
+5534050d	8b00064c	5b5eeffe	LAND VEHICLES DESTROYED	destroyed	landcraft	story000	stats
+555be214	00000000	5b5eeffe	SAFES ROBBED	robbedsafes		story000	robberies
+58418031	00000000	5b5eeffe	VEHICLES IMPOUNDED	vehiclesimpounded		story000	stats
+5ebb4b3c	00000000	5b5eeffe	VEHICLES RESPRAYED AT PAY 'N' SPRAYS	paynsprayed		story000	vehicles
+5ed90554	336165a1	a305bf01	GANG OPERATIONS HIT TOGETHER	successfulhits	allgangs	withpartner	gangs
+60d17e5d	0655c839	25350e5c	2-STAR WANTED LEVELS EVADED (Jason)	evadedwantedlevel	level2	charjason	stats
+60d17e5d	0655c839	5b5eeffe	2-STAR WANTED LEVELS EVADED	evadedwantedlevel	level2	story000	stats
+60d17e5d	0655c839	b3634b85	2-STAR WANTED LEVELS EVADED (Lucia)	evadedwantedlevel	level2	charlucia	stats
+60d17e5d	66a188cf	25350e5c	5-STAR WANTED LEVELS EVADED (Jason)	evadedwantedlevel	level5	charjason	stats
+60d17e5d	66a188cf	5b5eeffe	5-STAR WANTED LEVELS EVADED	evadedwantedlevel	level5	story000	stats
+60d17e5d	66a188cf	b3634b85	5-STAR WANTED LEVELS EVADED (Lucia)	evadedwantedlevel	level5	charlucia	stats
+60d17e5d	7e12b7b1	25350e5c	4-STAR WANTED LEVELS EVADED (Jason)	evadedwantedlevel	level4	charjason	stats
+60d17e5d	7e12b7b1	5b5eeffe	4-STAR WANTED LEVELS EVADED	evadedwantedlevel	level4	story000	stats
+60d17e5d	7e12b7b1	b3634b85	4-STAR WANTED LEVELS EVADED (Lucia)	evadedwantedlevel	level4	charlucia	stats
+60d17e5d	b87eac8c	25350e5c	3-STAR WANTED LEVELS EVADED (Jason)	evadedwantedlevel	level3	charjason	stats
+60d17e5d	b87eac8c	5b5eeffe	3-STAR WANTED LEVELS EVADED	evadedwantedlevel	level3	story000	stats
+60d17e5d	b87eac8c	b3634b85	3-STAR WANTED LEVELS EVADED (Lucia)	evadedwantedlevel	level3	charlucia	stats
+60d17e5d	d52465d7	25350e5c	1-STAR WANTED LEVELS EVADED (Jason)	evadedwantedlevel	level1	charjason	stats
+60d17e5d	d52465d7	5b5eeffe	1-STAR WANTED LEVELS EVADED	evadedwantedlevel	level1	story000	stats
+60d17e5d	d52465d7	b3634b85	1-STAR WANTED LEVELS EVADED (Lucia)	evadedwantedlevel	level1	charlucia	stats
+60d17e5d	df3407b5	5b5eeffe	WANTED STARS LOST	evadedwantedlevel	any	story000	stats
+6464101c	00000000	5b5eeffe	HEAT AREAS CLEARED	heatcleared		story000	stats
+647a7788	5d32a699	5b5eeffe	HIT 'N' RUN VC: CASH WON	cashwon	vcgroup	story000	racing
+66c83505	336165a1	5b5eeffe	GANG OPERATIONS CLEARED	ganglocationscleared	allgangs	story000	stats
+66c83505	7f850cc4	5b5eeffe	KINGFISHERS: OPERATIONS CLEARED	ganglocationscleared	kingfishers	story000	gangs
+692ff164	612920b7	5b5eeffe	FISHING: FISH LOST	totallost	fish	story000	animals
+6a2101ee	151fa137	25350e5c	CARDIO LEVELED UP (Jason)	numlevelups	cardio	charjason	characters
+6a2101ee	151fa137	b3634b85	CARDIO LEVELED UP (Lucia)	numlevelups	cardio	charlucia	characters
+6a2101ee	9c0e774c	25350e5c	TIMES WEIGHT GAINED (Jason)	numlevelups	weight	charjason	characters
+6a2101ee	9c0e774c	b3634b85	TIMES WEIGHT GAINED (Lucia)	numlevelups	weight	charlucia	characters
+6a2101ee	ba36579a	25350e5c	STRENGTH LEVELED UP (Jason)	numlevelups	muscle	charjason	characters
+6a2101ee	ba36579a	b3634b85	STRENGTH LEVELED UP (Lucia)	numlevelups	muscle	charlucia	characters
+6a2101ee	e391e9e5	25350e5c	FOCUS LEVELED UP (Jason)	numlevelups	focus	charjason	characters
+6a2101ee	e391e9e5	b3634b85	FOCUS LEVELED UP (Lucia)	numlevelups	focus	charlucia	characters
+6b8c17a2	612920b7	5b5eeffe	FISHING: SPECIES CAUGHT	uniquecaught	fish	story000	animals
+6df10691	5d32a699	5b5eeffe	HIT 'N' RUN VC: UNIQUE RACES ENTERED	uniqueracesplayed	vcgroup	story000	racing
+725ce4e1	3cd8dd9f	5b5eeffe	STUNT JUMPS: DISCOVERED	numfound	stuntjumps	story000	stunts
+75e82aea	00000000	25350e5c	SOLO MEDITATIONS (Jason)	totalmeditations		charjason	stats
+75e82aea	00000000	5b5eeffe	MEDITATIONS	totalmeditations		story000	stats
+75e82aea	00000000	b3634b85	SOLO MEDITATIONS (Lucia)	totalmeditations		charlucia	stats
+793dfa4a	5d32a699	5b5eeffe	HIT 'N' RUN VC: TOTAL RACES ENTERED	racesplayed	vcgroup	story000	racing
+79f58149	00000000	5b5eeffe	LOCKBOXES ROBBED	robbedlockboxes		story000	robberies
+7afe7032	2b12592f	5b5eeffe	BASE MODEL VEHICLES	studied		story000	stats
+7afe7032	75fa4d0c	5b5eeffe	ANIMALS	studied	animals	story000	stats
+802e8e07	19c84ad5	5b5eeffe	CONVENIENCE STORES: CASH STOLEN	robbedcashvalue	conveniencestorerobberylocations	story000	robberies
+84c98ecb	00000000	5b5eeffe	OWNED VEHICLES DESTROYED	owneddestroyed		story000	vehicles
+85209c63	03db1ca3	5b5eeffe	SMASH 'N' GRABS FULLY COMPLETED		smashngrabsrobbery	story000	robberies
+85209c63	19c84ad5	5b5eeffe	CONVENIENCE STORES: LOCATIONS FULLY HIT		conveniencestorerobberylocations	story000	robberies
+85209c63	394a10cc	5b5eeffe	PAYDAY LOAN JOBS FULLY COMPLETED		paydayloanrobbery	story000	robberies
+85209c63	9fd5c77f	5b5eeffe	STICK UPS FULLY COMPLETED		holdupsrobbery	story000	robberies
+85209c63	ff8e60ab	5b5eeffe	BANK JOBS FULLY COMPLETED		bankrobbery	story000	robberies
+85715126	612920b7	5b5eeffe	FISHING: FISH CAUGHT	totalcaught	fish	story000	stats
+85715126	61747f94	5b5eeffe	ATLANTIC SPANISH MACKEREL: TOTAL CAUGHT	totalcaught	discoverable_name_mackerel_atlanticspanish	story000	animals
+87217f52	c06bbbd7	25350e5c	CRIMES REPORTED (Jason)		totalreported	charjason	stats
+87217f52	c06bbbd7	5b5eeffe	CRIMES REPORTED		totalreported	story000	stats
+87217f52	c06bbbd7	b3634b85	CRIMES REPORTED (Lucia)		totalreported	charlucia	stats
+875b5e28	001db47a	25350e5c	WATERCRAFT (Jason)	favoriteid	watercraft	charjason	stats
+875b5e28	001db47a	5b5eeffe	WATERCRAFT	favoriteid	watercraft	story000	stats
+875b5e28	001db47a	b3634b85	WATERCRAFT (Lucia)	favoriteid	watercraft	charlucia	stats
+875b5e28	003bdf3c	25350e5c	ALCOHOLIC DRINK (Jason)	favoriteid	alcoholicdrink	charjason	stats
+875b5e28	003bdf3c	5b5eeffe	ALCOHOLIC DRINK	favoriteid	alcoholicdrink	story000	stats
+875b5e28	003bdf3c	b3634b85	ALCOHOLIC DRINK (Lucia)	favoriteid	alcoholicdrink	charlucia	stats
+875b5e28	16544603	5b5eeffe	FAST FOOD, CAFES & TAKEOUT	favoriteid	cafe	story000	stats
+875b5e28	2edf4afc	5b5eeffe	AMMU-NATION	favoriteid	gunshop	story000	stats
+875b5e28	3ce8b04e	5b5eeffe	CLOTHING STORE	favoriteid	clothingshop	story000	stats
+875b5e28	4538c3b2	25350e5c	AIRCRAFT (Jason)	favoriteid	aircraft	charjason	stats
+875b5e28	4538c3b2	5b5eeffe	AIRCRAFT	favoriteid	aircraft	story000	stats
+875b5e28	4538c3b2	b3634b85	AIRCRAFT (Lucia)	favoriteid	aircraft	charlucia	stats
+875b5e28	45ee0036	25350e5c	EXERCISE (Jason)	favoriteid	exercise	charjason	stats
+875b5e28	45ee0036	5b5eeffe	EXERCISE	favoriteid	exercise	story000	stats
+875b5e28	45ee0036	b3634b85	EXERCISE (Lucia)	favoriteid	exercise	charlucia	stats
+875b5e28	540d4f03	5b5eeffe	TATTOO PARLOR	favoriteid	tattooshop	story000	stats
+875b5e28	543652ce	25350e5c	DRINK (Jason)	favoriteid	drink	charjason	stats
+875b5e28	543652ce	5b5eeffe	DRINK	favoriteid	drink	story000	stats
+875b5e28	543652ce	b3634b85	DRINK (Lucia)	favoriteid	drink	charlucia	stats
+875b5e28	5c8bc9a8	5b5eeffe	MOD SHOP	favoriteid	modshop	story000	stats
+875b5e28	6cd8740f	5b5eeffe	HAIRSTYLIST	favoriteid	hairshop	story000	stats
+875b5e28	80409109	5b5eeffe	BAR	favoriteid	bar	story000	stats
+875b5e28	8870468e	25350e5c	MOST COMMON HEALTH STATE (Jason)	favoriteid		charjason	stats
+875b5e28	8870468e	b3634b85	MOST COMMON HEALTH STATE (Lucia)	favoriteid		charlucia	stats
+875b5e28	8b00064c	25350e5c	LAND VEHICLE (Jason)	favoriteid	landcraft	charjason	stats
+875b5e28	8b00064c	5b5eeffe	LAND VEHICLE	favoriteid	landcraft	story000	stats
+875b5e28	8b00064c	b3634b85	LAND VEHICLE (Lucia)	favoriteid	landcraft	charlucia	stats
+875b5e28	a34b1939	25350e5c	FOOD (Jason)	favoriteid	food	charjason	stats
+875b5e28	a34b1939	5b5eeffe	FOOD	favoriteid	food	story000	stats
+875b5e28	a34b1939	b3634b85	FOOD (Lucia)	favoriteid	food	charlucia	stats
+875b5e28	dd245b9c	25350e5c	OVERALL VEHICLE (Jason)	favoriteid	vehicle	charjason	stats
+875b5e28	dd245b9c	5b5eeffe	OVERALL VEHICLE	favoriteid	vehicle	story000	stats
+875b5e28	dd245b9c	b3634b85	OVERALL VEHICLE (Lucia)	favoriteid	vehicle	charlucia	stats
+875b5e28	e68a4a98	25350e5c	WEAPON (Jason)	favoriteid	weapon	charjason	stats
+875b5e28	e68a4a98	5b5eeffe	WEAPON	favoriteid	weapon	story000	stats
+875b5e28	e68a4a98	b3634b85	WEAPON (Lucia)	favoriteid	weapon	charlucia	stats
+8939ab04	0a19a19f	5b5eeffe	PARTNER RECOGNITION CLEARED	recognitionlost	partner	story000	stats
+8939ab04	45835226	5b5eeffe	UNKNOWN SUSPECT STATUS REGAINED	recognitionlost	all	story000	stats
+8939ab04	c2286f01	5b5eeffe	CLOTHING RECOGNITION CLEARED	recognitionlost	clothing	story000	stats
+8939ab04	d96bffe7	5b5eeffe	APPEARANCE RECOGNITION CLEARED	recognitionlost	appearance	story000	stats
+8939ab04	dd245b9c	5b5eeffe	VEHICLE RECOGNITION CLEARED	recognitionlost	vehicle	story000	stats
+89ed7597	17273549	5b5eeffe	BOTTCHER 015A: TIME FLOWN	timetraveling	jet2_base_spec	story000	vehicles
+89ed7597	7352bf49	5b5eeffe	RUGGER RHODE: TIME DRIVEN	timetraveling	rhode_base_spec	story000	vehicles
+89ed7597	bea7203b	5b5eeffe	AIRGATOR AIRBOAT 09: TIME DRIVEN	timetraveling	airgator_base_spec	story000	vehicles
+91f9a755	00000000	5b5eeffe	TOTAL ARRESTS	busted		story000	stats
+9752184e	0c4f83fa	5b5eeffe	DRIVE-BY KILLS	kills	driveby	story000	stats
+9752184e	11ca4541	25350e5c	LAW ENFORCEMENT KILLED (Jason)	kills	law	charjason	stats
+9752184e	11ca4541	b3634b85	LAW ENFORCEMENT KILLED (Lucia)	kills	law	charlucia	stats
+9752184e	1ce5644c	5b5eeffe	WEAPONIZED VEHICLE KILLS	kills	vehicleweapon	story000	stats
+9752184e	21fe96e9	5b5eeffe	HIT & RUN KILLS	kills	runover	story000	stats
+9752184e	29e48687	5b5eeffe	BASEBALL BAT: KILLS	kills	weaponspec_melee_bat_default	story000	guns
+9752184e	3a0eb4fd	25350e5c	ANIMALS KILLED (Jason)	kills	animal	charjason	stats
+9752184e	3a0eb4fd	5b5eeffe	ANIMALS KILLED	kills	animal	story000	stats
+9752184e	3a0eb4fd	b3634b85	ANIMALS KILLED (Lucia)	kills	animal	charlucia	stats
+9752184e	6ffa9dd3	5b5eeffe	ENEMIES KILLED	kills	enemy	story000	stats
+9752184e	7f850cc4	5b5eeffe	KINGFISHERS: MEMBERS KILLED	kills	kingfishers	story000	gangs
+9752184e	8059c6ef	25350e5c	CIVILIANS KILLED (Jason)	kills	civilian	charjason	stats
+9752184e	8059c6ef	5b5eeffe	CIVILIANS KILLED	kills	civilian	story000	stats
+9752184e	8059c6ef	b3634b85	CIVILIANS KILLED (Lucia)	kills	civilian	charlucia	stats
+9752184e	812c088e	5b5eeffe	WEAPON KILLS	kills	armed	story000	stats
+9752184e	82ace2d4	5b5eeffe	FLASH GRENADE: KILLS	kills	weaponspec_thrown_flashbang_default	story000	guns
+9752184e	98787966	5b5eeffe	NOOSE AGENTS KILLED	kills	swat	story000	stats
+9752184e	a49e591c	5b5eeffe	COPS KILLED	kills	cop	story000	stats
+9752184e	ad7b8c13	5b5eeffe	MILITARY KILLED	kills	military	story000	stats
+993c7b64	11ca4541	25350e5c	LAW ENFORCEMENT INCAPACITATED (Jason)	incapacitations	law	charjason	stats
+993c7b64	11ca4541	b3634b85	LAW ENFORCEMENT INCAPACITATED (Lucia)	incapacitations	law	charlucia	stats
+993c7b64	29e48687	5b5eeffe	BASEBALL BAT: INCAPACITATIONS	incapacitations	weaponspec_melee_bat_default	story000	guns
+993c7b64	6ffa9dd3	5b5eeffe	ENEMIES INCAPACITATED	incapacitations	enemy	story000	stats
+993c7b64	8059c6ef	25350e5c	CIVILIANS INCAPACITATED (Jason)	incapacitations	civilian	charjason	stats
+993c7b64	8059c6ef	5b5eeffe	CIVILIANS INCAPACITATED	incapacitations	civilian	story000	stats
+993c7b64	8059c6ef	b3634b85	CIVILIANS INCAPACITATED (Lucia)	incapacitations	civilian	charlucia	stats
+993c7b64	812c088e	5b5eeffe	WEAPON INCAPACITATIONS	incapacitations	armed	story000	stats
+993c7b64	98787966	5b5eeffe	NOOSE AGENTS INCAPACITATED	incapacitations	swat	story000	stats
+993c7b64	a49e591c	5b5eeffe	COPS INCAPACITATED	incapacitations	cop	story000	stats
+993c7b64	ad7b8c13	5b5eeffe	MILITARY INCAPACITATED	incapacitations	military	story000	stats
+993c7b64	e13e7922	25350e5c	STEALTH TAKEDOWNS (Jason)	incapacitations	stealthmeleeortakedown	charjason	stats
+993c7b64	e13e7922	5b5eeffe	STEALTH TAKEDOWNS	incapacitations	stealthmeleeortakedown	story000	stats
+993c7b64	e13e7922	b3634b85	STEALTH TAKEDOWNS (Lucia)	incapacitations	stealthmeleeortakedown	charlucia	stats
+9afe26cc	dd245b9c	5b5eeffe	STANDOUT VEHICLES FOUND	kitscollected	vehicle	story000	stats
+9afe26cc	e68a4a98	5b5eeffe	UNIQUE WEAPON VARIANTS FOUND	kitscollected	weapon	story000	stats
+9eee75df	82ace2d4	5b5eeffe	FLASH GRENADE: ACCURACY	accuracy	weaponspec_thrown_flashbang_default	story000	guns
+a1a4b648	00000000	5b5eeffe	CHALLENGES COMPLETED	challengescompleted		story000	challenges
+a34c03a5	df3407b5	25350e5c	LONGEST WANTED DURATION (Jason)	longesttimeinwantedlevel	any	charjason	stats
+a34c03a5	df3407b5	5b5eeffe	LONGEST WANTED DURATION	longesttimeinwantedlevel	any	story000	stats
+a34c03a5	df3407b5	b3634b85	LONGEST WANTED DURATION (Lucia)	longesttimeinwantedlevel	any	charlucia	stats
+a34c03a5	e067fc5a	5b5eeffe	LONGEST TIME WITH 6-STAR WANTED LEVEL	longesttimeinwantedlevel	level6	story000	stats
+a3fcc411	00000000	5b5eeffe	VAULTS ROBBED	robbedvaults		story000	robberies
+a4c912f9	00000000	5b5eeffe	MADE FROM MUGGINGS	holdupcash		story000	robberies
+aca35019	00000000	25350e5c	TOTAL ACCURACY (Jason)	weaponaccuracy		charjason	stats
+aca35019	00000000	b3634b85	TOTAL ACCURACY (Lucia)	weaponaccuracy		charlucia	stats
+b10e5aad	00000000	5b5eeffe	DESTROYED VEHICLES REPAIRED	destroyedvehiclesrepaired		story000	stats
+b39d03a1	00000000	a510dffc	RODGERS RANCH & SHOOTING RANGE: RANGES UNLOCKED	shootingrangecoursesunlocked		rodgers	ranges
+b842cfe7	3a0eb4fd	5b5eeffe	BRET VOGEL: SPECIES SOLD	uniquehuntinganimalssold	animal	story000	contacts
+b8c33c74	00000000	5b5eeffe	VEHICLES INCAPACITATED	vehiclesincapacitated		story000	stats
+bac2b791	00000000	a510dffc	RODGERS RANCH & SHOOTING RANGE: SHOTS FIRED	shots		rodgers	ranges
+bc5bfe69	9c0e774c	25350e5c	TIMES WEIGHT LOST (Jason)	numleveldowns	weight	charjason	characters
+bc5bfe69	9c0e774c	b3634b85	TIMES WEIGHT LOST (Lucia)	numleveldowns	weight	charlucia	characters
+c11dbddf	00000000	5b5eeffe	GARAGES OWNED	propertiesowned		story000	stats
+c17af4b3	00000000	5b5eeffe	TOTAL DEATHS	deaths		story000	stats
+c17af4b3	21fe96e9	5b5eeffe	DEATHS BY TRAFFIC	deaths	runover	story000	stats
+c17af4b3	57779727	5b5eeffe	DEATHS BY COMBAT	deaths	combat	story000	stats
+c17af4b3	798a1e3b	5b5eeffe	DEATHS BY DROWNING	deaths	drown	story000	stats
+c17af4b3	9d96a45a	5b5eeffe	DEATHS WHILE WANTED	deaths	whilewanted	story000	stats
+c17af4b3	aa4896aa	5b5eeffe	DEATHS BY FALLING	deaths	fall	story000	stats
+c17af4b3	d30a036b	5b5eeffe	DEATHS BY FIRE	deaths	fire	story000	stats
+c17af4b3	dd91088f	5b5eeffe	DEATHS BY EXPLOSION	deaths	explosion	story000	stats
+cc1794f6	001db47a	5b5eeffe	WANTED EVADED IN WATERCRAFT		watercraft	story000	stats
+cc1794f6	11ca4541	5b5eeffe	ESCAPED FROM COPS		law	story000	stats
+cc1794f6	4538c3b2	5b5eeffe	WANTED EVADED IN AIRCRAFT		aircraft	story000	stats
+cc1794f6	8b00064c	5b5eeffe	WANTED EVADED IN LAND VEHICLE		landcraft	story000	stats
+cc1794f6	933d5fd7	5b5eeffe	K9 UNITS EVADED		lawk9policeunit	story000	stats
+cc1794f6	f5a638b9	5b5eeffe	WANTED EVADED ON FOOT		onfoot	story000	stats
+cc1c74f4	00000000	a510dffc	RODGERS RANCH & SHOOTING RANGE: MEDALS	shootingrangetotalmedals		rodgers	ranges
+d27ac355	001db47a	5b5eeffe	BY WATERCRAFT	dist	watercraft	story000	stats
+d27ac355	17273549	5b5eeffe	BOTTCHER 015A: DISTANCE TRAVELED	dist	jet2_base_spec	story000	vehicles
+d27ac355	36efdb93	5b5eeffe	BY WALKING	dist	walking	story000	stats
+d27ac355	4538c3b2	5b5eeffe	BY AIRCRAFT	dist	aircraft	story000	stats
+d27ac355	5b5d91fd	5b5eeffe	BY PARACHUTE	dist	parachute	story000	stats
+d27ac355	5da2a411	5b5eeffe	BY SWIMMING	dist	swimming	story000	stats
+d27ac355	68ab84b5	5b5eeffe	BY RUNNING	dist	running	story000	stats
+d27ac355	7352bf49	5b5eeffe	RUGGER RHODE: DISTANCE TRAVELED	dist	rhode_base_spec	story000	vehicles
+d27ac355	8b00064c	5b5eeffe	BY LAND VEHICLE	dist	landcraft	story000	stats
+d27ac355	a2663418	5b5eeffe	UNDERWATER	dist	underwater	story000	stats
+d27ac355	bea7203b	5b5eeffe	AIRGATOR AIRBOAT 09: DISTANCE TRAVELED	dist	airgator_base_spec	story000	vehicles
+d3526971	00000000	5b5eeffe	100% COMPLETION	totalprogressmade		story000	stats
+d3526971	03db1ca3	5b5eeffe	SMASH 'N' GRABS FULLY COMPLETED	totalprogressmade	smashngrabsrobbery	story000	stats
+d3526971	064b814a	5b5eeffe	KENTON SETS COMPLETED	totalprogressmade	soldkentontreasures	story000	stats
+d3526971	09055145	5b5eeffe	COLLECTIBLE CARD SETS FOUND	totalprogressmade	soldsportscards	story000	stats
+d3526971	0a1a8fe7	5b5eeffe	STUNTS COMPLETED	totalprogressmade	totalstunts	story000	stats
+d3526971	336165a1	5b5eeffe	GANG OPERATIONS CLEARED	totalprogressmade	allgangs	story000	stats
+d3526971	3568f5fe	5b5eeffe	SHOOTING RANGE GOLD MEDALS	totalprogressmade	shootingrangegoldmedals	story000	stats
+d3526971	3854e2d1	5b5eeffe	WAiNK LOCATIONS SCANNED	totalprogressmade	wainklocations	story000	stats
+d3526971	394a10cc	5b5eeffe	PAYDAY LOAN JOBS FULLY COMPLETED	totalprogressmade	paydayloanrobbery	story000	stats
+d3526971	3c1ff692	5b5eeffe	UNDERWATER DISCOVERIES FOUND | UNDERWATER DISCOVERIES: DISCOVERIES MADE	totalprogressmade	photoopsexconsunderwaterdiscoveries	story000	stats
+d3526971	45d2d4c4	5b5eeffe	VEHICLES FENCED	totalprogressmade	soldvehicles	story000	stats
+d3526971	57682bab	5b5eeffe	BASKETBALL HOOPS	totalprogressmade	basketballhoopalllocations	story000	stats
+d3526971	785b43aa	5b5eeffe	RACE CHALLENGE GOLD MEDALS	totalprogressmade	racechallenges	story000	stats
+d3526971	7aee1fa5	5b5eeffe	VAULTS HIT	totalprogressmade	bankvaultrobbed	story000	stats
+d3526971	7f85cc27	5b5eeffe	STANDARD ISSUE WEAPONS	totalprogressmade	weaponsdiscovered	story000	stats
+d3526971	7fdaf325	5b5eeffe	BASE MODEL VEHICLES	totalprogressmade	vehiclesdiscovered	story000	stats
+d3526971	830d57d1	5b5eeffe	JEWELRY FENCED	totalprogressmade	soldjewelry	story000	stats
+d3526971	8b41af94	5b5eeffe	DISCOVERED STYLES	totalprogressmade	styles	story000	stats
+d3526971	986f9d9b	5b5eeffe	NARCOTICS FENCED	totalprogressmade	solddrugs	story000	stats
+d3526971	9fd5c77f	5b5eeffe	STICK UPS FULLY COMPLETED	totalprogressmade	holdupsrobbery	story000	stats
+d3526971	a1a4b648	5b5eeffe	CHALLENGES COMPLETED	totalprogressmade	challengescompleted	story000	stats
+d3526971	a224761e	5b5eeffe	MAGAZINES, BOOKS & COMICS FOUND	totalprogressmade	booksandmagazines	story000	stats
+d3526971	a49f352b	5b5eeffe	BRET'S TARGET DECKS | BRET VOGEL: TARGET DECKS COMPLETED	totalprogressmade	huntingsetscompleted	story000	stats
+d3526971	ae6e9c22	5b5eeffe	STORY COMPLETION	totalprogressmade	story	story000	stats
+d3526971	d70bb3fc	5b5eeffe	UNIQUE RACES WON	totalprogressmade	uniqueraceswon	story000	stats
+d3526971	da956bab	5b5eeffe	POOL OPPONENTS DEFEATED	totalprogressmade	pool	story000	stats
+d3526971	e07dddc2	5b5eeffe	MEDITATION SPOTS COMPLETED	totalprogressmade	uniquemeditations	story000	stats
+d3526971	e759c3f0	5b5eeffe	ANIMALS	totalprogressmade	animalsdiscovered	story000	stats
+d3526971	e92206e3	5b5eeffe	VIDEO GAMES PLAYED	totalprogressmade	arcadegameany	story000	stats
+d3526971	ed95c41d	5b5eeffe	DRONE TIME TRIALS COMPLETED	totalprogressmade	droneracesroutescompleted	story000	stats
+d3526971	ef2d00a2	5b5eeffe	MINI GOLF LOCATIONS PLAYED	totalprogressmade	golfcoursescompleted	story000	stats
+d3526971	f2100f6e	5b5eeffe	MARKED BILLS FENCED	totalprogressmade	soldcash	story000	stats
+d3526971	ff8e60ab	5b5eeffe	BANK JOBS FULLY COMPLETED	totalprogressmade	bankrobbery	story000	stats
+d5188146	00000000	25350e5c	MONEY EARNED (Jason)	lifetimemoneyearned		charjason	money
+d5188146	00000000	5b5eeffe	TOTAL EARNED	lifetimemoneyearned		story000	money
+d5188146	00000000	b3634b85	MONEY EARNED (Lucia)	lifetimemoneyearned		charlucia	money
+d5188146	3eb4e114	25350e5c	BUCKME EARNED (Jason)	lifetimemoneyearned	buckme	charjason	money
+d5188146	3eb4e114	b3634b85	BUCKME EARNED (Lucia)	lifetimemoneyearned	buckme	charlucia	money
+d5188146	45d2d4c4	25350e5c	VEHICLES FENCED (Jason)	lifetimemoneyearned	soldvehicles	charjason	money
+d5188146	45d2d4c4	5b5eeffe	VEHICLES FENCED	lifetimemoneyearned	soldvehicles	story000	stats
+d5188146	45d2d4c4	b3634b85	VEHICLES FENCED (Lucia)	lifetimemoneyearned	soldvehicles	charlucia	money
+d5188146	830d57d1	25350e5c	JEWELRY FENCED (Jason)	lifetimemoneyearned	soldjewelry	charjason	money
+d5188146	830d57d1	5b5eeffe	JEWELRY FENCED	lifetimemoneyearned	soldjewelry	story000	stats
+d5188146	830d57d1	b3634b85	JEWELRY FENCED (Lucia)	lifetimemoneyearned	soldjewelry	charlucia	money
+d5188146	986f9d9b	25350e5c	NARCOTICS FENCED (Jason)	lifetimemoneyearned	solddrugs	charjason	money
+d5188146	986f9d9b	5b5eeffe	NARCOTICS FENCED	lifetimemoneyearned	solddrugs	story000	stats
+d5188146	986f9d9b	b3634b85	NARCOTICS FENCED (Lucia)	lifetimemoneyearned	solddrugs	charlucia	money
+d5188146	a8f1106e	5b5eeffe	COLLECTIBLES SOLD	lifetimemoneyearned	soldcollectibles	story000	money
+d5188146	af53ded1	5b5eeffe	TASK REWARDS	lifetimemoneyearned	tasks	story000	money
+d5188146	b0acd115	5b5eeffe	BUCKME FAMILY SAVINGS ACCOUNT INTEREST	lifetimemoneyearned	interest	story000	money
+d5188146	c347b104	5b5eeffe	TOTAL ROBBERY TAKE	lifetimemoneyearned	robberies	story000	money
+d5188146	c74b1db9	5b5eeffe	MADE FROM LOOTING	lifetimemoneyearned	lootedpeds	story000	money
+d5188146	d0bc4475	25350e5c	INVESTMENTS MADE (Jason)	lifetimemoneyearned	investment	charjason	money
+d5188146	d0bc4475	5b5eeffe	BUCKME FAMILY SAVINGS ACCOUNT DEPOSITS	lifetimemoneyearned	investment	story000	money
+d5188146	d0bc4475	b3634b85	INVESTMENTS MADE (Lucia)	lifetimemoneyearned	investment	charlucia	money
+d5188146	ee19a961	5b5eeffe	FOUND IN WORLD	lifetimemoneyearned	pickups	story000	money
+d5188146	f2100f6e	25350e5c	MARKED BILLS FENCED (Jason)	lifetimemoneyearned	soldcash	charjason	money
+d5188146	f2100f6e	5b5eeffe	MARKED BILLS FENCED	lifetimemoneyearned	soldcash	story000	stats
+d5188146	f2100f6e	b3634b85	MARKED BILLS FENCED (Lucia)	lifetimemoneyearned	soldcash	charlucia	money
+d70bb3fc	00000000	5b5eeffe	UNIQUE RACES WON	uniqueraceswon		story000	stats
+d70bb3fc	5d32a699	5b5eeffe	HIT 'N' RUN VC: UNIQUE RACES WON	uniqueraceswon	vcgroup	story000	racing
+da2d2c14	7f850cc4	5b5eeffe	KINGFISHERS: OPERATIONS DISCOVERED	ganglocationsdiscovered	kingfishers	story000	gangs
+dc6cb343	7f850cc4	5b5eeffe	KINGFISHERS: OPERATION GOODS STOLEN	valuestolen	kingfishers	story000	gangs
+def0d42f	00000000	25350e5c	STATS OVERPOWERED (Jason)	overpowers		charjason	stats
+def0d42f	00000000	b3634b85	STATS OVERPOWERED (Lucia)	overpowers		charlucia	stats
+def0d42f	650f93d8	5b5eeffe	STAMINA OVERPOWERS	overpowers	stamina	story000	stats
+def0d42f	d94afe36	5b5eeffe	HEALTH OVERPOWERS	overpowers	health	story000	stats
+def0d42f	e391e9e5	5b5eeffe	FOCUS OVERPOWERS	overpowers	focus	story000	stats
+e07dddc2	00000000	5b5eeffe	MEDITATION SPOTS COMPLETED	uniquemeditations		story000	stats
+e5cfc0c8	612920b7	5b5eeffe	FISHING: LARGEST FISH WEIGHT	biggestcaught	fish	story000	animals
+e5cfc0c8	61747f94	5b5eeffe	ATLANTIC SPANISH MACKEREL: LARGEST CAUGHT	biggestcaught	discoverable_name_mackerel_atlanticspanish	story000	animals
+ea5d9ff6	17273549	5b5eeffe	BOTTCHER 015A: TOP SPEED REACHED	fastestspeed	jet2_base_spec	story000	vehicles
+ea5d9ff6	7352bf49	5b5eeffe	RUGGER RHODE: TOP SPEED REACHED	fastestspeed	rhode_base_spec	story000	vehicles
+ea5d9ff6	bea7203b	5b5eeffe	AIRGATOR AIRBOAT 09: TOP SPEED REACHED	fastestspeed	airgator_base_spec	story000	vehicles
+ecd8759c	0655c839	5b5eeffe	2-STAR WANTED LEVEL FAILURES		level2	story000	stats
+ecd8759c	66a188cf	5b5eeffe	5-STAR WANTED LEVEL FAILURES		level5	story000	stats
+ecd8759c	7e12b7b1	5b5eeffe	4-STAR WANTED LEVEL FAILURES		level4	story000	stats
+ecd8759c	b87eac8c	5b5eeffe	3-STAR WANTED LEVEL FAILURES		level3	story000	stats
+ecd8759c	d52465d7	5b5eeffe	1-STAR WANTED LEVEL FAILURES		level1	story000	stats
+ecd8759c	e067fc5a	5b5eeffe	6-STAR WANTED LEVEL FAILURES		level6	story000	stats
+eff35cf2	00000000	5b5eeffe	CARS JACKED	carjackings		story000	stats
+f0be0038	d52465d7	25350e5c	TIMES WANTED (Jason)	reachedwantedlevel	level1	charjason	stats
+f0be0038	d52465d7	5b5eeffe	TIMES WANTED	reachedwantedlevel	level1	story000	stats
+f0be0038	d52465d7	b3634b85	TIMES WANTED (Lucia)	reachedwantedlevel	level1	charlucia	stats
+f0be0038	df3407b5	25350e5c	TOTAL WANTED STARS (Jason)	reachedwantedlevel	any	charjason	stats
+f0be0038	df3407b5	5b5eeffe	TOTAL WANTED STARS GAINED	reachedwantedlevel	any	story000	stats
+f0be0038	df3407b5	b3634b85	TOTAL WANTED STARS (Lucia)	reachedwantedlevel	any	charlucia	stats
+f11e63c6	3a0eb4fd	5b5eeffe	ANIMALS SOLD TO BRET | BRET VOGEL: CASH EARNED	huntingcashcollected	animal	story000	animals
+f3c2e93b	3cd8dd9f	5b5eeffe	STUNT JUMPS: CHALLENGES COMPLETED	stuntjumpchallengescompleted	stuntjumps	story000	stunts
+f5f071e8	0787d01e	5b5eeffe	TIPS PAID	lifetimemoneyspent	tipping	story000	money
+f5f071e8	07b3c2bf	5b5eeffe	ROAD TOLLS PAID	lifetimemoneyspent	tollbooth	story000	money
+f5f071e8	08dcb100	5b5eeffe	TAXI RIDES PAID FOR	lifetimemoneyspent	taxis	story000	money
+f5f071e8	09235861	5b5eeffe	SPENT ON VEHICLE MODS	lifetimemoneyspent	vehiclemods	story000	money
+f5f071e8	0980b953	5b5eeffe	SPENT ON NAIL SERVICES	lifetimemoneyspent	nails	story000	money
+f5f071e8	125b4637	5b5eeffe	SPENT ON AMMO	lifetimemoneyspent	ammo	story000	money
+f5f071e8	12e74b83	5b5eeffe	SPENT ON ZOMBIX	lifetimemoneyspent	zombix	story000	money
+f5f071e8	1a10b2a1	5b5eeffe	PUBLIC TRANSPORT PAID FOR	lifetimemoneyspent	transport	story000	money
+f5f071e8	1b2ae76c	5b5eeffe	SPENT ON PIERCINGS	lifetimemoneyspent	piercings	story000	money
+f5f071e8	3c364b57	5b5eeffe	HOTEL STAFF TIPS	lifetimemoneyspent	tippinghotel	story000	money
+f5f071e8	53a1ec2c	5b5eeffe	SPENT ON MAKEUP	lifetimemoneyspent	makeup	story000	money
+f5f071e8	543652ce	5b5eeffe	SPENT ON DRINKS	lifetimemoneyspent	drink	story000	money
+f5f071e8	57c2e5f7	5b5eeffe	RYDEME TRIPS PAID FOR	lifetimemoneyspent	rydeme	story000	money
+f5f071e8	5b5d91fd	5b5eeffe	SPENT ON PARACHUTES	lifetimemoneyspent	parachute	story000	money
+f5f071e8	6c6d502c	5b5eeffe	WEAPON MODS	lifetimemoneyspent	weaponsmods	story000	money
+f5f071e8	72e6ef74	5b5eeffe	SPENT ON BODY ARMOR	lifetimemoneyspent	armor	story000	money
+f5f071e8	7a51a424	5b5eeffe	SPENT ON ACTIVITIES	lifetimemoneyspent	activities	story000	money
+f5f071e8	7d6ba517	5b5eeffe	SPENT ON ALCOHOL	lifetimemoneyspent	alcohol	story000	money
+f5f071e8	803e392c	5b5eeffe	WEAPONS	lifetimemoneyspent	weapons	story000	money
+f5f071e8	82463c37	5b5eeffe	SPENT ON ATTRACTION TICKETS	lifetimemoneyspent	tickets	story000	money
+f5f071e8	864b03ae	5b5eeffe	SPENT ON HAIR & FACIAL HAIR	lifetimemoneyspent	hair	story000	money
+f5f071e8	8d127bce	5b5eeffe	BAR & WAITSTAFF TIPS	lifetimemoneyspent	tippingwaiters	story000	money
+f5f071e8	a34b1939	5b5eeffe	SPENT ON FOOD	lifetimemoneyspent	food	story000	money
+f5f071e8	a3855b81	5b5eeffe	SPENT ON FAST FOOD	lifetimemoneyspent	fastfood	story000	money
+f5f071e8	a9698a9f	5b5eeffe	ROOM SERVICE PAID FOR	lifetimemoneyspent	roomservice	story000	money
+f5f071e8	b6ac7163	5b5eeffe	SPENT ON EXPLOSIVES	lifetimemoneyspent	explosives	story000	money
+f5f071e8	c52b5a8b	5b5eeffe	SPENT ON MELEE WEAPONS	lifetimemoneyspent	meleeweapon	story000	money
+f5f071e8	cbaaacff	5b5eeffe	SPENT ON TATTOOS	lifetimemoneyspent	tattoos	story000	money
+f5f071e8	d244e9cb	5b5eeffe	SPENT ON CLOTHING	lifetimemoneyspent	clothes	story000	money
+f5f071e8	da9f6448	5b5eeffe	VEHICLE RECOVERY COSTS	lifetimemoneyspent	vehiclerecover	story000	money
+f5f071e8	dbdb757b	5b5eeffe	SPENT ON SNACKS	lifetimemoneyspent	snacks	story000	money
+f5f071e8	e6657b17	5b5eeffe	SPENT ON GARAGES	lifetimemoneyspent	properties	story000	money
+f5f071e8	e7c56e9c	5b5eeffe	MISC SPENDING	lifetimemoneyspent	misc	story000	money
+f5f071e8	eaa1daf8	5b5eeffe	VEHICLE REPAIR AND MAINTENANCE COSTS	lifetimemoneyspent	vehiclerepairs	story000	money
+f5f071e8	eef65fe1	5b5eeffe	VEHICLE REGISTRATION COSTS	lifetimemoneyspent	vehicleregistration	story000	money
+f5f071e8	f29e8ad2	5b5eeffe	GAS & RECHARGES	lifetimemoneyspent	vehiclerefuel	story000	money
+f5f071e8	f7df3bd4	5b5eeffe	SPENT ON GRILLZ	lifetimemoneyspent	grill	story000	money
+fcf37417	00000000	25350e5c	TIME PLAYED AS JASON | TIME PLAYED (Jason)	totalplayingtimems		charjason	stats
+fcf37417	00000000	5b5eeffe	TIME PLAYED	totalplayingtimems		story000	stats
+fcf37417	00000000	99b6b6dc	TIME PLAYED TOGETHER	totalplayingtimems		withpartnerfreeroam	stats
+fcf37417	00000000	a510dffc	RODGERS RANCH & SHOOTING RANGE: TIME AT RANGE	totalplayingtimems		rodgers	ranges
+fcf37417	00000000	b3634b85	TIME PLAYED AS LUCIA | TIME PLAYED (Lucia)	totalplayingtimems		charlucia	stats
+fcf37417	1c857fcb	5b5eeffe	TIME HOLDING HANDS	totalplayingtimems	partnerhandholding	story000	stats

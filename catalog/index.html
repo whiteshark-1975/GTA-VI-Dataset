@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Browse and download GTA VI reference datasets maintained by Whiteshark.">
+  <title>GTA VI Dataset Library · Whiteshark</title>
+  <style>
+:root {
+  color-scheme: dark;
+  --bg: #0b1019;
+  --surface: #121b29;
+  --raised: #172335;
+  --line: #304158;
+  --text: #edf5ff;
+  --muted: #a9bad0;
+  --cyan: #79f4f4;
+  --pink: #fc9fc8;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box }
+body { margin: 0; color: var(--text); background: var(--bg) }
+[hidden] { display: none !important }
+a { color: var(--cyan); text-underline-offset: .22em }
+a:hover { color: white }
+button, input { font: inherit }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, .table-wrap:focus-visible {
+  outline: 2px solid var(--pink); outline-offset: 3px
+}
+.shell { width: min(1540px, 100%); margin-inline: auto; padding-inline: clamp(16px, 4vw, 56px) }
+.masthead { border-bottom: 1px solid var(--line); background: #0e1622 }
+.masthead-inner { min-height: 66px; display: flex; justify-content: space-between; align-items: center; gap: 18px }
+.brand { display: inline-flex; gap: 10px; align-items: center; color: var(--text); font-size: .79rem; letter-spacing: .14em; font-weight: 750; text-decoration: none }
+.brand span { display: grid; place-items: center; width: 35px; height: 35px; border: 1px solid #6d627c; border-radius: 9px; color: var(--pink); font-size: 1.15rem }
+.utility { font-size: .88rem; font-weight: 600 }
+.intro { padding-block: clamp(27px, 5vw, 65px) 25px; border-bottom: 1px solid var(--line); margin-bottom: 28px }
+.intro h1 { margin: 0; font-size: clamp(2rem, 5.2vw, 4.4rem); line-height: 1.03; letter-spacing: -.055em }
+.intro p { margin: 11px 0 0; color: var(--muted) }
+.workspace { display: grid; grid-template-columns: minmax(200px, 240px) minmax(0, 1fr); align-items: start; gap: clamp(16px, 2.8vw, 35px); margin-bottom: 36px }
+.catalog { border: 1px solid var(--line); background: #0e1622; padding: 16px; border-radius: 12px }
+.catalog h2 { margin: 0; font-size: 1.08rem }
+#catalog-status { color: var(--muted); font-size: .83rem; margin: 4px 0 15px }
+.nav-group + .nav-group { margin-top: 20px }
+.nav-group h3 { margin: 0 0 5px; color: var(--pink); font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; overflow-wrap: anywhere }
+.nav-group ul { list-style: none; padding: 0; margin: 0 }
+.nav-group a { display: flex; align-items: baseline; justify-content: space-between; gap: 7px; color: var(--text); text-decoration: none; padding: 6px 8px; border: 1px solid transparent; border-radius: 7px; font-size: .84rem; line-height: 1.35; overflow-wrap: anywhere }
+.nav-group a:hover { background: var(--raised) }
+.nav-group a[aria-current] { color: var(--cyan); border-color: #3a7682; background: #17333d }
+.nav-count { color: var(--muted); font-size: .76rem; font-variant-numeric: tabular-nums }
+.dataset { min-width: 0; overflow-wrap: anywhere; border: 1px solid var(--line); border-radius: 12px; background: var(--surface) }
+.dataset-heading, .controls, .pager { padding: clamp(12px, 2.5vw, 20px); display: flex; flex-wrap: wrap; align-items: center; gap: 12px }
+.dataset-heading { justify-content: space-between; border-bottom: 1px solid var(--line) }
+.dataset-heading h2 { margin: 0; font-size: clamp(1.3rem, 3vw, 2.2rem); line-height: 1.2; letter-spacing: -.03em }
+.group { margin: 0 0 4px; color: var(--pink); font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase }
+.description { max-width: 70ch; margin: 7px 0 0; color: var(--muted); font-size: .94rem }
+.links { display: flex; align-items: center; flex-wrap: wrap; gap: 14px }
+.button, button { display: inline-block; padding: 7px 12px; background: #203348; border: 1px solid #48627d; border-radius: 7px; color: var(--text); text-decoration: none; font-size: .87rem; font-weight: 650; cursor: pointer }
+.button:hover, button:hover:enabled { color: var(--cyan); border-color: var(--cyan) }
+button:disabled { opacity: .46; cursor: default }
+.controls label, .pager label { font-size: .86rem; font-weight: 650 }
+.controls { padding-block: 13px }
+input { color: var(--text); background: #0c1521; border: 1px solid #4a627e; border-radius: 6px; padding: 7px 9px; font-size: .9rem }
+input[type=search] { flex: 1 1 170px; min-width: 0; max-width: 390px }
+input[type=number] { width: 5.2em; margin-left: 4px }
+#range { margin: 0 0 0 auto; color: var(--muted); font-size: .84rem; font-variant-numeric: tabular-nums }
+.message { padding: 18px 20px; margin: 0; color: var(--muted) }
+.table-wrap { overflow: auto; max-height: min(68vh, 760px); border-block: 1px solid var(--line) }
+table { border-collapse: separate; border-spacing: 0; min-width: 100%; font-size: .87rem; text-align: left }
+th, td { padding: 9px 13px; border-bottom: 1px solid #263549; vertical-align: top; min-width: 95px; max-width: min(38vw, 350px) }
+th { position: sticky; top: 0; z-index: 1; background: #203148; color: var(--cyan); font-weight: 700 }
+td { white-space: pre-wrap }
+tbody tr:nth-child(even) { background: #152131 }
+tbody tr:hover { background: #1d2b3c }
+.cell-detail summary { color: var(--cyan); cursor: pointer; white-space: normal }
+.full-value { padding-top: 7px }
+.pager { padding-block: 13px; justify-content: flex-end; color: var(--muted); font-size: .85rem }
+@media (max-width: 760px) {
+  .workspace { grid-template-columns: minmax(0, 1fr) }
+  #catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 15px; max-height: 235px; overflow: auto }
+  .nav-group + .nav-group { margin-top: 0 }
+  .intro { margin-bottom: 16px }
+  th, td { max-width: 75vw }
+}
+@media (max-width: 420px) {
+  .masthead-inner { min-height: 56px }
+  .controls label { flex-basis: 100% }
+  #range { flex-basis: 100%; margin-left: 0 }
+  .pager { justify-content: flex-start }
+}
+
+.credits { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 18px; border-top: 1px solid var(--line); padding-block: 15px 26px; font-size: .82rem; color: var(--muted) }
+.credits p { flex-basis: 100%; margin: 0 }
+
+.catalog { position: sticky; top: 16px }
+#dataset-filter { width: 100%; margin-top: 9px }
+#catalog { max-height: min(62vh, 640px); overflow: auto; padding: 2px 6px 2px 0 }
+.inspect-cell { min-width: 64px; width: 64px }
+.inspect-cell button { padding: 3px 8px; font-size: .79rem }
+#inspect { width: min(760px, calc(100% - 24px)); max-height: 85dvh; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 0 }
+#inspect::backdrop { background: #070a10d9 }
+.inspect-head { position: sticky; top: 0; padding: 13px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--raised); border-bottom: 1px solid var(--line) }
+.inspect-head h2 { margin: 0; font-size: 1.15rem }
+#inspect-values { display: grid; grid-template-columns: minmax(110px, 1fr) minmax(0, 3fr); gap: 8px 14px; padding: 14px 18px; margin: 0 }
+#inspect-values dt { color: var(--cyan); overflow-wrap: anywhere }
+#inspect-values dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere }
+@media (max-width: 760px) {
+  .catalog { position: static }
+  #catalog { max-height: 235px }
+}
+@media (max-width: 420px) {
+  #inspect-values { display: block }
+  #inspect-values dd { margin-bottom: 10px }
+}
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="Whiteshark dataset library home"><span aria-hidden="true">VI</span> WHITESHARK</a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <h1>GTA VI Dataset Library</h1>
+      <p>Search, inspect, and download the reference tables.</p>
+    </div>
+    <div class="workspace">
+      <aside class="catalog" aria-label="Dataset catalog">
+        <h2>Datasets</h2>
+        <input type="search" id="dataset-filter" aria-label="Find a dataset" placeholder="Find a dataset" autocomplete="off" disabled>
+        <p id="catalog-status" role="status">Loading catalog…</p>
+        <nav id="catalog" aria-label="Datasets by group"></nav>
+      </aside>
+      <section class="dataset" aria-labelledby="table-title" aria-busy="true">
+        <div class="dataset-heading">
+          <div>
+            <p class="group" id="table-group" hidden></p>
+            <h2 id="table-title">Dataset viewer</h2>
+            <p class="description" id="description" hidden></p>
+          </div>
+          <div class="links" id="dataset-links" hidden>
+            <a id="raw" class="button" download hidden>Download raw data</a>
+            <a id="source" class="utility" target="_blank" rel="noopener noreferrer" hidden>Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="controls" id="controls" hidden>
+          <label for="filter">Filter rows</label>
+          <input type="search" id="filter" placeholder="Search any column" autocomplete="off" spellcheck="false">
+          <p id="range" role="status"></p>
+        </div>
+        <p class="message" id="message" role="status">Loading datasets…</p>
+        <div class="table-wrap" id="table-wrap" role="region" aria-label="Dataset rows" tabindex="0" hidden>
+          <table><thead id="columns"></thead><tbody id="rows"></tbody></table>
+        </div>
+        <nav class="pager" id="pager" aria-label="Table pages" hidden>
+          <button type="button" id="prev">← Previous</button>
+          <label for="page">Page
+            <input id="page" type="number" inputmode="numeric" min="1" value="1">
+          </label>
+          <span id="page-total"></span>
+          <button type="button" id="next">Next →</button>
+        </nav>
+      </section>
+    </div>
+  </main>
+  <dialog id="inspect" aria-labelledby="inspect-title">
+    <div class="inspect-head">
+      <h2 id="inspect-title">Row details</h2>
+      <button type="button" id="inspect-close" autofocus>Close</button>
+    </div>
+    <dl id="inspect-values"></dl>
+  </dialog>
+  <script src="catalog.js"></script>
+  <script>
+'use strict';
+
+const $ = id => document.getElementById(id);
+const pageSize = 50;
+const format = new Intl.NumberFormat();
+const base = new URL('./', location.href);
+const panel = document.querySelector('.dataset');
+const catalog = new Map();
+const links = new Map();
+let selected = null;
+let activeLoad = false;
+let requested = null;
+let revision = 0;
+let filterRevision = 0;
+let table = null;
+let matches = null;
+let page = 1;
+let filterTimer;
+
+function localUrl(path) {
+  if (typeof path !== 'string' || !path.trim()) return null;
+  try {
+    const url = new URL(path, base);
+    return url.origin === base.origin && url.protocol === base.protocol &&
+      url.pathname.startsWith(base.pathname) ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function sourceUrl(path) {
+  try {
+    const url = new URL(path);
+    return ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function loadScript(url) {
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    window.tableData = undefined;
+    script.onload = () => {
+      const result = window.tableData;
+      delete window.tableData;
+      script.remove();
+      resolve(result);
+    };
+    script.onerror = () => {
+      delete window.tableData;
+      script.remove();
+      reject(new Error('Table file unavailable'));
+    };
+    script.src = url;
+    document.head.append(script);
+  });
+}
+
+function setLink(id, url) {
+  const link = $(id);
+  link.hidden = !url;
+  if (url) link.href = url;
+  else link.removeAttribute('href');
+}
+
+function say(message) {
+  $('message').textContent = message;
+  $('message').hidden = !message;
+}
+
+function heading(entry) {
+  $('table-title').textContent = entry?.title || 'Dataset viewer';
+  document.title = entry ? entry.title + ' · GTA VI Dataset Library' : 'GTA VI Dataset Library · Whiteshark';
+  for (const [id, value] of [['table-group', entry?.group], ['description', entry?.description]]) {
+    $(id).textContent = value || '';
+    $(id).hidden = !value;
+  }
+  setLink('raw', localUrl(entry?.download));
+  setLink('source', sourceUrl(entry?.source));
+  $('dataset-links').hidden = $('raw').hidden && $('source').hidden;
+  for (const [id, link] of links) {
+    if (id === entry?.id) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+}
+
+function catalogNav() {
+  const query = $('dataset-filter').value.trim().toLowerCase();
+  const groups = new Map();
+  links.clear();
+  let shown = 0;
+  for (const entry of catalog.values()) {
+    if (query && ![entry.title, entry.group, entry.description].some(text =>
+      typeof text === 'string' && text.toLowerCase().includes(query))) continue;
+    shown++;
+    if (!groups.has(entry.group)) groups.set(entry.group, []);
+    groups.get(entry.group).push(entry);
+  }
+  const nav = document.createDocumentFragment();
+  for (const [label, entries] of groups) {
+    const group = element('section', undefined, 'nav-group');
+    group.append(element('h3', label));
+    const list = element('ul');
+    for (const entry of entries) {
+      const row = element('li');
+      const link = element('a');
+      link.href = '#' + encodeURIComponent(entry.id);
+      link.append(element('span', entry.title));
+      if (Number.isSafeInteger(entry.count) && entry.count >= 0) {
+        link.append(element('span', format.format(entry.count), 'nav-count'));
+      }
+      links.set(entry.id, link);
+      if (entry.id === selected) link.setAttribute('aria-current','page');
+      link.addEventListener('click', () => {
+        if (matchMedia('(max-width: 760px)').matches) {
+          requestAnimationFrame(() => panel.scrollIntoView({block:'start'}));
+        }
+      });
+      row.append(link);
+      list.append(row);
+    }
+    group.append(list);
+    nav.append(group);
+  }
+  $('catalog').replaceChildren(nav);
+  $('catalog-status').textContent = query
+    ? format.format(shown) + ' of ' + format.format(catalog.size) + ' datasets'
+    : format.format(catalog.size) + ' datasets';
+}
+
+function hashId() {
+  try {
+    return decodeURIComponent(location.hash.slice(1));
+  } catch {
+    return null;
+  }
+}
+
+function openTable() {
+  const id = hashId();
+  const entry = id === '' ? catalog.values().next().value : catalog.get(id);
+  if (entry && entry.id === selected) return;
+  revision++;
+  filterRevision++;
+  selected = entry?.id ?? null;
+  requested = entry ? { entry, revision } : null;
+  clearTimeout(filterTimer);
+  table = matches = null;
+  page = 1;
+  $('filter').value = '';
+  $('columns').replaceChildren();
+  $('rows').replaceChildren();
+  $('controls').hidden = $('table-wrap').hidden = $('pager').hidden = true;
+  if ($('inspect').open) $('inspect').close();
+  heading(entry);
+  panel.setAttribute('aria-busy', String(Boolean(entry)));
+  if (!entry) {
+    say('Dataset not found. Choose a table from the catalog.');
+    return;
+  }
+  say('Loading table…');
+  loadRequested();
+}
+
+async function loadRequested() {
+  if (activeLoad || !requested) return;
+  activeLoad = true;
+  const job = requested;
+  requested = null;
+  try {
+    const data = await loadScript(localUrl(job.entry.file));
+    if (job.revision !== revision) return;
+    if (!Array.isArray(data?.columns) || !data.columns.length ||
+        !data.columns.every(column => typeof column === 'string') || !Array.isArray(data.rows)) {
+      throw new Error('Unexpected dataset shape');
+    }
+    table = data;
+    const header = element('tr');
+    const inspect = element('th', 'Inspect');
+    inspect.scope = 'col';
+    header.append(inspect);
+    for (const title of data.columns) {
+      const column = element('th', title);
+      column.scope = 'col';
+      header.append(column);
+    }
+    $('columns').replaceChildren(header);
+    $('controls').hidden = false;
+    render();
+  } catch {
+    if (job.revision !== revision) return;
+    say('This table could not be loaded. Check that its script is beside the viewer.');
+    const retry = element('button', 'Retry', 'retry');
+    retry.addEventListener('click', () => { selected = null; openTable(); });
+    $('message').append(' ', retry);
+  } finally {
+    activeLoad = false;
+    if (job.revision === revision) panel.setAttribute('aria-busy', 'false');
+    loadRequested();
+  }
+}
+
+function inspectRow(index, values) {
+  $('inspect-title').textContent = 'Row ' + format.format(index + 1);
+  const fields = document.createDocumentFragment();
+  table.columns.forEach((column, i) => {
+    fields.append(element('dt', column), element('dd', String(values[i] ?? '')));
+  });
+  $('inspect-values').replaceChildren(fields);
+  $('inspect').showModal();
+}
+
+function cell(value) {
+  const td = element('td');
+  if (value.length < 100 && !value.includes('\n')) {
+    td.textContent = value;
+    return td;
+  }
+  const more = element('details', undefined, 'cell-detail');
+  const firstLine = value.split('\n', 1)[0].trim();
+  const preview = firstLine.slice(0, 76);
+  const title = element('summary', preview ? preview + '…' : 'Expand value');
+  more.append(title, element('div', value, 'full-value'));
+  td.append(more);
+  return td;
+}
+
+function render() {
+  if (!table) return;
+  const count = matches?.length ?? table.rows.length;
+  const pages = Math.max(1, Math.ceil(count / pageSize));
+  page = Math.max(1, Math.min(page, pages));
+  const start = (page - 1) * pageSize;
+  const end = Math.min(start + pageSize, count);
+  const fragment = document.createDocumentFragment();
+  for (let i = start; i < end; i++) {
+    const row = element('tr');
+    const index = matches ? matches[i] : i;
+    const values = Array.isArray(table.rows[index]) ? table.rows[index] : [];
+    const action = element('td', undefined, 'inspect-cell');
+    const inspect = element('button', 'View');
+    inspect.type = 'button';
+    inspect.setAttribute('aria-label', 'Inspect row ' + format.format(index + 1));
+    inspect.onclick = () => inspectRow(index, values);
+    action.append(inspect);
+    row.append(action);
+    table.columns.forEach((column, j) => row.append(cell(String(values[j] ?? ''))));
+    fragment.append(row);
+  }
+  $('rows').replaceChildren(fragment);
+  $('table-wrap').hidden = !count;
+  $('pager').hidden = pages <= 1;
+  $('range').textContent = count > 1
+    ? format.format(start + 1) + '–' + format.format(end) + ' of ' + format.format(count) + ' rows'
+    : count === 1 ? '1 row' : '0 rows';
+  $('page').value = page;
+  $('page').max = pages;
+  $('page-total').textContent = 'of ' + format.format(pages);
+  $('prev').disabled = page === 1;
+  $('next').disabled = page === pages;
+  say(count ? '' : table.rows.length ? 'No rows match this filter.' : 'This dataset contains no rows.');
+}
+
+$('dataset-filter').addEventListener('input', catalogNav);
+$('inspect-close').addEventListener('click', () => $('inspect').close());
+$('inspect').addEventListener('close', () => $('inspect-values').replaceChildren());
+
+$('filter').addEventListener('input', () => {
+  clearTimeout(filterTimer);
+  const request = ++filterRevision;
+  filterTimer = setTimeout(() => {
+    if (!table || request !== filterRevision) return;
+    const words = $('filter').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    page = 1;
+    if (!words.length) {
+      matches = null;
+      render();
+      return;
+    }
+    const result = [];
+    let index = 0;
+    $('range').textContent = 'Searching…';
+    function searchChunk() {
+      if (request !== filterRevision) return;
+      const deadline = performance.now() + 10;
+      let processed = 0;
+      while (index < table.rows.length && processed < 4500 && performance.now() < deadline) {
+        const row = table.rows[index];
+        const text = Array.isArray(row) ? row.join(' ').toLowerCase() : '';
+        if (words.every(word => text.includes(word))) result.push(index);
+        index++;
+        processed++;
+      }
+      if (index < table.rows.length) {
+        setTimeout(searchChunk, 0);
+      } else {
+        matches = result;
+        page = 1;
+        render();
+      }
+    }
+    searchChunk();
+  }, 130);
+});
+
+$('prev').addEventListener('click', () => { page--; render(); });
+$('next').addEventListener('click', () => { page++; render(); });
+$('page').addEventListener('change', () => {
+  if (Number.isSafeInteger($('page').valueAsNumber)) page = $('page').valueAsNumber;
+  render();
+});
+
+try {
+  if (!Array.isArray(window.catalog)) throw new Error('Missing local catalog');
+  for (const entry of window.catalog) {
+    if (!entry || !['id', 'title', 'group'].every(key => typeof entry[key] === 'string' && entry[key].trim()) ||
+        !localUrl(entry.file) || !new URL(entry.file, base).pathname.endsWith('.js') || catalog.has(entry.id)) {
+      throw new Error('Invalid catalog entry');
+    }
+    catalog.set(entry.id, entry);
+  }
+  if (!catalog.size) throw new Error('Empty catalog');
+  catalogNav();
+  $('dataset-filter').disabled = false;
+  window.addEventListener('hashchange', openTable);
+  openTable();
+} catch {
+  $('catalog-status').textContent = 'Catalog unavailable';
+  panel.setAttribute('aria-busy', 'false');
+  say('The local catalog could not be loaded. Keep index.html, catalog.js and the table scripts together.');
+}
+  </script>
+</body>
+</html>

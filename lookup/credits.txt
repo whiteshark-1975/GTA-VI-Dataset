@@ -1,0 +1,2319 @@
+Whiteshark Gaming | GTA VI research dataset
+
+Read-only HTML tables derived from the files linked below. The raw files retain their original terms. Tables are grouped and reformatted for search. Model parts and slots are joined by identifier or source index.
+
+KLVS and Z-ROX | SixNG / holdmysocks | ItsMK1 | NotHGM | ACDevkit | Puyodead1
+
+https://github.com/Puyodead1/gta6-reverse-engineering/tree/e4d4b0670f563582edb9326bd97707df28bf0615/strings
+
+Card catalog  https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/tree/main/save-library
+
+World pickups  https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/tree/main/save-library
+
+Extra card IDs  https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/tree/main/save-library
+
+Story items  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/items_catalog.inc
+
+Save inventory  https://github.com/NotHGM/gta6-hash-database/blob/03a652551bd2a8e1a9cc08620b475f93b19c81b4/data/save/items.tsv
+
+Collectible IDs  https://github.com/NotHGM/gta6-hash-database/blob/03a652551bd2a8e1a9cc08620b475f93b19c81b4/data/save/collectibles.tsv
+
+Modification slots  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/data/vehicle_parts.txt
+
+Part names  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/data/vehicle_parts.txt
+
+Vehicle kits  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/data/vehicle_parts.txt
+
+Parts by model  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/data/vehicle_model_parts.txt
+
+Parts and coatings  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/weapon_mods_catalog.inc
+
+Weapon slots  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/weapon_mods_catalog.inc
+
+Finish palettes  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/weapon_mods_catalog.inc
+
+Weapon presets  https://github.com/ItsMK1/florinida-research-library/blob/ddf9a6f1f9e706da63f81071d507d7b3cb0e1cad/library/Weapon-presets.csv
+
+Finish variants  https://github.com/ItsMK1/florinida-research-library/blob/ddf9a6f1f9e706da63f81071d507d7b3cb0e1cad/library/Weapon-finish-variants.csv
+
+Slot models  https://github.com/ItsMK1/florinida-research-library/blob/ddf9a6f1f9e706da63f81071d507d7b3cb0e1cad/library/Weapon-slot-options.csv
+
+Clothing and cosmetics  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/wardrobe_catalog.inc
+
+Outfit and NPC pieces  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/wardrobe_catalog.inc
+
+Alternate pieces  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/wardrobe_catalog.inc
+
+Companion pieces  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/wardrobe_catalog.inc
+
+NPC models  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/src/wardrobe_catalog.inc
+
+Shops and unlocks  https://github.com/ACDevkit/Kerosene/blob/317a47d02d49ac0213890f505a673fddfa875d18/tools/re/wardrobe_audit/flags.json
+
+Missions and tasks  https://github.com/NotHGM/gta6-hash-database/blob/03a652551bd2a8e1a9cc08620b475f93b19c81b4/data/save/missions_and_tasks.tsv
+
+Text IDs  https://github.com/NotHGM/gta6-hash-database/blob/03a652551bd2a8e1a9cc08620b475f93b19c81b4/data/save/text_ids.tsv
+
+Text fragments  https://github.com/NotHGM/gta6-hash-database/blob/03a652551bd2a8e1a9cc08620b475f93b19c81b4/data/save/suffix_text_ids.tsv
+
+Text resources  https://github.com/ItsMK1/florinida-research-library/blob/ddf9a6f1f9e706da63f81071d507d7b3cb0e1cad/library/Text-key-sources.csv
+
+Archive lookup  https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/tree/main/save-library
+
+Global label candidates  https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/tree/main/save-library
+
+ACDevkit-license.txt
+
+MIT License
+
+Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+NotHGM-license.txt
+
+MIT License
+
+Copyright (c) 2026 NotHGM
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+ItsMK1-license.txt
+
+Florinida Research Library
+Copyright (C) 2026 ItsMK1 and contributors
+
+Original project code/documentation is licensed under the GNU General Public License, version 3 or (at your option) any later version. Separately marked GPL-derived files retain their upstream scope; notably library/walk-weapon-data.cjs is GPL-3.0-only. The full licence is in LICENSES/GPL-3.0.txt.
+
+This collection also contains separately licensed upstream material. That material keeps its original MIT, CC BY 4.0 or other stated terms and notices; see DATA-LICENSE.md, NOTICE.md and ATTRIBUTION.md. This notice does not relicense third-party data or game assets.
+
+
+NOTICE.md
+
+# Notices
+
+See ATTRIBUTION.md for authors, pinned sources, modifications and the measured source percentages. Keep these notices with redistributed source, browser pages, exports and databases.
+
+ViceHook is copyright (c) 2026 Ethan Aldrich, MIT. Kerosene is copyright (c) 2026 ACDevkit and the Kerosene contributors, MIT for its original material. NativeDB is credited to ScriptHook VI under CC BY 4.0. GTADB.ORG location data is CC BY 4.0. Upstream GPL-derived research/mappings retain their applicable GPL terms and visible **KLVS and Z-ROX** and **SixNG / holdmysocks** credits.
+
+Original upstream licence texts, credits and notices are in LICENSES. Some upstream notices discuss dependencies of those projects; their compiled programs and dependencies are not shipped here.
+
+This library's records are metadata and research references. It does not grant rights over GTA VI game files, executable code, assets or trademarks. No affiliation or endorsement by those owners is claimed.
+
+
+DATA-LICENSE.md
+
+# Licence scope
+
+This repository is a collection, not a blanket relicensing of upstream material.
+
+- Original Florinida research scripts, interfaces, documentation and GPL-derived mappings: GPL-3.0-or-later, unless a retained upstream notice specifies other terms.
+- SixNG-adapted weapon schema/condition/preset resolver in library/walk-weapon-data.cjs: GPL-3.0-only, copyright holdmysocks / SixNG contributors; modifications and pinned source in library/Walk-weapon-notes.md.
+- ViceHook/ViceMenu original material: retained MIT terms and Ethan Aldrich attribution. NativeDB is a separate CC BY 4.0 dataset from ScriptHook VI.
+- OpenRage labels, estimates and file spellings retain the OpenRage contributors’ MIT terms in LICENSES/OpenRage-MIT.txt.
+- Kerosene original material: retained MIT terms, with its third-party research, mapping and data notices preserved. GPL-derived body-control material remains covered by GPL-3.0-or-later. Credit KLVS and Z-ROX and SixNG / holdmysocks visibly.
+- ScriptHook VI NativeDB and GTADB.ORG community locations: CC BY 4.0; source, modifications and attribution in ATTRIBUTION.md and LICENSES.
+- Local metadata IDs, hashes, relationships and measurements are supplied as research observations. No ownership of underlying game assets, proprietary code or trademarks is asserted. An upstream item's presence in this collection does not make it independently authored here.
+
+The same notice scope applies to derived SQLite and CSV exports and the offline release pack. Keep the source notices and source links. See LICENSES/GPL-3.0.txt for the GNU GPL v3 text, LICENSES/NativeDB-CC-BY-4.0.txt for the Creative Commons terms, and the retained upstream notices for their exact scope.
+
+
+ATTRIBUTION.md
+
+# Attribution and entry-count methodology
+
+Snapshot: December 15, 2026. Denominator: **563,717 searchable catalog entries** in events.sqlite.
+
+| Direct source category | Entries | Share |
+|---|---:|---:|
+| ViceHook/ViceMenu reference records | 31,004 | 5.5% |
+| ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 1.2% |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **6.7%** |
+| Kerosene menu catalogs (0.11.0-alpha) | 19,742 | 3.5% |
+| Kerosene Research additions (0.12.0-alpha) | 22,023 | 3.9% |
+| Kerosene combined subtotal | 41,765 | **7.4%** |
+
+The ViceHook and Kerosene subtotals each sum the preceding two rows. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
+
+The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries. The NativeDB subtotal counts catalog kind native. Kerosene counts its own menu_entries rows plus catalog rows with kind kerosene. The full snapshot is available separately in kerosene_research and contributes no further entries to the denominator. The two verified names update existing script records. The 58,346 archive-name matches are locally computed joins and variants. Their first matching source is recorded in [Archive-name-matches.csv](library/Archive-name-matches.csv). ViceMenu supplied the first match for 13,095 distinct keys and Kerosene supplied 1,831. These links are excluded from the direct-import subtotals. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
+
+Model names and menu membership records can reference the same model but are separate search entries. Locally checked calls, independently recomputed names and locally decoded game metadata are not counted as direct imports. They can still depend on upstream tools or terminology, so the remainder must not be described as entirely original work.
+
+## Authors and sources
+
+- **Ethan Aldrich / 0x000NULL and ViceHook contributors:** [ViceHook](https://github.com/0x000NULL/vicehook), pinned commit 39a09cc695c916ca10831816a7c93716db08ffd2; earlier native table v0.3.2. Original research, SDK references, ViceMenu model memberships, appearance options and generated catalogs. MIT notices are preserved.
+- **modpapi and ScriptHook VI NativeDB contributors:** [ScriptHook VI](https://github.com/modpapi/scripthook-vi), NativeDB supplied through ViceHook, **CC BY 4.0**. Attribution is not assigned solely to ViceHook. Original data notices and licence text are included.
+- **ACDevkit and the Kerosene contributors** supplied the [public research database](https://kerosene.gg/research/database/) dated December 14, 2026, corresponding to [v0.12.0-alpha](https://github.com/ACDevkit/Kerosene/tree/b7ab6d319d63040d505060cc14e0655363188218). The library retains all original fields and table credits, indexes the 22,023 additional records, and links two [verified script names](library/Script-name-kerosene.csv). See the [source manifest](library/Kerosene-research-source.json), [credits](LICENSES/Kerosene-0.12-README.md) and [third-party notices](LICENSES/Kerosene-0.12-THIRD-PARTY.txt). The MIT license matches the earlier version.
+- **ACDevkit and the Kerosene contributors:** [Kerosene](https://github.com/ACDevkit/Kerosene), v0.11.0-alpha, commit e185d444912bb926d7f6a9d07d6467403c50535e. Scenario labels/groups, spawners, wardrobe, body metadata, controls, locations, weather, presets and research context. Its README credits and third-party notice are included in LICENSES.
+- **KLVS and Z-ROX:** acknowledged research and body-shape source lineage described in Kerosene's notices. Preserve this visible credit in documentation and credits interfaces. GPL-derived mappings retain GPL-3.0-or-later coverage.
+- **holdmysocks / SixNG and contributors; TheoBIET / OpenVI:** [SixNG](https://github.com/holdmysocks/SixNG), notably 0.38.1, for local decoding, model/animation inspection, motion-format documentation and the body-control naming lineage. The raw walking/weapon reader is pinned to commit fc396114928b9ba925a7e0dae4bd19fa7f37f580. The adapted library/walk-weapon-data.cjs resolver retains GPL-3.0-only; its credit and change notes are in library/Walk-weapon-notes.md. GPL-3.0 licence text is included.
+- **DurtyFree and contributors:** [GTA VI data dumps](https://github.com/DurtyFree/gta-vi-data-dumps), credited by Kerosene for ped body metadata.
+- **GTADB.ORG and contributors:** copyright 2025–2026, [GTA VI Landmarks Data](https://map.gtadb.org), **CC BY 4.0**. Kerosene reformatted positions and added groups/regions; this library further converts them to searchable database/CSV records. Positions remain community estimates.
+- **ViceViewerVI / OpenVI-CE name-list contributors:** model-name lineage credited by Kerosene and retained here.
+- **letilav0 and VISE contributors** supplied [v0.6.0 signature research](https://github.com/letilav0/VISE/tree/e3be05ee3bf494edc08623b4a35f9392225013b2) used in [three provisional native decisions](library/Native-signatures.md) across 4,367 local calls. These annotations add no separate catalog entries.
+- **OpenRage contributors** supplied the [OpenRage](https://github.com/openragee/openrage) 0.2.0 proposed labels and estimates used in [4,776 native annotations](library/Name-review.md), under MIT. The [script type index](library/Script-types.md) also uses 1,386 OpenRage names checked against both identifiers. The annotations and separate type browser add no entries to the main catalog. The two OpenRage text inventories provided 279 additional searchable spellings for 540 file entries. Each spelling contributes one entry to the catalog. See LICENSES/OpenRage-MIT.txt.
+- **RageTools OpenRage, Two-Play OpenRAGE and ViceRPF authors:** tools used for archive-name recovery, independent hash checks and format comparisons. Findings.md records the tested versions and observations. Their executables are not bundled.
+- Additional research contributors, including **letilav0/VISE**, **KillianG/gta6-mod-sdk**, **worldsmith/worldsmithh**, **Modmee**, **nvianin**, **dschmidt10**, **xuanwoa** and the contributors named upstream, retain their original attribution through the included Kerosene notices and source links.
+
+Changes made here: indexing and grouping, typed CSV/SQLite exports, offline search interfaces, normalized identifiers, explicit confidence/source labels, independent hash and metadata checks, and local relationship analysis. Copied labels are not presented as new discoveries. The public package omits the private lab, tools, game files and temporary outputs.
+
+
+GPL-3.0.txt
+
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
+
+ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+                            Preamble
+
+  The GNU General Public License is a free, copyleft license for
+software and other kinds of works.
+
+  The licenses for most software and other practical works are designed
+to take away your freedom to share and change the works.  By contrast,
+the GNU General Public License is intended to guarantee your freedom to
+share and change all versions of a program--to make sure it remains free
+software for all its users.  We, the Free Software Foundation, use the
+GNU General Public License for most of our software; it applies also to
+any other work released this way by its authors.  You can apply it to
+your programs, too.
+
+  When we speak of free software, we are referring to freedom, not
+price.  Our General Public Licenses are designed to make sure that you
+have the freedom to distribute copies of free software (and charge for
+them if you wish), that you receive source code or can get it if you
+want it, that you can change the software or use pieces of it in new
+free programs, and that you know you can do these things.
+
+  To protect your rights, we need to prevent others from denying you
+these rights or asking you to surrender the rights.  Therefore, you have
+certain responsibilities if you distribute copies of the software, or if
+you modify it: responsibilities to respect the freedom of others.
+
+  For example, if you distribute copies of such a program, whether
+gratis or for a fee, you must pass on to the recipients the same
+freedoms that you received.  You must make sure that they, too, receive
+or can get the source code.  And you must show them these terms so they
+know their rights.
+
+  Developers that use the GNU GPL protect your rights with two steps:
+(1) assert copyright on the software, and (2) offer you this License
+giving you legal permission to copy, distribute and/or modify it.
+
+  For the developers' and authors' protection, the GPL clearly explains
+that there is no warranty for this free software.  For both users' and
+authors' sake, the GPL requires that modified versions be marked as
+changed, so that their problems will not be attributed erroneously to
+authors of previous versions.
+
+  Some devices are designed to deny users access to install or run
+modified versions of the software inside them, although the manufacturer
+can do so.  This is fundamentally incompatible with the aim of
+protecting users' freedom to change the software.  The systematic
+pattern of such abuse occurs in the area of products for individuals to
+use, which is precisely where it is most unacceptable.  Therefore, we
+have designed this version of the GPL to prohibit the practice for those
+products.  If such problems arise substantially in other domains, we
+stand ready to extend this provision to those domains in future versions
+of the GPL, as needed to protect the freedom of users.
+
+  Finally, every program is threatened constantly by software patents.
+States should not allow patents to restrict development and use of
+software on general-purpose computers, but in those that do, we wish to
+avoid the special danger that patents applied to a free program could
+make it effectively proprietary.  To prevent this, the GPL assures that
+patents cannot be used to render the program non-free.
+
+  The precise terms and conditions for copying, distribution and
+modification follow.
+
+                       TERMS AND CONDITIONS
+
+  0. Definitions.
+
+  "This License" refers to version 3 of the GNU General Public License.
+
+  "Copyright" also means copyright-like laws that apply to other kinds of
+works, such as semiconductor masks.
+
+  "The Program" refers to any copyrightable work licensed under this
+License.  Each licensee is addressed as "you".  "Licensees" and
+"recipients" may be individuals or organizations.
+
+  To "modify" a work means to copy from or adapt all or part of the work
+in a fashion requiring copyright permission, other than the making of an
+exact copy.  The resulting work is called a "modified version" of the
+earlier work or a work "based on" the earlier work.
+
+  A "covered work" means either the unmodified Program or a work based
+on the Program.
+
+  To "propagate" a work means to do anything with it that, without
+permission, would make you directly or secondarily liable for
+infringement under applicable copyright law, except executing it on a
+computer or modifying a private copy.  Propagation includes copying,
+distribution (with or without modification), making available to the
+public, and in some countries other activities as well.
+
+  To "convey" a work means any kind of propagation that enables other
+parties to make or receive copies.  Mere interaction with a user through
+a computer network, with no transfer of a copy, is not conveying.
+
+  An interactive user interface displays "Appropriate Legal Notices"
+to the extent that it includes a convenient and prominently visible
+feature that (1) displays an appropriate copyright notice, and (2)
+tells the user that there is no warranty for the work (except to the
+extent that warranties are provided), that licensees may convey the
+work under this License, and how to view a copy of this License.  If
+the interface presents a list of user commands or options, such as a
+menu, a prominent item in the list meets this criterion.
+
+  1. Source Code.
+
+  The "source code" for a work means the preferred form of the work
+for making modifications to it.  "Object code" means any non-source
+form of a work.
+
+  A "Standard Interface" means an interface that either is an official
+standard defined by a recognized standards body, or, in the case of
+interfaces specified for a particular programming language, one that
+is widely used among developers working in that language.
+
+  The "System Libraries" of an executable work include anything, other
+than the work as a whole, that (a) is included in the normal form of
+packaging a Major Component, but which is not part of that Major
+Component, and (b) serves only to enable use of the work with that
+Major Component, or to implement a Standard Interface for which an
+implementation is available to the public in source code form.  A
+"Major Component", in this context, means a major essential component
+(kernel, window system, and so on) of the specific operating system
+(if any) on which the executable work runs, or a compiler used to
+produce the work, or an object code interpreter used to run it.
+
+  The "Corresponding Source" for a work in object code form means all
+the source code needed to generate, install, and (for an executable
+work) run the object code and to modify the work, including scripts to
+control those activities.  However, it does not include the work's
+System Libraries, or general-purpose tools or generally available free
+programs which are used unmodified in performing those activities but
+which are not part of the work.  For example, Corresponding Source
+includes interface definition files associated with source files for
+the work, and the source code for shared libraries and dynamically
+linked subprograms that the work is specifically designed to require,
+such as by intimate data communication or control flow between those
+subprograms and other parts of the work.
+
+  The Corresponding Source need not include anything that users
+can regenerate automatically from other parts of the Corresponding
+Source.
+
+  The Corresponding Source for a work in source code form is that
+same work.
+
+  2. Basic Permissions.
+
+  All rights granted under this License are granted for the term of
+copyright on the Program, and are irrevocable provided the stated
+conditions are met.  This License explicitly affirms your unlimited
+permission to run the unmodified Program.  The output from running a
+covered work is covered by this License only if the output, given its
+content, constitutes a covered work.  This License acknowledges your
+rights of fair use or other equivalent, as provided by copyright law.
+
+  You may make, run and propagate covered works that you do not
+convey, without conditions so long as your license otherwise remains
+in force.  You may convey covered works to others for the sole purpose
+of having them make modifications exclusively for you, or provide you
+with facilities for running those works, provided that you comply with
+the terms of this License in conveying all material for which you do
+not control copyright.  Those thus making or running the covered works
+for you must do so exclusively on your behalf, under your direction
+and control, on terms that prohibit them from making any copies of
+your copyrighted material outside their relationship with you.
+
+  Conveying under any other circumstances is permitted solely under
+the conditions stated below.  Sublicensing is not allowed; section 10
+makes it unnecessary.
+
+  3. Protecting Users' Legal Rights From Anti-Circumvention Law.
+
+  No covered work shall be deemed part of an effective technological
+measure under any applicable law fulfilling obligations under article
+11 of the WIPO copyright treaty adopted on 20 December 1996, or
+similar laws prohibiting or restricting circumvention of such
+measures.
+
+  When you convey a covered work, you waive any legal power to forbid
+circumvention of technological measures to the extent such circumvention
+is effected by exercising rights under this License with respect to
+the covered work, and you disclaim any intention to limit operation or
+modification of the work as a means of enforcing, against the work's
+users, your or third parties' legal rights to forbid circumvention of
+technological measures.
+
+  4. Conveying Verbatim Copies.
+
+  You may convey verbatim copies of the Program's source code as you
+receive it, in any medium, provided that you conspicuously and
+appropriately publish on each copy an appropriate copyright notice;
+keep intact all notices stating that this License and any
+non-permissive terms added in accord with section 7 apply to the code;
+keep intact all notices of the absence of any warranty; and give all
+recipients a copy of this License along with the Program.
+
+  You may charge any price or no price for each copy that you convey,
+and you may offer support or warranty protection for a fee.
+
+  5. Conveying Modified Source Versions.
+
+  You may convey a work based on the Program, or the modifications to
+produce it from the Program, in the form of source code under the
+terms of section 4, provided that you also meet all of these conditions:
+
+    a) The work must carry prominent notices stating that you modified
+    it, and giving a relevant date.
+
+    b) The work must carry prominent notices stating that it is
+    released under this License and any conditions added under section
+    7.  This requirement modifies the requirement in section 4 to
+    "keep intact all notices".
+
+    c) You must license the entire work, as a whole, under this
+    License to anyone who comes into possession of a copy.  This
+    License will therefore apply, along with any applicable section 7
+    additional terms, to the whole of the work, and all its parts,
+    regardless of how they are packaged.  This License gives no
+    permission to license the work in any other way, but it does not
+    invalidate such permission if you have separately received it.
+
+    d) If the work has interactive user interfaces, each must display
+    Appropriate Legal Notices; however, if the Program has interactive
+    interfaces that do not display Appropriate Legal Notices, your
+    work need not make them do so.
+
+  A compilation of a covered work with other separate and independent
+works, which are not by their nature extensions of the covered work,
+and which are not combined with it such as to form a larger program,
+in or on a volume of a storage or distribution medium, is called an
+"aggregate" if the compilation and its resulting copyright are not
+used to limit the access or legal rights of the compilation's users
+beyond what the individual works permit.  Inclusion of a covered work
+in an aggregate does not cause this License to apply to the other
+parts of the aggregate.
+
+  6. Conveying Non-Source Forms.
+
+  You may convey a covered work in object code form under the terms
+of sections 4 and 5, provided that you also convey the
+machine-readable Corresponding Source under the terms of this License,
+in one of these ways:
+
+    a) Convey the object code in, or embodied in, a physical product
+    (including a physical distribution medium), accompanied by the
+    Corresponding Source fixed on a durable physical medium
+    customarily used for software interchange.
+
+    b) Convey the object code in, or embodied in, a physical product
+    (including a physical distribution medium), accompanied by a
+    written offer, valid for at least three years and valid for as
+    long as you offer spare parts or customer support for that product
+    model, to give anyone who possesses the object code either (1) a
+    copy of the Corresponding Source for all the software in the
+    product that is covered by this License, on a durable physical
+    medium customarily used for software interchange, for a price no
+    more than your reasonable cost of physically performing this
+    conveying of source, or (2) access to copy the
+    Corresponding Source from a network server at no charge.
+
+    c) Convey individual copies of the object code with a copy of the
+    written offer to provide the Corresponding Source.  This
+    alternative is allowed only occasionally and noncommercially, and
+    only if you received the object code with such an offer, in accord
+    with subsection 6b.
+
+    d) Convey the object code by offering access from a designated
+    place (gratis or for a charge), and offer equivalent access to the
+    Corresponding Source in the same way through the same place at no
+    further charge.  You need not require recipients to copy the
+    Corresponding Source along with the object code.  If the place to
+    copy the object code is a network server, the Corresponding Source
+    may be on a different server (operated by you or a third party)
+    that supports equivalent copying facilities, provided you maintain
+    clear directions next to the object code saying where to find the
+    Corresponding Source.  Regardless of what server hosts the
+    Corresponding Source, you remain obligated to ensure that it is
+    available for as long as needed to satisfy these requirements.
+
+    e) Convey the object code using peer-to-peer transmission, provided
+    you inform other peers where the object code and Corresponding
+    Source of the work are being offered to the general public at no
+    charge under subsection 6d.
+
+  A separable portion of the object code, whose source code is excluded
+from the Corresponding Source as a System Library, need not be
+included in conveying the object code work.
+
+  A "User Product" is either (1) a "consumer product", which means any
+tangible personal property which is normally used for personal, family,
+or household purposes, or (2) anything designed or sold for incorporation
+into a dwelling.  In determining whether a product is a consumer product,
+doubtful cases shall be resolved in favor of coverage.  For a particular
+product received by a particular user, "normally used" refers to a
+typical or common use of that class of product, regardless of the status
+of the particular user or of the way in which the particular user
+actually uses, or expects or is expected to use, the product.  A product
+is a consumer product regardless of whether the product has substantial
+commercial, industrial or non-consumer uses, unless such uses represent
+the only significant mode of use of the product.
+
+  "Installation Information" for a User Product means any methods,
+procedures, authorization keys, or other information required to install
+and execute modified versions of a covered work in that User Product from
+a modified version of its Corresponding Source.  The information must
+suffice to ensure that the continued functioning of the modified object
+code is in no case prevented or interfered with solely because
+modification has been made.
+
+  If you convey an object code work under this section in, or with, or
+specifically for use in, a User Product, and the conveying occurs as
+part of a transaction in which the right of possession and use of the
+User Product is transferred to the recipient in perpetuity or for a
+fixed term (regardless of how the transaction is characterized), the
+Corresponding Source conveyed under this section must be accompanied
+by the Installation Information.  But this requirement does not apply
+if neither you nor any third party retains the ability to install
+modified object code on the User Product (for example, the work has
+been installed in ROM).
+
+  The requirement to provide Installation Information does not include a
+requirement to continue to provide support service, warranty, or updates
+for a work that has been modified or installed by the recipient, or for
+the User Product in which it has been modified or installed.  Access to a
+network may be denied when the modification itself materially and
+adversely affects the operation of the network or violates the rules and
+protocols for communication across the network.
+
+  Corresponding Source conveyed, and Installation Information provided,
+in accord with this section must be in a format that is publicly
+documented (and with an implementation available to the public in
+source code form), and must require no special password or key for
+unpacking, reading or copying.
+
+  7. Additional Terms.
+
+  "Additional permissions" are terms that supplement the terms of this
+License by making exceptions from one or more of its conditions.
+Additional permissions that are applicable to the entire Program shall
+be treated as though they were included in this License, to the extent
+that they are valid under applicable law.  If additional permissions
+apply only to part of the Program, that part may be used separately
+under those permissions, but the entire Program remains governed by
+this License without regard to the additional permissions.
+
+  When you convey a copy of a covered work, you may at your option
+remove any additional permissions from that copy, or from any part of
+it.  (Additional permissions may be written to require their own
+removal in certain cases when you modify the work.)  You may place
+additional permissions on material, added by you to a covered work,
+for which you have or can give appropriate copyright permission.
+
+  Notwithstanding any other provision of this License, for material you
+add to a covered work, you may (if authorized by the copyright holders of
+that material) supplement the terms of this License with terms:
+
+    a) Disclaiming warranty or limiting liability differently from the
+    terms of sections 15 and 16 of this License; or
+
+    b) Requiring preservation of specified reasonable legal notices or
+    author attributions in that material or in the Appropriate Legal
+    Notices displayed by works containing it; or
+
+    c) Prohibiting misrepresentation of the origin of that material, or
+    requiring that modified versions of such material be marked in
+    reasonable ways as different from the original version; or
+
+    d) Limiting the use for publicity purposes of names of licensors or
+    authors of the material; or
+
+    e) Declining to grant rights under trademark law for use of some
+    trade names, trademarks, or service marks; or
+
+    f) Requiring indemnification of licensors and authors of that
+    material by anyone who conveys the material (or modified versions of
+    it) with contractual assumptions of liability to the recipient, for
+    any liability that these contractual assumptions directly impose on
+    those licensors and authors.
+
+  All other non-permissive additional terms are considered "further
+restrictions" within the meaning of section 10.  If the Program as you
+received it, or any part of it, contains a notice stating that it is
+governed by this License along with a term that is a further
+restriction, you may remove that term.  If a license document contains
+a further restriction but permits relicensing or conveying under this
+License, you may add to a covered work material governed by the terms
+of that license document, provided that the further restriction does
+not survive such relicensing or conveying.
+
+  If you add terms to a covered work in accord with this section, you
+must place, in the relevant source files, a statement of the
+additional terms that apply to those files, or a notice indicating
+where to find the applicable terms.
+
+  Additional terms, permissive or non-permissive, may be stated in the
+form of a separately written license, or stated as exceptions;
+the above requirements apply either way.
+
+  8. Termination.
+
+  You may not propagate or modify a covered work except as expressly
+provided under this License.  Any attempt otherwise to propagate or
+modify it is void, and will automatically terminate your rights under
+this License (including any patent licenses granted under the third
+paragraph of section 11).
+
+  However, if you cease all violation of this License, then your
+license from a particular copyright holder is reinstated (a)
+provisionally, unless and until the copyright holder explicitly and
+finally terminates your license, and (b) permanently, if the copyright
+holder fails to notify you of the violation by some reasonable means
+prior to 60 days after the cessation.
+
+  Moreover, your license from a particular copyright holder is
+reinstated permanently if the copyright holder notifies you of the
+violation by some reasonable means, this is the first time you have
+received notice of violation of this License (for any work) from that
+copyright holder, and you cure the violation prior to 30 days after
+your receipt of the notice.
+
+  Termination of your rights under this section does not terminate the
+licenses of parties who have received copies or rights from you under
+this License.  If your rights have been terminated and not permanently
+reinstated, you do not qualify to receive new licenses for the same
+material under section 10.
+
+  9. Acceptance Not Required for Having Copies.
+
+  You are not required to accept this License in order to receive or
+run a copy of the Program.  Ancillary propagation of a covered work
+occurring solely as a consequence of using peer-to-peer transmission
+to receive a copy likewise does not require acceptance.  However,
+nothing other than this License grants you permission to propagate or
+modify any covered work.  These actions infringe copyright if you do
+not accept this License.  Therefore, by modifying or propagating a
+covered work, you indicate your acceptance of this License to do so.
+
+  10. Automatic Licensing of Downstream Recipients.
+
+  Each time you convey a covered work, the recipient automatically
+receives a license from the original licensors, to run, modify and
+propagate that work, subject to this License.  You are not responsible
+for enforcing compliance by third parties with this License.
+
+  An "entity transaction" is a transaction transferring control of an
+organization, or substantially all assets of one, or subdividing an
+organization, or merging organizations.  If propagation of a covered
+work results from an entity transaction, each party to that
+transaction who receives a copy of the work also receives whatever
+licenses to the work the party's predecessor in interest had or could
+give under the previous paragraph, plus a right to possession of the
+Corresponding Source of the work from the predecessor in interest, if
+the predecessor has it or can get it with reasonable efforts.
+
+  You may not impose any further restrictions on the exercise of the
+rights granted or affirmed under this License.  For example, you may
+not impose a license fee, royalty, or other charge for exercise of
+rights granted under this License, and you may not initiate litigation
+(including a cross-claim or counterclaim in a lawsuit) alleging that
+any patent claim is infringed by making, using, selling, offering for
+sale, or importing the Program or any portion of it.
+
+  11. Patents.
+
+  A "contributor" is a copyright holder who authorizes use under this
+License of the Program or a work on which the Program is based.  The
+work thus licensed is called the contributor's "contributor version".
+
+  A contributor's "essential patent claims" are all patent claims
+owned or controlled by the contributor, whether already acquired or
+hereafter acquired, that would be infringed by some manner, permitted
+by this License, of making, using, or selling its contributor version,
+but do not include claims that would be infringed only as a
+consequence of further modification of the contributor version.  For
+purposes of this definition, "control" includes the right to grant
+patent sublicenses in a manner consistent with the requirements of
+this License.
+
+  Each contributor grants you a non-exclusive, worldwide, royalty-free
+patent license under the contributor's essential patent claims, to
+make, use, sell, offer for sale, import and otherwise run, modify and
+propagate the contents of its contributor version.
+
+  In the following three paragraphs, a "patent license" is any express
+agreement or commitment, however denominated, not to enforce a patent
+(such as an express permission to practice a patent or covenant not to
+sue for patent infringement).  To "grant" such a patent license to a
+party means to make such an agreement or commitment not to enforce a
+patent against the party.
+
+  If you convey a covered work, knowingly relying on a patent license,
+and the Corresponding Source of the work is not available for anyone
+to copy, free of charge and under the terms of this License, through a
+publicly available network server or other readily accessible means,
+then you must either (1) cause the Corresponding Source to be so
+available, or (2) arrange to deprive yourself of the benefit of the
+patent license for this particular work, or (3) arrange, in a manner
+consistent with the requirements of this License, to extend the patent
+license to downstream recipients.  "Knowingly relying" means you have
+actual knowledge that, but for the patent license, your conveying the
+covered work in a country, or your recipient's use of the covered work
+in a country, would infringe one or more identifiable patents in that
+country that you have reason to believe are valid.
+
+  If, pursuant to or in connection with a single transaction or
+arrangement, you convey, or propagate by procuring conveyance of, a
+covered work, and grant a patent license to some of the parties
+receiving the covered work authorizing them to use, propagate, modify
+or convey a specific copy of the covered work, then the patent license
+you grant is automatically extended to all recipients of the covered
+work and works based on it.
+
+  A patent license is "discriminatory" if it does not include within
+the scope of its coverage, prohibits the exercise of, or is
+conditioned on the non-exercise of one or more of the rights that are
+specifically granted under this License.  You may not convey a covered
+work if you are a party to an arrangement with a third party that is
+in the business of distributing software, under which you make payment
+to the third party based on the extent of your activity of conveying
+the work, and under which the third party grants, to any of the
+parties who would receive the covered work from you, a discriminatory
+patent license (a) in connection with copies of the covered work
+conveyed by you (or copies made from those copies), or (b) primarily
+for and in connection with specific products or compilations that
+contain the covered work, unless you entered into that arrangement,
+or that patent license was granted, prior to 28 March 2007.
+
+  Nothing in this License shall be construed as excluding or limiting
+any implied license or other defenses to infringement that may
+otherwise be available to you under applicable patent law.
+
+  12. No Surrender of Others' Freedom.
+
+  If conditions are imposed on you (whether by court order, agreement or
+otherwise) that contradict the conditions of this License, they do not
+excuse you from the conditions of this License.  If you cannot convey a
+covered work so as to satisfy simultaneously your obligations under this
+License and any other pertinent obligations, then as a consequence you may
+not convey it at all.  For example, if you agree to terms that obligate you
+to collect a royalty for further conveying from those to whom you convey
+the Program, the only way you could satisfy both those terms and this
+License would be to refrain entirely from conveying the Program.
+
+  13. Use with the GNU Affero General Public License.
+
+  Notwithstanding any other provision of this License, you have
+permission to link or combine any covered work with a work licensed
+under version 3 of the GNU Affero General Public License into a single
+combined work, and to convey the resulting work.  The terms of this
+License will continue to apply to the part which is the covered work,
+but the special requirements of the GNU Affero General Public License,
+section 13, concerning interaction through a network will apply to the
+combination as such.
+
+  14. Revised Versions of this License.
+
+  The Free Software Foundation may publish revised and/or new versions of
+the GNU General Public License from time to time.  Such new versions will
+be similar in spirit to the present version, but may differ in detail to
+address new problems or concerns.
+
+  Each version is given a distinguishing version number.  If the
+Program specifies that a certain numbered version of the GNU General
+Public License "or any later version" applies to it, you have the
+option of following the terms and conditions either of that numbered
+version or of any later version published by the Free Software
+Foundation.  If the Program does not specify a version number of the
+GNU General Public License, you may choose any version ever published
+by the Free Software Foundation.
+
+  If the Program specifies that a proxy can decide which future
+versions of the GNU General Public License can be used, that proxy's
+public statement of acceptance of a version permanently authorizes you
+to choose that version for the Program.
+
+  Later license versions may give you additional or different
+permissions.  However, no additional obligations are imposed on any
+author or copyright holder as a result of your choosing to follow a
+later version.
+
+  15. Disclaimer of Warranty.
+
+  THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY
+APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
+HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY
+OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM
+IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
+ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+  16. Limitation of Liability.
+
+  IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING
+WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS
+THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY
+GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE
+USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF
+DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD
+PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),
+EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGES.
+
+  17. Interpretation of Sections 15 and 16.
+
+  If the disclaimer of warranty and limitation of liability provided
+above cannot be given local legal effect according to their terms,
+reviewing courts shall apply local law that most closely approximates
+an absolute waiver of all civil liability in connection with the
+Program, unless a warranty or assumption of liability accompanies a
+copy of the Program in return for a fee.
+
+                     END OF TERMS AND CONDITIONS
+
+            How to Apply These Terms to Your New Programs
+
+  If you develop a new program, and you want it to be of the greatest
+possible use to the public, the best way to achieve this is to make it
+free software which everyone can redistribute and change under these terms.
+
+  To do so, attach the following notices to the program.  It is safest
+to attach them to the start of each source file to most effectively
+state the exclusion of warranty; and each file should have at least
+the "copyright" line and a pointer to where the full notice is found.
+
+    <one line to give the program's name and a brief idea of what it does.>
+    Copyright (C) <year>  <name of author>
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+Also add information on how to contact you by electronic and paper mail.
+
+  If the program does terminal interaction, make it output a short
+notice like this when it starts in an interactive mode:
+
+    <program>  Copyright (C) <year>  <name of author>
+    This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
+    This is free software, and you are welcome to redistribute it
+    under certain conditions; type `show c' for details.
+
+The hypothetical commands `show w' and `show c' should show the appropriate
+parts of the General Public License.  Of course, your program's commands
+might be different; for a GUI interface, you would use an "about box".
+
+  You should also get your employer (if you work as a programmer) or school,
+if any, to sign a "copyright disclaimer" for the program, if necessary.
+For more information on this, and how to apply and follow the GNU GPL, see
+<https://www.gnu.org/licenses/>.
+
+  The GNU General Public License does not permit incorporating your program
+into proprietary programs.  If your program is a subroutine library, you
+may consider it more useful to permit linking proprietary applications with
+the library.  If this is what you want to do, use the GNU Lesser General
+Public License instead of this License.  But first, please read
+<https://www.gnu.org/licenses/why-not-lgpl.html>.
+
+
+
+Kerosene-0.12-README.md
+
+# Kerosene v0.12.0-alpha
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/eb4a60bf-39e7-4843-a749-6da4acd803c0" alt="Kerosene.gg" width="55%">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e334a487-a930-4397-b0fb-c323354dacf3" alt="Kerosene menu: main menu, Player, Vehicle Mods, Vehicle Spawner and Menu Settings" width="100%">
+</p>
+
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=_8GTZNQ_laI"><b>▶ Watch the Kerosene 0.9.0 showcase</b></a>
+</p>
+
+A story-mode menu for **GTA VI** (Xbox Series build **1.0.2.1**) running under **VIctory**, **foxhound**, **darner**,
+**larp** (CNF, and its forks: GIMZZY's build, larp-amd, Nerr, MiniXS, LarpCity, bandaid), **Ocean Drive** or **Vodka**,
+built on the **ViceHook** SDK. Offline only.
+
+**[Download the latest release](https://kerosene.gg/download/)** · [kerosene.gg](https://kerosene.gg) · **Source:** [GitHub](https://github.com/ACDevkit/Kerosene) (mirror: [git.kerosene.gg/ACDevKit/Kerosene](https://git.kerosene.gg/ACDevKit/Kerosene))
+
+**Community:** [Discord](https://discord.gg/sDN7XhsYy7) · [Fluxer](https://fluxer.gg/FzUNNmdM) · [YouTube](https://www.youtube.com/@GetKerosene) · [X](https://x.com/KEROSENEGG)
+
+| Your build | You download |
+|---|---|
+| **VIctory**, **foxhound**, **Ocean Drive**, **darner** | [`Kerosene-<version>-victory-darner.zip`](https://kerosene.gg/download/victory-darner) |
+| **larp** (CNF) and its forks: GIMZZY's build, **larp-amd**, **Nerr**, **MiniXS**, LarpCity, **bandaid**; also **Vodka** | `Kerosene-<version>-larp.zip` from [kerosene.gg/download](https://kerosene.gg/download/) |
+
+Not sure? Download either one and run `install.bat`: it finds your game and tells you if it's the wrong zip.
+
+## New in 0.12.0
+
+**Jason and Lucia train from the menu.** Player > Jason & Lucia > **Training Levels**: each lead's **Strength**,
+**Cardio** and **Focus** level (1 to 4, as the phone's Fitness app shows them; Lucia's strength goes to her special 5),
+the completed workouts toward the next strength or cardio level, the points of each, and a lock per skill that holds
+across sessions. **Health & Fitness** shows Max Health, Max Stamina, Muscle and Weight for either lead and your health
+right now; a strength or cardio level set here gives or takes the +10 max health or stamina the game's own workouts
+give. **Max Out Training** puts all three at level 4 in one press, and each lead's levels show beside their name. After
+a strength change, save and load that save again to see the new body. Game build 1.0.2.1. Asked for by EgoHeroic (#168);
+built on Daniel210191's #134;
+max health and stamina and the reward per level from codeApe-7's #160; the muscle and weight attributes and their
+setter from Syarx's #100. Also: the training search no longer runs in the background when nothing needs it.
+
+**Spooner.** Place objects, vehicles and peds from a free camera, in the spirit of Menyoo's Object Spooner: main menu
+> **Spooner**, or **Spooner Mode** on its own hotkey (F6; F12 under darner, Home under larp, End under Nerr, F9 under
+MiniXS, F1 under Vodka). Point and click to select a prop, a car or a ped, hold to drag it, the wheel to push it nearer
+or farther and (with Shift / Alt / Ctrl) to turn it; place on ground, freeze, level, copy and delete, exact position
+and rotation, and attach to vehicles so other vehicles hit them. Spawn from about 4,800 object names (not every object
+in the game: GTA VI's name lists are obfuscated), every vehicle and ped, or any name or key. Every key can be changed.
+**Tab** (pad: **Y**) opens the **object browser** right in the camera: Recent, Objects, Vehicles, Peds and what you've
+Placed, with search; pick one and it spawns at the crosshair while the browser stays open for the next. It works fully
+on a **controller** too: left stick fly, right stick look, triggers up and down, A select and drag, and hold LB or RB
+with the right stick to **rotate** what you've selected (turn, tip, roll). By [Kyuhl](https://github.com/Kyuhl) (#106),
+first released as his [Spooner addon](https://github.com/Kyuhl/spooner-kerosene).
+
+**No more walking on the spot** in Spooner Mode, the freecam, Ghost Observer and Noclip: the game no longer gets the
+controller's sticks and buttons (or the keyboard) while your character is frozen.
+
+**Sandbox.** A new page of 24 toys for the world around you: **Tornado**, **Black Hole**, **Vehicle Gun**, **Super
+Punch**, **Ground Slam**, **Telekinesis**, **Shockwave**, **Force Field**, **Gravity Inverter**, **Car Rain**, **Ped
+Rain**, **Meteor Shower**, **Earthquake**, **Low-Gravity Cars**, the **Freeze, Gravity, Ragdoll and Money Guns**,
+**Ejector Seat**, **Dash**, **Fire Trail**, **Ignition Touch**, **Chain Explosions** and **Zombie Mode**, each with its
+own settings. Your vehicle and bodyguards are never caught, a story mission's peds and cars are never deleted, and
+Turn Everything Off stops them all. By [Gamen0ut](https://github.com/Gamen0ut) (#174), asked for by
+[Randomx6hype](https://github.com/Randomx6hype) (#126).
+
+**Spawn by Hash.** Spawner > **Spawn by Hash** takes any hash or name, typed or pasted with **Ctrl+V** (`0x8AB4E6C3`, a
+16-digit model key, `banshee`), asks the game what it is and names it, then offers what that kind can do: spawn a
+**vehicle**, spawn or become a **ped** or animal, spawn an **object** (props, with the object create Kyuhl wrote for his
+Spooner, #106), **wear** a
+clothing piece or accessory (on you or the NPC Inspector's ped), **fit** a vehicle part, **give** a weapon or apply a
+vehicle preset. Names that match several things are listed, and **Recent** keeps your last 20. Also in the Wardrobe as
+Wear by Hash. Ctrl+V works in every text box (Gamen0ut's #121).
+
+**Every piece NPCs wear, in the Wardrobe.** Wardrobe > Clothing > **Extra Pieces** now has the 10,001 pieces only the
+game's NPCs wear, in their colours: police and SWAT armor, duty belts, tactical helmets, military and security uniforms
+and the animal costumes with their heads, in groups for **Tactical & Military Gear**, **Police & Security Gear**, **Novelty Masks** (the Senator Mask and
+the rest), **Costumes** and **Uniforms & Workwear**. **Masks stay on:** a mask or piece the game put on no longer
+disappears when you use the Wardrobe or Put Clothes Back, and saved outfits keep everything you wear, whoever put it
+on. **Peds in 27 categories**, with **Celebrities & Cameos** (Kodak Black, Sexyy Red) and 11 models that weren't listed.
+Asked for by TheAngryPenguin. NPC pieces load through the kit of a ped model that wears them (the first piece from a kit
+takes a moment), an animal costume goes on with its head, and a pick answers at once instead of waiting on a piece the
+game can't load.
+
+**Restore Character (Failsafe).** Player > Model Changer (and the Wardrobe) > **Restore Character (Failsafe)**. Kerosene
+keeps a restore point for Jason and Lucia by itself, at the start of a session and right before your first change, only
+from a whole look (never an invisible one), plus the first good point, which later sessions never replace. **Restore
+Jason / Lucia / Both** brings the character back from it, head and body included, when they're invisible and nothing
+else works; then save the game so the fix sticks. From #149 by drako3333, discussion #140 by j4n3dyn4m1t3 and #101 by
+tomycrosound. Also: Wear Their Look and the Wardrobe never keep a look without a head or body as the character's clean
+look, and the Wardrobe holds less memory and does less work over a long session.
+
+**Swap Character, and no more getting stuck as the other lead.** Player > Jason & Lucia > **Swap Character** swaps you
+to the other lead where you stand (Bring Other Protagonist only moves them to you). Wear Their Look's **Match Body**
+swaps you for a look made for the other body; that swap is now remembered, and **Revert to Yourself** or **Restore
+Original Character** swaps you back, even after a restart. Before, a save made after it loaded you as the other lead
+with no way back. From the reports of players stuck as Lucia on the Kerosene Discord.
+
+**BuckMe money you can spend.** Player > Cash & Bank > **Add BuckMe** now pays into your BuckMe account the way the game
+books a deposit, so the money works for purchases, the ATM and family savings transfers (before, it only changed the number
+shown, and since the account limit rose with the story it didn't even show: #53). **Set BuckMe** is back, raising the
+balance to the amount, and **Lock BuckMe** pays back what you spend the same way. The account's own limit, which grows with
+the story, applies. From realKarasu's #98 and Størm's #125.
+
+**Reset Kerosene.** Settings > **Reset Kerosene**: **Reset Settings to Defaults** (every option, hotkey, Key Binding and
+the menu's look back to how Kerosene comes; your old settings are moved to `Kerosene\backup` and Kerosene reloads),
+**Reset Characters to Original** (Jason and Lucia back as they were before Kerosene, from their first good restore point)
+or **Reset Everything**. Saved outfits, NPCs, vehicles and places stay. Asked for in #101 by tomycrosound.
+
+## New in 0.11.1
+
+**The Vehicle section overhauled.** A **Mod Shop** with every slot of the car you're in and every part the game lists
+for it, by the game's own names: Full Upgrade (performance only), Random Look, Back to Stock, and the parts no shop
+sells for it (its police and service versions' parts, or any part in the game for that slot). **Wheels & Tires**: rims,
+81 tire sets, wheel and rim size in inches, width, camber, track width, offset, ride height, tire grip, sidewall and
+tread, Bulletproof Tires. **Saved Vehicles**: the car you're in saved 1:1 (version, paint, wrap, every part) in 10
+slots, up to 200. **Brake Power** 2x to 10x or Instant. **Every version of every vehicle**: Right on any vehicle in the
+Spawner lists its kits and all its presets (3,344 in the game), nine more versions get a row (Police Rhode, Police Garda,
+Lifeguard Verus...), and every vehicle has its real English name. Auto Repair no longer turns turrets back (#130). Built
+on Gamen0ut's #133 (the game's own part lists, from fraustiz's #128); asked for by kellne (#86).
+
+**Smooth again with Kerosene loaded.** Once Wear Their Look had been used, Kerosene could cost frames every session,
+even with the look off: a stutter on a fixed rhythm, and for some players 2 FPS until it was unloaded. That's fixed, and
+deleting `wear_look.ini` is no longer needed. Restore Original Character finishes in one go with a nail job on, a look of
+Jason's or Lucia's own model no longer leaves a rebuild loop behind, and when the game keeps putting a look back the
+guard stays paused until you press Restore. The menu no longer blacks out the game or freezes it (#47), and shows once
+with Lossless Scaling or Magpie (#61): ViceHook 0.3.4. A DualSense's adaptive triggers and light bar work again under
+LarpCity and larp's other forks (#108: the installer no longer adds SDL3.dll where larp reads PlayStation pads itself,
+and takes out the copy it added before). Snow is off by default. A few small hitches every second or two are gone for everyone too, and
+The menu window repaints only the part that changed (ViceHook 0.3.4), and `perf_log=1` in `settings.ini` logs what each of
+Kerosene's steps costs, and ViceHook's. Thanks to nathanielpj90-ctrl (#116, #117),
+GoodSmarts (#124), Syarx (#66), Eisbrecher17, olegend965 and BryanHf2 (#119) and Gage97022751 (#123). Also fixed:
+Heat during a chase (Gamen0ut, #114), Traffic and Pedestrian Density None that really empty the streets (akarakalp,
+#111; reported by ryleymcc, #52), and deleting a vehicle you sit in (akarakalp, #112). The black screen's cause and fix:
+DeVerino-DVR (#47, reported by lol9h); the double menu: SgtBlade and BlueRigby (#61).
+
+## New in 0.11.0
+
+**Become anyone and keep the story, outfits that come back 1:1, any menu row on a key, Auto Drive, Super Jump, Heat,
+and the menu in eight languages.**
+
+- **Wear Their Look:** look like any character while staying Jason or Lucia, so missions, the phone and shops keep
+  working; **Restore Original Character** always brings you back exactly as you were. A model you become fights like
+  your character, and **Phone Guard** stops the Contacts crash.
+- **Outfits 1:1:** saved outfits come back piece for piece in about a second, 15 slots and more; all 6,311 wardrobe
+  pieces are named and in the right lists, plus Extra Pieces and Jason's and Lucia's mission looks.
+- **Key Bindings:** any key, a combination like Alt+E or two pad buttons run any menu row with the menu closed. Every
+  hotkey can be a pad combo, and ViceHook's Reload Plugins can leave Insert.
+- **Remember Options:** your switches, numbers and lists come back every time you play.
+- **Player:** Heat (end the police search after a chase), Fast Health Regeneration, Armour Vest, Super Jump up to 50 m.
+- **Vehicles:** Auto Drive to the waypoint or any place, Grip, Vehicle Jump, a Police Siren on any car or bike.
+- **Languages:** French, German, Latin American Spanish, Brazilian Portuguese, Russian and Turkish join English and
+  Chinese, with the game's own names for clothing, vehicles and weapons.
+- **Also:** a reorganized menu (11 pages, each on one screen), an update check, NEW tags, a Christmas banner.
+
+Every change, with credits, is in the [changelog](CHANGELOG.md).
+
+## Install
+
+1. Download the zip for your build (the table at the top) from [kerosene.gg/download](https://kerosene.gg/download/).
+2. Extract it and double-click **`install.bat`**: **[1]** finds your game, or **[2]** drag in your emulator's .exe
+   ([which one?](#which-exe-do-i-drag-in)). It backs up what it replaces, needs no admin rights and nothing from the
+   internet.
+3. Start the game and press the menu key:
+
+| Emulator | Menu key |
+|---|---|
+| VIctory, foxhound, Ocean Drive | **F7** |
+| darner | **F6** |
+| larp, GIMZZY's build, larp-amd, LarpCity, MiniXS, bandaid, Vodka | **F4** |
+| Nerr | **F5** |
+| Any, on a pad | **RB + d-pad left** (R1 + left) |
+
+### Which .exe do I drag in?
+
+Start the game, press **Ctrl+Shift+Esc**, go to **Details**, right-click your emulator's .exe and pick **Open file
+location**: a folder opens with it selected. Close the game, run `install.bat`, press **2**, drag that .exe in and press
+Enter.
+
+**1. Find it.** Start the game, press **Ctrl+Shift+Esc**, go to **Details** and find your emulator's .exe (the table
+below says which one).
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5c43d157-2083-472a-81ad-18f623a956c4" alt="Task Manager's Details tab with larp.exe selected" width="100%">
+</p>
+
+**2. Open its folder.** Right-click it and pick **Open file location**: a folder opens with the .exe selected. Leave
+that folder open and close the game.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2d5fd303-1e26-4acd-b3f0-8b48de2f9c75" alt="Right-click larp.exe, Open file location: its folder opens with larp.exe selected" width="100%">
+</p>
+
+**3. Drag it in.** Run `install.bat`, press **2**, drag that .exe onto the window and press **Enter**.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3d3e0033-87cf-4ef2-8147-54eb56b41ba0" alt="install.bat: press 2, drag larp.exe in, press Enter" width="100%">
+</p>
+
+| Your build | Drag in | Zip |
+|---|---|---|
+| larp (CNF), GIMZZY's build, larp-amd, LarpCity, Nerr | `larp.exe` | larp |
+| Vodka | `vodka.exe` | larp |
+| bandaid | `bandaid.exe` | larp |
+| MiniXS | `MiniXS.exe` | larp |
+| VIctory | `victory.exe` | victory-darner |
+| foxhound | `foxhound.exe` | victory-darner |
+| Ocean Drive | `OceanDrive.exe` | victory-darner |
+| darner | `darner.exe` | victory-darner |
+
+Not a launcher (`vodka-launcher.exe`, `larp-launcher.exe`, `Nerr Launcher.exe`) and not the game's own .exe.
+
+**Updating:** close the game and double-click **`update.bat`** (in the zip and in your `Kerosene` folder). It finds
+every copy, checks the download against the release's SHA-256 list and keeps your settings. Installing by hand, per
+emulator, uninstalling and troubleshooting: [release/INSTALL.txt](release/INSTALL.txt) (larp and its forks:
+[release/INSTALL-larp.txt](release/INSTALL-larp.txt)), also in each zip. Keep only **one** copy of Kerosene in the mods
+folder. Linux: a user runs it on larp under Wine/Proton (install into larp's folder inside its Wine prefix).
+
+## Features
+
+- **Player:** God Mode, health regeneration, armour, No Ragdoll, Run Speed up to 5x, Super Jump, Unlimited Focus,
+  invisibility, wanted level (6 stars, lock), Heat, Criminal Profile, Training Levels and Relationship, Swap Character,
+  Noclip, First Person, cash and BuckMe (with locks)
+- **Model Changer:** become any of 2,540 peds in 27 categories (304 animals, with controls to attack, jump, call and fly), Wear Their
+  Look, Play as / Copy Nearest NPC, Saved NPCs, Saved Character Looks, Restore Character (Failsafe)
+- **Wardrobe:** the game's whole 6,311-piece catalog for Jason, Lucia and any ped, plus 10,001 NPC pieces (police,
+  SWAT and military gear, novelty masks, animal costumes), outfits 1:1 that keep everything worn, Character Looks, Take
+  Off Everything, Body Shape (EXP)
+- **Weapons:** every weapon by name, infinite ammo, explosive / incendiary rounds, one-hit kills, Loadouts
+- **Vehicles:** all 327 models by their real names, every version and preset (police, taxi, lifeguard, special kits),
+  a Mod Shop with every slot and part, Wheels & Tires, Saved Vehicles (1:1, up to 200), Brake Power, repair and
+  performance, custom paint, nitrous, Police Siren, Auto Drive, Grip, Vehicle Jump, fuel and keys, no trackers
+- **Spawner:** vehicles, peds and bodyguards that follow you and fight for you; Spawn by Hash: any vehicle, ped, object,
+  clothing piece, vehicle part, weapon or preset by its hash or name (Ctrl+V pastes)
+- **Teleport:** waypoint, undo, saved spots, 1,414 named places, coordinates; always lands on the ground
+- **World:** time and every weather type, Clear Area, Reveal Map, traffic and ped density, riots, gravity
+- **Director tools:** freecam, Ghost Observer, Clean Recording Mode, slow motion, speedometer, ESP and minimap blips,
+  1,424 animations, NPC Inspector
+- **Spooner:** place, drag, rotate, freeze and attach objects, vehicles and peds from a free camera (Spooner Mode has
+  its own hotkey), an object browser in the camera with search, about 4,800 object names plus every vehicle and ped;
+  every key can be changed, and it all works on a controller
+- **Sandbox:** 24 toys: Tornado, Black Hole, Vehicle Gun, Super Punch, Ground Slam, Telekinesis, Shockwave, Force Field,
+  Gravity Inverter, Car / Ped Rain, Meteor Shower, Earthquake, Low-Gravity Cars, Freeze / Gravity / Ragdoll / Money
+  Guns, Ejector Seat, Dash, Fire Trail, Ignition Touch, Chain Explosions, Zombie Mode
+- **Training Levels (game 1.0.2.1):** Player > Jason & Lucia > Training Levels. Each character's strength, cardio
+  and focus level and points, the completed workouts within a strength or cardio level, Max Out Training, and a lock
+  per skill that keeps its values between sessions. Health & Fitness: max health and stamina (+10 per level, as the
+  game's workouts give), muscle, weight and your health now. After a strength change, save and load that save again
+  to update the visible body.
+- **Menu:** Remember Options, Key Bindings, hotkeys on keyboard or pad, 8 languages, custom themes, addons, Reset
+  Kerosene (settings and characters back to how they were)
+
+Every feature, with its status, is in [docs/FEATURES.md](docs/FEATURES.md).
+
+**Badges:** no badge = checked in the game; **EXP** = built on natives not yet confirmed in game (Settings >
+Experimental Options locks them); **N/A** = no native for it in 1.0.2.1 yet (the row names the alternative).
+*Settings > Advanced > Diagnostics* checks the natives live.
+
+## Languages
+
+English (default), 简体中文 (by [xuanwoa](https://github.com/xuanwoa)), Français, Deutsch, Español (Latinoamérica),
+Português (Brasil), Русский and Türkçe: **Settings > Language**, then reload the plugins (saved as `language=fr-FR` and
+so on in `Kerosene\settings.ini`). Clothing, vehicle and weapon names are the game's own in each of its languages;
+anything not translated yet shows in English. To translate: [docs/TRANSLATING.md](docs/TRANSLATING.md).
+
+## Controls
+
+| | Keyboard | Pad (Xbox / PlayStation) |
+|---|---|---|
+| Open / close | F7 / F6 / F4 / F5 (see Install)* | RB + d-pad left (R1 + left)* |
+| Move / change value | Arrows (or Num 8 2 4 6) | d-pad |
+| Select / Back | Enter (Num 5) / Backspace or - (Num 0) | A / B (cross / circle) |
+| Ghost Observer / Noclip / First Person / Clean recording | F9 / F11 / F5 / F8 under VIctory* | two buttons you pick* |
+| Any row of the menu (Key Bindings) | a key or combination you pick | two buttons you pick |
+| Noclip, freecam | WASD, Space/E up, Ctrl/Q down, Shift fast, Alt slow | sticks, triggers |
+| Spooner Mode on / off | F6 (F12 under darner, Home under larp, End under Nerr, F9 under MiniXS, F1 under Vodka)* | two buttons you pick* |
+| In Spooner Mode | WASD, Space/E up, Q down, mouse look; left click select (hold to drag), right click deselect, wheel nearer / farther, Shift / Alt / Ctrl + wheel turn; G ground, F freeze, R level, C copy, V spawn again, T attach, Delete, Tab object browser. Change them on Spooner > Controls | left stick fly, right stick look, LT / RT down / up, A select (hold to drag), B deselect, LB / RB turn (hold + right stick: rotate freely), d-pad up / down nearer / farther, X ground, Start freeze, R3 level, d-pad left copy, d-pad right attach, View twice delete, Y object browser, L3 fast |
+
+\* Change them in **Settings > Hotkeys** (press a row, then the key, or hold one pad button and press another; Esc
+gives it no key). The automatic keys avoid each emulator's own; the full list is in
+[release/INSTALL.txt](release/INSTALL.txt). Xbox, PlayStation and Switch Pro pads work over USB or Bluetooth with nothing
+to install, and WASD still drives while the menu is open.
+
+## Addons
+
+Other plugins can add pages under **Addons**: drop the addon's `.asi` next to `Kerosene.asi`. Each can be switched off
+in Settings > Advanced > Addon Settings, and one that keeps crashing is switched off for you. Only install addons you
+trust. Making one takes a single C header and two functions: [docs/ADDONS.md](docs/ADDONS.md) and the examples in
+`examples\` (addon API by [NaVAWU](https://github.com/NaVAWU), [pull request #30](https://github.com/ACDevkit/Kerosene/pull/30)).
+
+## Known limits (alpha)
+
+Liveries and part upgrades, playing a single animation clip and skipping a mission have no native in 1.0.2.1 yet. While
+you play as another model the story can't find Jason or Lucia (use Wear Their Look instead). Cash is for build 1.0.2.1
+only. The full list, with reasons: [docs/KNOWN-LIMITS.md](docs/KNOWN-LIMITS.md).
+
+## Building from source
+
+Install Visual Studio 2022+ (or the Build Tools) with **Desktop development with C++** and double-click `build.bat`: it
+writes `build\Kerosene.asi`. `release.bat` also makes the two zips and their SHA-256 list in `dist\`. `build.bat lab`
+(or `build_lab.cmd`) builds in the developer lab (`lab.run` commands); release builds never have it. Every build carries
+its version info (Properties > Details), made from `src/version.h`. Details, the code layout and the research notes:
+[docs/DEVELOPING.md](docs/DEVELOPING.md).
+
+## Credits
+
+- [ViceHook](https://github.com/0x000NULL/vicehook) (MIT): the script hook Kerosene runs on (the zip's build is the
+  [`larp-support`](https://github.com/ACDevkit/vicehook/tree/larp-support) branch). ScriptHook VI's GTA VI NativeDB
+  (CC BY 4.0): native names. ViceViewerVI / OpenVI-CE name list (MIT): model names. vicerpf: the data scripts' archive
+  tool. [GTA VI Landmarks Data](https://map.gtadb.org) (CC BY 4.0) by gtadb.org and contributors: the positions in
+  `locations.txt` (reformatted, regions and categories added).
+- Code and pull requests: [xuanwoa](https://github.com/xuanwoa) (#15, the translation system and Chinese),
+  [wangziyi12939](https://github.com/wangziyi12939) (#15, CJK wrapping), [NaVAWU](https://github.com/NaVAWU) (#30, addons),
+  [woxa99](https://github.com/woxa99) (#20, Vodka, Play as Nearest NPC, Saved Character Looks, Add Cash from $0),
+  [Gamen0ut](https://github.com/Gamen0ut) (#54-#59, #62, #67, #70-#72, #109, #121: fuel and keys, Criminal Profile, Focus,
+  Relationship, Wanted Level, locks, Remember Options, Heat, Super Jump, Police Siren, Grip, Vehicle Jump, Key Bindings;
+  #114: Heat during a chase; #133: the game's part lists behind the Mod Shop; #121: Ctrl+V pastes; #174: the Sandbox),
+  [Daniel210191](https://github.com/Daniel210191) (#134, Training Levels),
+  [realKarasu](https://github.com/realKarasu) (#98, BuckMe paid in through the game's own transaction) and
+  [AC-Storm-YT](https://github.com/AC-Storm-YT) (#125, the same transaction's call details; reported in #53 by
+  [fulltunn101](https://github.com/fulltunn101), with Dantasstic's report and Nihtmaere's Kerosene-VN notes),
+  [codeApe-7](https://github.com/codeApe-7) (#160, max health and stamina and the reward per training level),
+  [fraustiz](https://github.com/fraustiz) (#128, Full Upgrade and the part lists' method),
+  [SixEyedVixen](https://github.com/SixEyedVixen) (#68, health regeneration and armour),
+  [nathanielpj90-ctrl](https://github.com/nathanielpj90-ctrl) (#116, #117: the Wear Their Look stutter's diagnosis and first fix,
+  and the nail job that kept Restore from finishing), [GoodSmarts](https://github.com/GoodSmarts) (#124, no guard after a
+  look of your own model), [Syarx](https://github.com/Syarx) (#66, fewer system calls per wardrobe read; #100, the muscle
+  and weight attributes and their setter behind Training Levels),
+  [DeVerino-DVR](https://github.com/DeVerino-DVR) (#47: why the menu blacked out the game, and the fix),
+  [akarakalp](https://github.com/akarakalp) (#94, #92, #51, #111, #112: Auto Drive, hotkeys, Turkish, Density None,
+  deleting a vehicle), [urattems](https://github.com/urattems)
+  (#80, French), Guilherme (#73, Brazilian Portuguese), [lixiangwuxian](https://github.com/lixiangwuxian) (#35,
+  Criminal Profile), [Kyuhl](https://github.com/Kyuhl) (#48, Reveal Map; #106, the Spooner and the object create behind it and Spawn by Hash), [Marek-Codex](https://github.com/Marek-Codex)
+  (#49, #23: larp keys, Vehicle Mods), [lemonteaau](https://github.com/lemonteaau) (#16, No Ragdoll),
+  [dschmidt10](https://github.com/dschmidt10) (#26, Character Looks), [nvianin](https://github.com/nvianin) (#1, wardrobe
+  for any ped), [arcalone](https://github.com/arcalone) (#13, Take Off Everything).
+- Reports and ideas: [EgoHeroic](https://github.com/EgoHeroic) (#168, strength, stamina and focus levels),
+  [Randomx6hype](https://github.com/Randomx6hype) (#126, the Sandbox's toys),
+  [BrianFinch-1](https://github.com/BrianFinch-1) (#75), [Shametal](https://github.com/Shametal) (#25),
+  [IAmZT90](https://github.com/IAmZT90) (#76), [xiaomingwa](https://github.com/xiaomingwa) (#89),
+  [kleokaye-del](https://github.com/kleokaye-del) (#40), [0x4D6174](https://github.com/0x4D6174) and
+  [joe85](https://github.com/joe85) (#41), [gtxyy](https://github.com/gtxyy) (#77, #78), [ryleymcc](https://github.com/ryleymcc)
+  (#52), [lol9h](https://github.com/lol9h) (#47), [SgtBlade](https://github.com/SgtBlade) and
+  [BlueRigby](https://github.com/BlueRigby) (#61), [PizzaTimeLOL](https://github.com/PizzaTimeLOL) (#135),
+  [fentmonster](https://github.com/fentmonster) (#108), TreehunterAPP (Discord), TheAngryPenguin (the NPC gear, masks and
+  costumes in the Wardrobe, and masks lost from outfits), [drako3333](https://github.com/drako3333) (#149) and
+  [j4n3dyn4m1t3](https://github.com/j4n3dyn4m1t3) (discussion #140): invisible Jason and Lucia after Wear Their Look,
+  [tomycrosound](https://github.com/tomycrosound) (#101, Reset Kerosene), a
+  Fluxer community user (the Reload Plugins key), [Eisbrecher17](https://github.com/Eisbrecher17),
+  [olegend965](https://github.com/olegend965) and [BryanHf2](https://github.com/BryanHf2) (#119),
+  [Gage97022751](https://github.com/Gage97022751) (#123), [kellne](https://github.com/kellne) (#86, vehicle tuning and
+  versions), [Maksim1235678901](https://github.com/Maksim1235678901) (#130, Auto Repair and turrets).
+- Research (no code taken unless noted): [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor)
+  (GPL-3.0-or-later, used with permission; KLVS and Z-ROX's research) for Body Shape; SixNG by holdmysocks (body-control
+  names); the [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod) by Sweet-Victory; VISE by
+  letilav0 and [KillianG/gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk) (MIT); [VIper](https://github.com/viper-community/viper);
+  [DurtyFree's GTA VI data dumps](https://github.com/DurtyFree/gta-vi-data-dumps) (also the check that all 327 vehicles are listed,
+  and the ped categories);
+  menyoo-dx12 (MIT, the part lists' method, via #128); worldsmith by worldsmithh;
+  [first-person-native](https://github.com/ChuangHoward902/first-person-native) (MIT); [openrage](https://github.com/ragetools/openrage)
+  (MIT); [oakboat/gta6master](https://github.com/oakboat/gta6master) (MIT); and the emulators' own sources (LarpCity,
+  larp-amd, MiniXS, Vodka, larp-dilih, foxhound, kilo-nvidia, darner, Ocean Drive).
+
+Each finding was checked against the game exe, and Kerosene's code is its own; `release\THIRD-PARTY.txt` has the
+details and licences. Not affiliated with Rockstar Games or Take-Two. Story mode only; Kerosene never touches online
+play. This repository contains no game files: the scripts in `tools/` read your own copy.
+
+## Licence
+
+Kerosene is MIT-licensed (`LICENSE`), copyright (c) 2026 ACDevkit and the Kerosene contributors. The official source is
+[github.com/ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) (mirrored at [git.kerosene.gg/ACDevKit/Kerosene](https://git.kerosene.gg/ACDevKit/Kerosene)) and the official site is [kerosene.gg](https://kerosene.gg).
+Forks and rebuilds are welcome under the MIT terms: keep the copyright and permission notice in `LICENSE`, and keep the
+third-party credits above and in `release\THIRD-PARTY.txt`, which carry their own terms (the NativeDB and the landmarks
+data need attribution under CC BY 4.0). Third-party parts keep their own licences.
+
+
+Kerosene-0.12-THIRD-PARTY.txt
+
+Third-party material in Kerosene
+================================
+
+ViceHook (MIT) - https://github.com/0x000NULL/vicehook
+  ViceHook.dll and, in the larp zip, bin\xinput1_4.dll (ViceHook's loader for larp) are built from the
+  larp-support branch of https://github.com/ACDevkit/vicehook: ViceHook 0.3.2 plus larp support,
+  SDL 3 pads and console / reload keys you can change (reports 0.3.3), offered upstream as a pull request.
+  Licence: ViceHook-LICENSE.txt. Its own third-party notes: ViceHook-NOTICE.md.
+
+SDL 3 (zlib) - https://libsdl.org, https://github.com/libsdl-org/SDL
+  In the larp zip only: sdl3\SDL3.dll, the official Windows x64 build of SDL 3.4.22, unchanged. install.bat puts it
+  into larp's bin folder only when there is no SDL3.dll there, so larp reads PlayStation, Switch and other pads.
+  Licence: SDL3-LICENSE.txt.
+
+GTA VI NativeDB from ScriptHook VI (CC BY 4.0) - https://github.com/modpapi/scripthook-vi
+  Native names and signatures, through ViceHook's natives.h, compiled into Kerosene.asi.
+  https://creativecommons.org/licenses/by/4.0/
+
+Wallet method (MIT) - KillianG/gta6-mod-sdk (src/game/wallet.cpp) and letilav0/VISE
+  (plugins/vise-menu/src/scarlett_runtime.cpp). Add Cash / Set Cash follow their finding of how to reach the cash
+  inventory item through the game's own functions: the item, the buckets and the function addresses for game build
+  1.0.2.1, and KillianG's byte checks before any call. Kerosene's code (src/wallet.cpp) is its own.
+  https://github.com/KillianG/gta6-mod-sdk  https://github.com/letilav0/VISE
+
+Paying a character (GPL-3.0-or-later, used as research) - worldsmith by worldsmithh and the worldsmith contributors.
+  Also research for Criminal Profile: worldsmith's core/src/character.rs names the profile condition 3 Irredeemable
+  (found by Gamen0ut, pull request #55).
+  Add Cash (0.10.1) pays the character you control the way worldsmith documented: the character's own inventory,
+  credited through the game's own transaction call, which creates the cash item when there is none (so it works from
+  $0). The addresses for game build 1.0.2.1 were found by woxa99 (github.com/woxa99, pull request #20). No worldsmith
+  code is included; Kerosene's code (src/wallet.cpp) is its own.
+
+Vehicle unlock without the Key Cloner (MIT) - oakboat/gta6master (src/vehicle_spawn.cpp); letilav0/VISE does the same
+  (unlock_and_clear_hotwire). No Key Needed and Unlock (No Key) (0.10.1, from Gamen0ut's pull request #54) make the
+  calls gta6master's unlocked spawn makes: lock state 1 through 0xF8A2AA2669087595, then 0xE0EF4FFB6A7C23C7 and
+  0xEF7185CF3B34C7C6 with FALSE to clear the two immobilizer bits. Kerosene's code (src/nokey.cpp) is its own.
+  https://github.com/oakboat/gta6master
+
+Fuel natives (MIT) - letilav0/VISE (docs/re-deep/vehicle-physics-controls-1.0.2.1.md)
+  Refuel and Infinite Fuel (0.10.1, pull request #54) use the natives and argument meanings VISE records for game build
+  1.0.2.1: _SET_PETROL_LEVEL_FRACTION 0x27AF2B2CB362AC7B, _SET_MIN_PETROL_LEVEL_FRACTION 0x6B5AE56CDDA2D72A and
+  _GET_VEHICLE_PETROL_CAPACITY_AND_LEVEL 0x9D3825FF88C2ACF0. Kerosene's code (src/fuel.cpp) is its own.
+  https://github.com/letilav0/VISE
+
+Vehicle Mods: paint catalog and nitrous (MIT) - letilav0/VISE (docs/re-deep/vehicle-paints-cosmetics-1.0.2.1.md,
+  docs/re-deep/vehicle-physics-controls-1.0.2.1.md, plugins/vise-menu/src/trainer.cpp)
+  Custom paint and nitrous (0.10.2, from Marek-Codex's pull request #23) use the mod-item catalog offsets, slot hashes
+  and nitrous natives VISE records for game build 1.0.2.1: g_ModItemCatalog 0x0AB83EB8, g_ItemDatabaseBase 0x0AB83EC0,
+  _GET_PURCHASABLE_PAINT_RGB 0xCC9674C536710C5C, _HAS_NITROUS 0xCAC43A3DF62352DD, _SET_NITROUS_LEVEL 0xF8608BD96BB7A1E7
+  and _OVERRIDE_NITROUS_CAPACITY 0x20040CD6E8318D64. Kerosene's code (src/vehmods.cpp, src/vehcustom.cpp) is its own.
+  https://github.com/letilav0/VISE
+
+Mod Shop part lists (MIT) - menyoo-dx12 v3.1.x (max_out_vehicle_lsc_mods), via fraustiz's issue #128 and Gamen0ut's
+  pull request #133
+  The Mod Shop (0.11.1) lists a vehicle's slots and the parts each slot accepts with the game's own functions that
+  menyoo-dx12 calls for game build 1.0.2.1: 0x03816DB0 (the car's slots), 0x03817190 (the parts for a slot) and
+  0x04D9C130 (the game's free for their data). Kerosene's code (src/vehmods.cpp, src/vehshop.cpp) is its own.
+
+Vehicle list check - DurtyFree/gta-vi-data-dumps (vehicles.json, build 1.0.2.1)
+  Used only to confirm that data/vehicles.txt lists every one of the game's 327 vehicle models; no data copied.
+
+Relationship and Criminal Profile (MIT) - oakboat/gta6master (src/player_progress.cpp)
+  Relationship (0.10.1, pull request #57) sets Jason and Lucia's relationship the way gta6master does: the relationship
+  object's range widened for the set call and put back at once, then the matching grade. Criminal Profile (pull requests
+  #35 and #55) picks gta6master's scores for each profile (0, -26, -56, -85). Kerosene's code (src/relationship.cpp,
+  src/criminal.cpp) is its own. The name of the Irredeemable condition (3) is from worldsmith (above).
+
+Weapon carry limits (MIT) - letilav0/VISE (docs/re-deep/inventory-weapons-combat-1.0.2.1) and KillianG/gta6-cheat-menu.
+  Loadouts and the lab's carry commands use VISE's finding of the weapon give request and the carry-limit fields
+  for game build 1.0.2.1 (CInventory + 0x190: long guns +0x234, handguns +0x238, the third kind +0x244), and
+  KillianG's notes on what the game does with a weapon past the limit. Rechecked against the game exe; Kerosene's
+  code (src/weapons.cpp, src/carry.cpp) is its own. https://github.com/letilav0/VISE  https://github.com/KillianG/gta6-cheat-menu
+
+First-person view method (MIT) - ChuangHoward902/first-person-native
+  First Person uses its finding for game build 1.0.2.1: the camera component's view-mode fields (+0x98 current,
+  +0xA8 requested, 2 = first person) and the call at RVA 0x4224457 that passes the component to the view-mode
+  switch. Kerosene's code (src/firstperson.cpp) is its own. https://github.com/ChuangHoward902/first-person-native
+
+Clear Area flags (MIT) - oakboat/gta6master (src/game_features.cpp, src/world_features.cpp)
+  World > Clear Area passes CLEAR_AREA the flags 0x0B5C0583 that gta6master passes (taken there from a reference
+  trainer), and Pedestrian Density also holds the ambient ped density native 0x1DF591DA54F2AAC0 as gta6master does.
+  Kerosene's code (src/world.cpp) is its own. https://github.com/oakboat/gta6master
+
+Character Looks method (GPL-3.0-or-later) - Sweet-Victory/protagonist-swap-mod (alpha 2.0, source/src/wears.rs)
+  Character Looks (pull request #26, by dschmidt10) follows its finding of which game routines put a ped into one of
+  its model's looks, and in which order, for game build 1.0.2.1: the default look (RVA 0x5B56080), the outfit record
+  and its stamp (0x2778940, +0x3D8) and DirectEquipItem in its whole-look mode (0x19E4E60). Rechecked against the game
+  exe; no code of the mod is included. Kerosene's code (src/looks.cpp) is its own.
+  https://github.com/Sweet-Victory/protagonist-swap-mod
+
+Body Shape method (GPL-3.0-or-later) - Modmee Character Editor by Modmee, built on the research of KLVS and Z-ROX
+  https://github.com/Modmee/modmee-character-editor
+  Wardrobe > Body Shape follows its method, used with its author's permission, for game build 1.0.2.1: the body-control
+  store (ped +0x9C ECS id, the entity look-up 0x04D9FA40, the component type globals 0x0ABC3B18, 0x099A9FE8 and
+  0x0A95DF30, the control list, count and values at +0x20, +0x50 and +0x68), the setter 0x04F95310, the size slots,
+  the skeleton-posing routine 0x04DA5740 and its bone, position, rotation and update routines (0x000746E0, 0x04FB4F10,
+  0x05129280, 0x04DA4DB0), the pose and copy jobs (0x048AB3F0, 0x048ADB00) behind standing height, and the face, fit and
+  bounce bones. Every routine's first bytes were rechecked against the game exe; Kerosene's code (src/bodyshape.cpp) is
+  its own.
+  Credit: KLVS and Z-ROX. The method and data the Modmee Character Editor is built on (the body-control store chain,
+  the setter and the bone look-up) are from Z-ROX, by KLVS and the Z-ROX contributors (GPL-3.0-or-later), whose
+  attribution notice is kept here as it asks:
+    Z-ROX (this menu, its features, its loader and settings window, and the tables and addresses worked out for it)
+    is by KLVS and the Z-ROX contributors. It is built on an upstream open framework, whose own copyright and licence
+    notices stay in place. Licence: GPL-3.0-or-later.
+    Additional term (GPL-3.0 section 7(b): preservation of author attributions): every copy, port, translation,
+    adaptation or other work that takes code, tables, addresses or texts from this source must keep this notice and
+    must visibly credit "KLVS and Z-ROX" in its documentation and in its about/credits text. No exceptions.
+  The names of the game's body controls (the Body Shape slider labels) come from SixNG by holdmysocks
+  (crates/sixng-core/src/bodyshape.rs, GPL-3.0), the library behind OpenVI by TheoBIET (GPL-3.0).
+
+Fight Like Your Character, Wear Their Look and Match Body (0.11.0; research only, no code included)
+  - letilav0/VISE (MIT, https://github.com/letilav0/VISE): the ped config flag numbers of game build 1.0.2.1 (the four
+    that keep a ped from fighting as the player: 25, 131, 197, 724), the brawling-style natives, and the protagonist
+    switch (_CHANGE_PLAYER_TO_PED into the other lead, and the waits around it) that Match Body uses.
+  - Sweet-Victory/protagonist-swap-mod (GPL-3.0-or-later): a lead staying themselves to the game in another
+    character's look, and that a lead built from another model lacks its brawling style.
+  - VIper (GPL-3.0-or-later, https://github.com/viper-community/viper): the ped attribute list its Ped Shared Assets
+    copies, behind the attribute ranks Fight Like Your Character copies.
+  Kerosene's code (src/asplayer.cpp, src/wearlook.cpp, src/looks.cpp, src/game.cpp) is its own.
+
+Ped bodies (data) - DurtyFree/gta-vi-data-dumps, https://github.com/DurtyFree/gta-vi-data-dumps
+  src/ped_bodies.inc (0.11.0) is generated from its peds.json (game build 1.0.2.1) by tools/re/gen_ped_bodies.py: for
+  each human model in peds.txt, the body it's built on (its FragName) and its scale, so Match Body can put a woman's
+  look on Lucia and a man's on Jason. Its ped data also showed which brawling style and health config the leads use.
+
+Ped categories (data) - DurtyFree/gta-vi-data-dumps, https://github.com/DurtyFree/gta-vi-data-dumps
+  Kerosene\peds.txt (0.12.0) is sorted by tools/gen_ped_categories.py from its peds.json (game build 1.0.2.1): each
+  ped's personality, relationship group and loadout put mission peds with gangs, police, security, military and the
+  rest; 2,164 of its unnamed records were named by matching their hashes against the name list below.
+
+Model names (MIT) - ViceViewerVI / OpenVI-CE public GTA VI name list.
+  Kerosene\vehicles.txt and Kerosene\peds.txt; the drawable names behind the NPC gear names in Extra Pieces (0.12.0).
+
+Blip natives and names (MIT) - openrage, https://github.com/ragetools/openrage
+  Game Minimap Blips use what openrage's GTA VI NativeDB and name lists (assets/gta6_script_names) record for
+  game build 1.0.2.1: the blip natives' arguments as the game's scripts pass them, and the blip style, icon and
+  modifier names Kerosene hashes. No openrage code is included.
+
+MinHook (BSD 2-Clause) - https://github.com/TsudaKageyu/minhook
+  Linked into ViceHook.dll. Copyright (C) 2009-2017 Tsuda Kageyu.
+
+GTA VI, Grand Theft Auto and Vice City are trademarks of Take-Two Interactive. Kerosene is not
+affiliated with or endorsed by Rockstar Games or Take-Two. No game code, data or assets are included.
+
+GTA VI Landmarks Data (CC BY 4.0)
+  Copyright (C) 2025-2026 GTADB.ORG and contributors - https://map.gtadb.org
+  Used for: the positions in Kerosene\locations.txt.
+  Changes: reformatted for Kerosene, regions and categories added, only places with a position kept.
+  License: https://creativecommons.org/licenses/by/4.0/
+
+Armour Vest - worldsmith by worldsmithh (GPL-3.0-or-later)
+  The Armour Vest (0.11.0, from SixEyedVixen's pull request #68) sets the player's armour profile the way worldsmith
+  does: the unnamed native 0x3A50383585BB93AA with joaat("standard_player_armour"), after the Wardrobe's Body Armor
+  vest is on. Only that call and its argument are used; Kerosene's code (src/player.cpp) is its own.
+  https://github.com/worldsmithh/WorldSmithTrainerVI
+
+Objects (Spawn by Hash, 0.12.0) - ViceHook's spawning notes, with ScriptHook VI's (CC BY 4.0)
+  Objects are created the way ViceHook's spawnObject creates them (https://github.com/ACDevkit/vicehook, docs/SPAWNING.md:
+  the object create task 0x5A67CA801EB43EC7 and VI_CREATE_OBJECT_ASYNC's cells), which builds on ScriptHook VI's
+  published notes (https://github.com/modpapi/scripthook-vi). Kyuhl wrote the same create for Kerosene first, for his
+  Spooner (github.com/Kyuhl, pull request #106). Kerosene's code (src/spawn.cpp, src/game.cpp) is its own.
+
+Training Levels: muscle and weight - worldsmith by worldsmithh (core/src/body.rs, GPL-3.0-or-later, used as research)
+  Health & Fitness (0.12.0) reads Jason's and Lucia's muscle (stat 29) and weight (stat 14) through the reader
+  0x5BEA2E0B99571F5A, the stats worldsmith documents; strength changes set the muscle with 0xC9441974E6FA0BD7, which
+  Syarx found for Kerosene (github.com/Syarx, pull request #100). Max health (30), max stamina (31) and the +10 per
+  level are codeApe-7's research (pull request #160), checked against the 1.0.2.1 Game Modes and Shared script
+  listings on leonidapedia.wiki. Only those numbers are used; no worldsmith code is included, and Kerosene's code
+  (src/training_data.cpp, src/training_menu.cpp, from Daniel210191's pull request #134) is its own.
+  https://github.com/worldsmithh/WorldSmithTrainerVI
+
+Heat tier hashes - worldsmith by worldsmithh (core/src/wanted.rs, GPL-3.0-or-later)
+  Clear Heat recognizes a police record by its heat tier, one of the six criminal-status hashes worldsmith lists
+  (0xDCE6E966, 0xB846A9F9, 0x79899614, 0x622EEB4E, 0x5D81EFFB, 0x9326A70C). Only those values are used; no worldsmith
+  code is (worldsmith's own heat clear goes through natives, which didn't clear it on 1.0.2.1). The record layout was
+  found in game (Gamen0ut, pull request #62). https://github.com/worldsmithh/WorldSmithTrainerVI
+
+Character widths - Selawik by Microsoft (SIL Open Font License 1.1)
+  The menu measures text with each character's advance width (src/ui.cpp kAdvance, 0.11.0), taken from Selawik, the
+  open font Microsoft made to Segoe UI's metrics (Regular and Bold, interpolated for Semibold). Only those numbers are
+  used; no font file is shipped. https://github.com/microsoft/Selawik
+
+
+Kerosene-MIT.txt
+
+MIT License
+
+Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Kerosene-README-and-credits.md
+
+# Kerosene v0.11.0-alpha
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/eb4a60bf-39e7-4843-a749-6da4acd803c0" alt="Kerosene.gg" width="55%">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/161b9acf-558c-43f5-8660-17a0b750fb2b" alt="Kerosene menu: main menu, Player, Vehicle Mods, Vehicle Spawner and Menu Settings" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=_8GTZNQ_laI"><b>▶ Watch the Kerosene 0.9.0 showcase</b></a>
+</p>
+
+A story-mode menu for **GTA VI** (Xbox Series build **1.0.2.1**) running under **VIctory**, **foxhound**, **darner**,
+**larp** (CNF, and its forks: GIMZZY's build, larp-amd, Nerr, MiniXS, LarpCity, bandaid), **Ocean Drive** or **Vodka**,
+built on the **ViceHook** SDK. Offline only.
+
+**[Download the latest release](https://kerosene.gg/download/)** · [kerosene.gg](https://kerosene.gg) · **Source:** [GitHub](https://github.com/ACDevkit/Kerosene) (mirror: [git.kerosene.gg/ACDevKit/Kerosene](https://git.kerosene.gg/ACDevKit/Kerosene))
+
+**Community:** [Discord](https://discord.gg/sDN7XhsYy7) · [Fluxer](https://fluxer.gg/FzUNNmdM) · [YouTube](https://www.youtube.com/@GetKerosene) · [X](https://x.com/KEROSENEGG)
+
+| Your build | You download |
+|---|---|
+| **VIctory**, **foxhound**, **Ocean Drive**, **darner** | [`Kerosene-<version>-victory-darner.zip`](https://kerosene.gg/download/victory-darner) |
+| **larp** (CNF) and its forks: GIMZZY's build, **larp-amd**, **Nerr**, **MiniXS**, LarpCity, **bandaid**; also **Vodka** | `Kerosene-<version>-larp.zip` from [kerosene.gg/download](https://kerosene.gg/download/) |
+
+Not sure? Download either one and run `install.bat`: it finds your game and tells you if it's the wrong zip.
+
+## New in 0.11.0
+
+**Become anyone and keep the story, outfits that come back 1:1, any menu row on a key, Auto Drive, Super Jump, Heat,
+and the menu in eight languages.**
+
+- **Wear Their Look:** look like any character while staying Jason or Lucia, so missions, the phone and shops keep
+  working; **Restore Original Character** always brings you back exactly as you were. A model you become fights like
+  your character, and **Phone Guard** stops the Contacts crash.
+- **Outfits 1:1:** saved outfits come back piece for piece in about a second, 15 slots and more; all 6,311 wardrobe
+  pieces are named and in the right lists, plus Extra Pieces and Jason's and Lucia's mission looks.
+- **Key Bindings:** any key, a combination like Alt+E or two pad buttons run any menu row with the menu closed. Every
+  hotkey can be a pad combo, and ViceHook's Reload Plugins can leave Insert.
+- **Remember Options:** your switches, numbers and lists come back every time you play.
+- **Player:** Heat (end the police search after a chase), Fast Health Regeneration, Armour Vest, Super Jump up to 50 m.
+- **Vehicles:** Auto Drive to the waypoint or any place, Grip, Vehicle Jump, a Police Siren on any car or bike.
+- **Languages:** French, German, Latin American Spanish, Brazilian Portuguese, Russian and Turkish join English and
+  Chinese, with the game's own names for clothing, vehicles and weapons.
+- **Also:** a reorganized menu (11 pages, each on one screen), an update check, NEW tags, a Christmas banner.
+
+Every change, with credits, is in the [changelog](CHANGELOG.md).
+
+## Install
+
+1. Download the zip for your build (the table at the top) from [kerosene.gg/download](https://kerosene.gg/download/).
+2. Extract it and double-click **`install.bat`**: **[1]** finds your game, or **[2]** drag in the file you start the
+   game with. It backs up what it replaces, needs no admin rights and nothing from the internet.
+3. Start the game and press the menu key:
+
+| Emulator | Menu key |
+|---|---|
+| VIctory, foxhound, Ocean Drive | **F7** |
+| darner | **F6** |
+| larp, GIMZZY's build, larp-amd, LarpCity, MiniXS, bandaid, Vodka | **F4** |
+| Nerr | **F5** |
+| Any, on a pad | **RB + d-pad left** (R1 + left) |
+
+**Updating:** close the game and double-click **`update.bat`** (in the zip and in your `Kerosene` folder). It finds
+every copy, checks the download against the release's SHA-256 list and keeps your settings. Installing by hand, per
+emulator, uninstalling and troubleshooting: [release/INSTALL.txt](release/INSTALL.txt) (larp and its forks:
+[release/INSTALL-larp.txt](release/INSTALL-larp.txt)), also in each zip. Keep only **one** copy of Kerosene in the mods
+folder. Linux: a user runs it on larp under Wine/Proton (install into larp's folder inside its Wine prefix).
+
+## Features
+
+- **Player:** God Mode, health regeneration, armour, No Ragdoll, Run Speed up to 5x, Super Jump, Unlimited Focus,
+  invisibility, wanted level (6 stars, lock), Heat, Criminal Profile and Relationship, Noclip, First Person, cash and
+  BuckMe (with locks)
+- **Model Changer:** become any of 2,535 peds (310 animals, with controls to attack, jump, call and fly), Wear Their
+  Look, Play as / Copy Nearest NPC, Saved NPCs, Saved Character Looks
+- **Wardrobe:** the game's whole 6,311-piece catalog for Jason, Lucia and any ped, outfits 1:1, Character Looks, Take
+  Off Everything, Body Shape (EXP)
+- **Weapons:** every weapon by name, infinite ammo, explosive / incendiary rounds, one-hit kills, Loadouts
+- **Vehicles:** all 327 models plus 20 police and service versions, repair and performance, custom paint, nitrous,
+  Police Siren, Auto Drive, Grip, Vehicle Jump, fuel and keys, no trackers
+- **Spawner:** vehicles, peds and bodyguards that follow you and fight for you
+- **Teleport:** waypoint, undo, saved spots, 1,414 named places, coordinates; always lands on the ground
+- **World:** time and every weather type, Clear Area, Reveal Map, traffic and ped density, riots, gravity
+- **Director tools:** freecam, Ghost Observer, Clean Recording Mode, slow motion, speedometer, ESP and minimap blips,
+  1,424 animations, NPC Inspector
+- **Menu:** Remember Options, Key Bindings, hotkeys on keyboard or pad, 8 languages, custom themes, addons
+
+Every feature, with its status, is in [docs/FEATURES.md](docs/FEATURES.md).
+
+**Badges:** no badge = checked in the game; **EXP** = built on natives not yet confirmed in game (Settings >
+Experimental Options locks them); **N/A** = no native for it in 1.0.2.1 yet (the row names the alternative).
+*Settings > Advanced > Diagnostics* checks the natives live.
+
+## Languages
+
+English (default), 简体中文 (by [xuanwoa](https://github.com/xuanwoa)), Français, Deutsch, Español (Latinoamérica),
+Português (Brasil), Русский and Türkçe: **Settings > Language**, then reload the plugins (saved as `language=fr-FR` and
+so on in `Kerosene\settings.ini`). Clothing, vehicle and weapon names are the game's own in each of its languages;
+anything not translated yet shows in English. To translate: [docs/TRANSLATING.md](docs/TRANSLATING.md).
+
+## Controls
+
+| | Keyboard | Pad (Xbox / PlayStation) |
+|---|---|---|
+| Open / close | F7 / F6 / F4 / F5 (see Install)* | RB + d-pad left (R1 + left)* |
+| Move / change value | Arrows (or Num 8 2 4 6) | d-pad |
+| Select / Back | Enter (Num 5) / Backspace or - (Num 0) | A / B (cross / circle) |
+| Ghost Observer / Noclip / First Person / Clean recording | F9 / F11 / F5 / F8 under VIctory* | two buttons you pick* |
+| Any row of the menu (Key Bindings) | a key or combination you pick | two buttons you pick |
+| Noclip, freecam | WASD, Space/E up, Ctrl/Q down, Shift fast, Alt slow | sticks, triggers |
+
+\* Change them in **Settings > Hotkeys** (press a row, then the key, or hold one pad button and press another; Esc
+gives it no key). The automatic keys avoid each emulator's own; the full list is in
+[release/INSTALL.txt](release/INSTALL.txt). Xbox, PlayStation and Switch Pro pads work over USB or Bluetooth with nothing
+to install, and WASD still drives while the menu is open.
+
+## Addons
+
+Other plugins can add pages under **Addons**: drop the addon's `.asi` next to `Kerosene.asi`. Each can be switched off
+in Settings > Advanced > Addon Settings, and one that keeps crashing is switched off for you. Only install addons you
+trust. Making one takes a single C header and two functions: [docs/ADDONS.md](docs/ADDONS.md) and the examples in
+`examples\` (addon API by [NaVAWU](https://github.com/NaVAWU), [pull request #30](https://github.com/ACDevkit/Kerosene/pull/30)).
+
+## Known limits (alpha)
+
+Liveries and part upgrades, playing a single animation clip and skipping a mission have no native in 1.0.2.1 yet. While
+you play as another model the story can't find Jason or Lucia (use Wear Their Look instead). Cash is for build 1.0.2.1
+only. The full list, with reasons: [docs/KNOWN-LIMITS.md](docs/KNOWN-LIMITS.md).
+
+## Building from source
+
+Install Visual Studio 2022+ (or the Build Tools) with **Desktop development with C++** and double-click `build.bat`: it
+writes `build\Kerosene.asi`. `release.bat` also makes the two zips and their SHA-256 list in `dist\`. Details, the code
+layout and the research notes: [docs/DEVELOPING.md](docs/DEVELOPING.md).
+
+## Credits
+
+- [ViceHook](https://github.com/0x000NULL/vicehook) (MIT): the script hook Kerosene runs on (the zip's build is the
+  [`larp-support`](https://github.com/ACDevkit/vicehook/tree/larp-support) branch). ScriptHook VI's GTA VI NativeDB
+  (CC BY 4.0): native names. ViceViewerVI / OpenVI-CE name list (MIT): model names. vicerpf: the data scripts' archive
+  tool. [GTA VI Landmarks Data](https://map.gtadb.org) (CC BY 4.0) by gtadb.org and contributors: the positions in
+  `locations.txt` (reformatted, regions and categories added).
+- Code and pull requests: [xuanwoa](https://github.com/xuanwoa) (#15, the translation system and Chinese),
+  [wangziyi12939](https://github.com/wangziyi12939) (#15, CJK wrapping), [NaVAWU](https://github.com/NaVAWU) (#30, addons),
+  [woxa99](https://github.com/woxa99) (#20, Vodka, Play as Nearest NPC, Saved Character Looks, Add Cash from $0),
+  [Gamen0ut](https://github.com/Gamen0ut) (#54-#59, #62, #67, #70-#72, #109: fuel and keys, Criminal Profile, Focus,
+  Relationship, Wanted Level, locks, Remember Options, Heat, Super Jump, Police Siren, Grip, Vehicle Jump, Key Bindings),
+  [SixEyedVixen](https://github.com/SixEyedVixen) (#68, health regeneration and armour),
+  [akarakalp](https://github.com/akarakalp) (#94, #92, #51: Auto Drive, hotkeys, Turkish), [urattems](https://github.com/urattems)
+  (#80, French), Guilherme (#73, Brazilian Portuguese), [lixiangwuxian](https://github.com/lixiangwuxian) (#35,
+  Criminal Profile), [Kyuhl](https://github.com/Kyuhl) (#48, Reveal Map), [Marek-Codex](https://github.com/Marek-Codex)
+  (#49, #23: larp keys, Vehicle Mods), [lemonteaau](https://github.com/lemonteaau) (#16, No Ragdoll),
+  [dschmidt10](https://github.com/dschmidt10) (#26, Character Looks), [nvianin](https://github.com/nvianin) (#1, wardrobe
+  for any ped), [arcalone](https://github.com/arcalone) (#13, Take Off Everything).
+- Reports and ideas: [BrianFinch-1](https://github.com/BrianFinch-1) (#75), [Shametal](https://github.com/Shametal) (#25),
+  [IAmZT90](https://github.com/IAmZT90) (#76), [xiaomingwa](https://github.com/xiaomingwa) (#89),
+  [kleokaye-del](https://github.com/kleokaye-del) (#40), [0x4D6174](https://github.com/0x4D6174) and
+  [joe85](https://github.com/joe85) (#41), [gtxyy](https://github.com/gtxyy) (#77, #78), TreehunterAPP (Discord), a
+  Fluxer community user (the Reload Plugins key).
+- Research (no code taken unless noted): [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor)
+  (GPL-3.0-or-later, used with permission; KLVS and Z-ROX's research) for Body Shape; SixNG by holdmysocks (body-control
+  names); the [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod) by Sweet-Victory; VISE by
+  letilav0 and [KillianG/gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk) (MIT); [VIper](https://github.com/viper-community/viper);
+  [DurtyFree's GTA VI data dumps](https://github.com/DurtyFree/gta-vi-data-dumps); worldsmith by worldsmithh;
+  [first-person-native](https://github.com/ChuangHoward902/first-person-native) (MIT); [openrage](https://github.com/ragetools/openrage)
+  (MIT); [oakboat/gta6master](https://github.com/oakboat/gta6master) (MIT); and the emulators' own sources (LarpCity,
+  larp-amd, MiniXS, Vodka, larp-dilih, foxhound, kilo-nvidia, darner, Ocean Drive).
+
+Each finding was checked against the game exe, and Kerosene's code is its own; `release\THIRD-PARTY.txt` has the
+details and licences. Not affiliated with Rockstar Games or Take-Two. Story mode only; Kerosene never touches online
+play. This repository contains no game files: the scripts in `tools/` read your own copy.
+
+## Licence
+
+Kerosene is MIT-licensed (`LICENSE`), copyright (c) 2026 ACDevkit and the Kerosene contributors. The official source is
+[github.com/ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) (mirrored at [git.kerosene.gg/ACDevKit/Kerosene](https://git.kerosene.gg/ACDevKit/Kerosene)) and the official site is [kerosene.gg](https://kerosene.gg).
+Forks and rebuilds are welcome under the MIT terms: keep the copyright and permission notice in `LICENSE`, and keep the
+third-party credits above and in `release\THIRD-PARTY.txt`, which carry their own terms (the NativeDB and the landmarks
+data need attribution under CC BY 4.0). Third-party parts keep their own licences.
+
+
+Kerosene-THIRD-PARTY.txt
+
+Third-party material in Kerosene
+================================
+
+ViceHook (MIT) - https://github.com/0x000NULL/vicehook
+  ViceHook.dll and, in the larp zip, bin\xinput1_4.dll (ViceHook's loader for larp) are built from the
+  larp-support branch of https://github.com/ACDevkit/vicehook: ViceHook 0.3.2 plus larp support,
+  SDL 3 pads and console / reload keys you can change (reports 0.3.3), offered upstream as a pull request.
+  Licence: ViceHook-LICENSE.txt. Its own third-party notes: ViceHook-NOTICE.md.
+
+SDL 3 (zlib) - https://libsdl.org, https://github.com/libsdl-org/SDL
+  In the larp zip only: sdl3\SDL3.dll, the official Windows x64 build of SDL 3.4.22, unchanged. install.bat puts it
+  into larp's bin folder only when there is no SDL3.dll there, so larp reads PlayStation, Switch and other pads.
+  Licence: SDL3-LICENSE.txt.
+
+GTA VI NativeDB from ScriptHook VI (CC BY 4.0) - https://github.com/modpapi/scripthook-vi
+  Native names and signatures, through ViceHook's natives.h, compiled into Kerosene.asi.
+  https://creativecommons.org/licenses/by/4.0/
+
+Wallet method (MIT) - KillianG/gta6-mod-sdk (src/game/wallet.cpp) and letilav0/VISE
+  (plugins/vise-menu/src/scarlett_runtime.cpp). Add Cash / Set Cash follow their finding of how to reach the cash
+  inventory item through the game's own functions: the item, the buckets and the function addresses for game build
+  1.0.2.1, and KillianG's byte checks before any call. Kerosene's code (src/wallet.cpp) is its own.
+  https://github.com/KillianG/gta6-mod-sdk  https://github.com/letilav0/VISE
+
+Paying a character (GPL-3.0-or-later, used as research) - worldsmith by worldsmithh and the worldsmith contributors.
+  Also research for Criminal Profile: worldsmith's core/src/character.rs names the profile condition 3 Irredeemable
+  (found by Gamen0ut, pull request #55).
+  Add Cash (0.10.1) pays the character you control the way worldsmith documented: the character's own inventory,
+  credited through the game's own transaction call, which creates the cash item when there is none (so it works from
+  $0). The addresses for game build 1.0.2.1 were found by woxa99 (github.com/woxa99, pull request #20). No worldsmith
+  code is included; Kerosene's code (src/wallet.cpp) is its own.
+
+Vehicle unlock without the Key Cloner (MIT) - oakboat/gta6master (src/vehicle_spawn.cpp); letilav0/VISE does the same
+  (unlock_and_clear_hotwire). No Key Needed and Unlock (No Key) (0.10.1, from Gamen0ut's pull request #54) make the
+  calls gta6master's unlocked spawn makes: lock state 1 through 0xF8A2AA2669087595, then 0xE0EF4FFB6A7C23C7 and
+  0xEF7185CF3B34C7C6 with FALSE to clear the two immobilizer bits. Kerosene's code (src/nokey.cpp) is its own.
+  https://github.com/oakboat/gta6master
+
+Fuel natives (MIT) - letilav0/VISE (docs/re-deep/vehicle-physics-controls-1.0.2.1.md)
+  Refuel and Infinite Fuel (0.10.1, pull request #54) use the natives and argument meanings VISE records for game build
+  1.0.2.1: _SET_PETROL_LEVEL_FRACTION 0x27AF2B2CB362AC7B, _SET_MIN_PETROL_LEVEL_FRACTION 0x6B5AE56CDDA2D72A and
+  _GET_VEHICLE_PETROL_CAPACITY_AND_LEVEL 0x9D3825FF88C2ACF0. Kerosene's code (src/fuel.cpp) is its own.
+  https://github.com/letilav0/VISE
+
+Vehicle Mods: paint catalog and nitrous (MIT) - letilav0/VISE (docs/re-deep/vehicle-paints-cosmetics-1.0.2.1.md,
+  docs/re-deep/vehicle-physics-controls-1.0.2.1.md, plugins/vise-menu/src/trainer.cpp)
+  Custom paint and nitrous (0.10.2, from Marek-Codex's pull request #23) use the mod-item catalog offsets, slot hashes
+  and nitrous natives VISE records for game build 1.0.2.1: g_ModItemCatalog 0x0AB83EB8, g_ItemDatabaseBase 0x0AB83EC0,
+  _GET_PURCHASABLE_PAINT_RGB 0xCC9674C536710C5C, _HAS_NITROUS 0xCAC43A3DF62352DD, _SET_NITROUS_LEVEL 0xF8608BD96BB7A1E7
+  and _OVERRIDE_NITROUS_CAPACITY 0x20040CD6E8318D64. Kerosene's code (src/vehmods.cpp, src/vehcustom.cpp) is its own.
+  https://github.com/letilav0/VISE
+
+Relationship and Criminal Profile (MIT) - oakboat/gta6master (src/player_progress.cpp)
+  Relationship (0.10.1, pull request #57) sets Jason and Lucia's relationship the way gta6master does: the relationship
+  object's range widened for the set call and put back at once, then the matching grade. Criminal Profile (pull requests
+  #35 and #55) picks gta6master's scores for each profile (0, -26, -56, -85). Kerosene's code (src/relationship.cpp,
+  src/criminal.cpp) is its own. The name of the Irredeemable condition (3) is from worldsmith (above).
+
+Weapon carry limits (MIT) - letilav0/VISE (docs/re-deep/inventory-weapons-combat-1.0.2.1) and KillianG/gta6-cheat-menu.
+  Loadouts and the lab's carry commands use VISE's finding of the weapon give request and the carry-limit fields
+  for game build 1.0.2.1 (CInventory + 0x190: long guns +0x234, handguns +0x238, the third kind +0x244), and
+  KillianG's notes on what the game does with a weapon past the limit. Rechecked against the game exe; Kerosene's
+  code (src/weapons.cpp, src/carry.cpp) is its own. https://github.com/letilav0/VISE  https://github.com/KillianG/gta6-cheat-menu
+
+First-person view method (MIT) - ChuangHoward902/first-person-native
+  First Person uses its finding for game build 1.0.2.1: the camera component's view-mode fields (+0x98 current,
+  +0xA8 requested, 2 = first person) and the call at RVA 0x4224457 that passes the component to the view-mode
+  switch. Kerosene's code (src/firstperson.cpp) is its own. https://github.com/ChuangHoward902/first-person-native
+
+Clear Area flags (MIT) - oakboat/gta6master (src/game_features.cpp, src/world_features.cpp)
+  World > Clear Area passes CLEAR_AREA the flags 0x0B5C0583 that gta6master passes (taken there from a reference
+  trainer), and Pedestrian Density also holds the ambient ped density native 0x1DF591DA54F2AAC0 as gta6master does.
+  Kerosene's code (src/world.cpp) is its own. https://github.com/oakboat/gta6master
+
+Character Looks method (GPL-3.0-or-later) - Sweet-Victory/protagonist-swap-mod (alpha 2.0, source/src/wears.rs)
+  Character Looks (pull request #26, by dschmidt10) follows its finding of which game routines put a ped into one of
+  its model's looks, and in which order, for game build 1.0.2.1: the default look (RVA 0x5B56080), the outfit record
+  and its stamp (0x2778940, +0x3D8) and DirectEquipItem in its whole-look mode (0x19E4E60). Rechecked against the game
+  exe; no code of the mod is included. Kerosene's code (src/looks.cpp) is its own.
+  https://github.com/Sweet-Victory/protagonist-swap-mod
+
+Body Shape method (GPL-3.0-or-later) - Modmee Character Editor by Modmee, built on the research of KLVS and Z-ROX
+  https://github.com/Modmee/modmee-character-editor
+  Wardrobe > Body Shape follows its method, used with its author's permission, for game build 1.0.2.1: the body-control
+  store (ped +0x9C ECS id, the entity look-up 0x04D9FA40, the component type globals 0x0ABC3B18, 0x099A9FE8 and
+  0x0A95DF30, the control list, count and values at +0x20, +0x50 and +0x68), the setter 0x04F95310, the size slots,
+  the skeleton-posing routine 0x04DA5740 and its bone, position, rotation and update routines (0x000746E0, 0x04FB4F10,
+  0x05129280, 0x04DA4DB0), the pose and copy jobs (0x048AB3F0, 0x048ADB00) behind standing height, and the face, fit and
+  bounce bones. Every routine's first bytes were rechecked against the game exe; Kerosene's code (src/bodyshape.cpp) is
+  its own.
+  Credit: KLVS and Z-ROX. The method and data the Modmee Character Editor is built on (the body-control store chain,
+  the setter and the bone look-up) are from Z-ROX, by KLVS and the Z-ROX contributors (GPL-3.0-or-later), whose
+  attribution notice is kept here as it asks:
+    Z-ROX (this menu, its features, its loader and settings window, and the tables and addresses worked out for it)
+    is by KLVS and the Z-ROX contributors. It is built on an upstream open framework, whose own copyright and licence
+    notices stay in place. Licence: GPL-3.0-or-later.
+    Additional term (GPL-3.0 section 7(b): preservation of author attributions): every copy, port, translation,
+    adaptation or other work that takes code, tables, addresses or texts from this source must keep this notice and
+    must visibly credit "KLVS and Z-ROX" in its documentation and in its about/credits text. No exceptions.
+  The names of the game's body controls (the Body Shape slider labels) come from SixNG by holdmysocks
+  (crates/sixng-core/src/bodyshape.rs, GPL-3.0), the library behind OpenVI by TheoBIET (GPL-3.0).
+
+Fight Like Your Character, Wear Their Look and Match Body (0.11.0; research only, no code included)
+  - letilav0/VISE (MIT, https://github.com/letilav0/VISE): the ped config flag numbers of game build 1.0.2.1 (the four
+    that keep a ped from fighting as the player: 25, 131, 197, 724), the brawling-style natives, and the protagonist
+    switch (_CHANGE_PLAYER_TO_PED into the other lead, and the waits around it) that Match Body uses.
+  - Sweet-Victory/protagonist-swap-mod (GPL-3.0-or-later): a lead staying themselves to the game in another
+    character's look, and that a lead built from another model lacks its brawling style.
+  - VIper (GPL-3.0-or-later, https://github.com/viper-community/viper): the ped attribute list its Ped Shared Assets
+    copies, behind the attribute ranks Fight Like Your Character copies.
+  Kerosene's code (src/asplayer.cpp, src/wearlook.cpp, src/looks.cpp, src/game.cpp) is its own.
+
+Ped bodies (data) - DurtyFree/gta-vi-data-dumps, https://github.com/DurtyFree/gta-vi-data-dumps
+  src/ped_bodies.inc (0.11.0) is generated from its peds.json (game build 1.0.2.1) by tools/re/gen_ped_bodies.py: for
+  each human model in peds.txt, the body it's built on (its FragName) and its scale, so Match Body can put a woman's
+  look on Lucia and a man's on Jason. Its ped data also showed which brawling style and health config the leads use.
+
+Model names (MIT) - ViceViewerVI / OpenVI-CE public GTA VI name list.
+  Kerosene\vehicles.txt and Kerosene\peds.txt.
+
+Blip natives and names (MIT) - openrage, https://github.com/ragetools/openrage
+  Game Minimap Blips use what openrage's GTA VI NativeDB and name lists (assets/gta6_script_names) record for
+  game build 1.0.2.1: the blip natives' arguments as the game's scripts pass them, and the blip style, icon and
+  modifier names Kerosene hashes. No openrage code is included.
+
+MinHook (BSD 2-Clause) - https://github.com/TsudaKageyu/minhook
+  Linked into ViceHook.dll. Copyright (C) 2009-2017 Tsuda Kageyu.
+
+GTA VI, Grand Theft Auto and Vice City are trademarks of Take-Two Interactive. Kerosene is not
+affiliated with or endorsed by Rockstar Games or Take-Two. No game code, data or assets are included.
+
+GTA VI Landmarks Data (CC BY 4.0)
+  Copyright (C) 2025-2026 GTADB.ORG and contributors - https://map.gtadb.org
+  Used for: the positions in Kerosene\locations.txt.
+  Changes: reformatted for Kerosene, regions and categories added, only places with a position kept.
+  License: https://creativecommons.org/licenses/by/4.0/
+
+Armour Vest - worldsmith by worldsmithh (GPL-3.0-or-later)
+  The Armour Vest (0.11.0, from SixEyedVixen's pull request #68) sets the player's armour profile the way worldsmith
+  does: the unnamed native 0x3A50383585BB93AA with joaat("standard_player_armour"), after the Wardrobe's Body Armor
+  vest is on. Only that call and its argument are used; Kerosene's code (src/player.cpp) is its own.
+  https://github.com/worldsmithh/WorldSmithTrainerVI
+
+Heat tier hashes - worldsmith by worldsmithh (core/src/wanted.rs, GPL-3.0-or-later)
+  Clear Heat recognizes a police record by its heat tier, one of the six criminal-status hashes worldsmith lists
+  (0xDCE6E966, 0xB846A9F9, 0x79899614, 0x622EEB4E, 0x5D81EFFB, 0x9326A70C). Only those values are used; no worldsmith
+  code is (worldsmith's own heat clear goes through natives, which didn't clear it on 1.0.2.1). The record layout was
+  found in game (Gamen0ut, pull request #62). https://github.com/worldsmithh/WorldSmithTrainerVI
+
+Character widths - Selawik by Microsoft (SIL Open Font License 1.1)
+  The menu measures text with each character's advance width (src/ui.cpp kAdvance, 0.11.0), taken from Selawik, the
+  open font Microsoft made to Segoe UI's metrics (Regular and Bold, interpolated for Semibold). Only those numbers are
+  used; no font file is shipped. https://github.com/microsoft/Selawik
+
+
+NativeDB-CC-BY-4.0.txt
+
+Attribution 4.0 International
+
+=======================================================================
+
+Creative Commons Corporation ("Creative Commons") is not a law firm and
+does not provide legal services or legal advice. Distribution of
+Creative Commons public licenses does not create a lawyer-client or
+other relationship. Creative Commons makes its licenses and related
+information available on an "as-is" basis. Creative Commons gives no
+warranties regarding its licenses, any material licensed under their
+terms and conditions, or any related information. Creative Commons
+disclaims all liability for damages resulting from their use to the
+fullest extent possible.
+
+Using Creative Commons Public Licenses
+
+Creative Commons public licenses provide a standard set of terms and
+conditions that creators and other rights holders may use to share
+original works of authorship and other material subject to copyright
+and certain other rights specified in the public license below. The
+following considerations are for informational purposes only, are not
+exhaustive, and do not form part of our licenses.
+
+     Considerations for licensors: Our public licenses are
+     intended for use by those authorized to give the public
+     permission to use material in ways otherwise restricted by
+     copyright and certain other rights. Our licenses are
+     irrevocable. Licensors should read and understand the terms
+     and conditions of the license they choose before applying it.
+     Licensors should also secure all rights necessary before
+     applying our licenses so that the public can reuse the
+     material as expected. Licensors should clearly mark any
+     material not subject to the license. This includes other CC-
+     licensed material, or material used under an exception or
+     limitation to copyright. More considerations for licensors:
+    wiki.creativecommons.org/Considerations_for_licensors
+
+     Considerations for the public: By using one of our public
+     licenses, a licensor grants the public permission to use the
+     licensed material under specified terms and conditions. If
+     the licensor's permission is not necessary for any reason--for
+     example, because of any applicable exception or limitation to
+     copyright--then that use is not regulated by the license. Our
+     licenses grant only permissions under copyright and certain
+     other rights that a licensor has authority to grant. Use of
+     the licensed material may still be restricted for other
+     reasons, including because others have copyright or other
+     rights in the material. A licensor may make special requests,
+     such as asking that all changes be marked or described.
+     Although not required by our licenses, you are encouraged to
+     respect those requests where reasonable. More considerations
+     for the public:
+    wiki.creativecommons.org/Considerations_for_licensees
+
+=======================================================================
+
+Creative Commons Attribution 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree
+to be bound by the terms and conditions of this Creative Commons
+Attribution 4.0 International Public License ("Public License"). To the
+extent this Public License may be interpreted as a contract, You are
+granted the Licensed Rights in consideration of Your acceptance of
+these terms and conditions, and the Licensor grants You such rights in
+consideration of benefits the Licensor receives from making the
+Licensed Material available under these terms and conditions.
+
+
+Section 1 -- Definitions.
+
+  a. Adapted Material means material subject to Copyright and Similar
+     Rights that is derived from or based upon the Licensed Material
+     and in which the Licensed Material is translated, altered,
+     arranged, transformed, or otherwise modified in a manner requiring
+     permission under the Copyright and Similar Rights held by the
+     Licensor. For purposes of this Public License, where the Licensed
+     Material is a musical work, performance, or sound recording,
+     Adapted Material is always produced where the Licensed Material is
+     synched in timed relation with a moving image.
+
+  b. Adapter's License means the license You apply to Your Copyright
+     and Similar Rights in Your contributions to Adapted Material in
+     accordance with the terms and conditions of this Public License.
+
+  c. Copyright and Similar Rights means copyright and/or similar rights
+     closely related to copyright including, without limitation,
+     performance, broadcast, sound recording, and Sui Generis Database
+     Rights, without regard to how the rights are labeled or
+     categorized. For purposes of this Public License, the rights
+     specified in Section 2(b)(1)-(2) are not Copyright and Similar
+     Rights.
+
+  d. Effective Technological Measures means those measures that, in the
+     absence of proper authority, may not be circumvented under laws
+     fulfilling obligations under Article 11 of the WIPO Copyright
+     Treaty adopted on December 20, 1996, and/or similar international
+     agreements.
+
+  e. Exceptions and Limitations means fair use, fair dealing, and/or
+     any other exception or limitation to Copyright and Similar Rights
+     that applies to Your use of the Licensed Material.
+
+  f. Licensed Material means the artistic or literary work, database,
+     or other material to which the Licensor applied this Public
+     License.
+
+  g. Licensed Rights means the rights granted to You subject to the
+     terms and conditions of this Public License, which are limited to
+     all Copyright and Similar Rights that apply to Your use of the
+     Licensed Material and that the Licensor has authority to license.
+
+  h. Licensor means the individual(s) or entity(ies) granting rights
+     under this Public License.
+
+  i. Share means to provide material to the public by any means or
+     process that requires permission under the Licensed Rights, such
+     as reproduction, public display, public performance, distribution,
+     dissemination, communication, or importation, and to make material
+     available to the public including in ways that members of the
+     public may access the material from a place and at a time
+     individually chosen by them.
+
+  j. Sui Generis Database Rights means rights other than copyright
+     resulting from Directive 96/9/EC of the European Parliament and of
+     the Council of 11 March 1996 on the legal protection of databases,
+     as amended and/or succeeded, as well as other essentially
+     equivalent rights anywhere in the world.
+
+  k. You means the individual or entity exercising the Licensed Rights
+     under this Public License. Your has a corresponding meaning.
+
+
+Section 2 -- Scope.
+
+  a. License grant.
+
+       1. Subject to the terms and conditions of this Public License,
+          the Licensor hereby grants You a worldwide, royalty-free,
+          non-sublicensable, non-exclusive, irrevocable license to
+          exercise the Licensed Rights in the Licensed Material to:
+
+            a. reproduce and Share the Licensed Material, in whole or
+               in part; and
+
+            b. produce, reproduce, and Share Adapted Material.
+
+       2. Exceptions and Limitations. For the avoidance of doubt, where
+          Exceptions and Limitations apply to Your use, this Public
+          License does not apply, and You do not need to comply with
+          its terms and conditions.
+
+       3. Term. The term of this Public License is specified in Section
+          6(a).
+
+       4. Media and formats; technical modifications allowed. The
+          Licensor authorizes You to exercise the Licensed Rights in
+          all media and formats whether now known or hereafter created,
+          and to make technical modifications necessary to do so. The
+          Licensor waives and/or agrees not to assert any right or
+          authority to forbid You from making technical modifications
+          necessary to exercise the Licensed Rights, including
+          technical modifications necessary to circumvent Effective
+          Technological Measures. For purposes of this Public License,
+          simply making modifications authorized by this Section 2(a)
+          (4) never produces Adapted Material.
+
+       5. Downstream recipients.
+
+            a. Offer from the Licensor -- Licensed Material. Every
+               recipient of the Licensed Material automatically
+               receives an offer from the Licensor to exercise the
+               Licensed Rights under the terms and conditions of this
+               Public License.
+
+            b. No downstream restrictions. You may not offer or impose
+               any additional or different terms or conditions on, or
+               apply any Effective Technological Measures to, the
+               Licensed Material if doing so restricts exercise of the
+               Licensed Rights by any recipient of the Licensed
+               Material.
+
+       6. No endorsement. Nothing in this Public License constitutes or
+          may be construed as permission to assert or imply that You
+          are, or that Your use of the Licensed Material is, connected
+          with, or sponsored, endorsed, or granted official status by,
+          the Licensor or others designated to receive attribution as
+          provided in Section 3(a)(1)(A)(i).
+
+  b. Other rights.
+
+       1. Moral rights, such as the right of integrity, are not
+          licensed under this Public License, nor are publicity,
+          privacy, and/or other similar personality rights; however, to
+          the extent possible, the Licensor waives and/or agrees not to
+          assert any such rights held by the Licensor to the limited
+          extent necessary to allow You to exercise the Licensed
+          Rights, but not otherwise.
+
+       2. Patent and trademark rights are not licensed under this
+          Public License.
+
+       3. To the extent possible, the Licensor waives any right to
+          collect royalties from You for the exercise of the Licensed
+          Rights, whether directly or through a collecting society
+          under any voluntary or waivable statutory or compulsory
+          licensing scheme. In all other cases the Licensor expressly
+          reserves any right to collect such royalties.
+
+
+Section 3 -- License Conditions.
+
+Your exercise of the Licensed Rights is expressly made subject to the
+following conditions.
+
+  a. Attribution.
+
+       1. If You Share the Licensed Material (including in modified
+          form), You must:
+
+            a. retain the following if it is supplied by the Licensor
+               with the Licensed Material:
+
+                 i. identification of the creator(s) of the Licensed
+                    Material and any others designated to receive
+                    attribution, in any reasonable manner requested by
+                    the Licensor (including by pseudonym if
+                    designated);
+
+                ii. a copyright notice;
+
+               iii. a notice that refers to this Public License;
+
+                iv. a notice that refers to the disclaimer of
+                    warranties;
+
+                 v. a URI or hyperlink to the Licensed Material to the
+                    extent reasonably practicable;
+
+            b. indicate if You modified the Licensed Material and
+               retain an indication of any previous modifications; and
+
+            c. indicate the Licensed Material is licensed under this
+               Public License, and include the text of, or the URI or
+               hyperlink to, this Public License.
+
+       2. You may satisfy the conditions in Section 3(a)(1) in any
+          reasonable manner based on the medium, means, and context in
+          which You Share the Licensed Material. For example, it may be
+          reasonable to satisfy the conditions by providing a URI or
+          hyperlink to a resource that includes the required
+          information.
+
+       3. If requested by the Licensor, You must remove any of the
+          information required by Section 3(a)(1)(A) to the extent
+          reasonably practicable.
+
+       4. If You Share Adapted Material You produce, the Adapter's
+          License You apply must not prevent recipients of the Adapted
+          Material from complying with this Public License.
+
+
+Section 4 -- Sui Generis Database Rights.
+
+Where the Licensed Rights include Sui Generis Database Rights that
+apply to Your use of the Licensed Material:
+
+  a. for the avoidance of doubt, Section 2(a)(1) grants You the right
+     to extract, reuse, reproduce, and Share all or a substantial
+     portion of the contents of the database;
+
+  b. if You include all or a substantial portion of the database
+     contents in a database in which You have Sui Generis Database
+     Rights, then the database in which You have Sui Generis Database
+     Rights (but not its individual contents) is Adapted Material; and
+
+  c. You must comply with the conditions in Section 3(a) if You Share
+     all or a substantial portion of the contents of the database.
+
+For the avoidance of doubt, this Section 4 supplements and does not
+replace Your obligations under this Public License where the Licensed
+Rights include other Copyright and Similar Rights.
+
+
+Section 5 -- Disclaimer of Warranties and Limitation of Liability.
+
+  a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+     EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+     AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+     ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+     IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+     WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+     PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+     ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+     KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+     ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+  b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+     TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+     NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+     INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+     COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+     USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+     ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+     DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+     IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+
+  c. The disclaimer of warranties and limitation of liability provided
+     above shall be interpreted in a manner that, to the extent
+     possible, most closely approximates an absolute disclaimer and
+     waiver of all liability.
+
+
+Section 6 -- Term and Termination.
+
+  a. This Public License applies for the term of the Copyright and
+     Similar Rights licensed here. However, if You fail to comply with
+     this Public License, then Your rights under this Public License
+     terminate automatically.
+
+  b. Where Your right to use the Licensed Material has terminated under
+     Section 6(a), it reinstates:
+
+       1. automatically as of the date the violation is cured, provided
+          it is cured within 30 days of Your discovery of the
+          violation; or
+
+       2. upon express reinstatement by the Licensor.
+
+     For the avoidance of doubt, this Section 6(b) does not affect any
+     right the Licensor may have to seek remedies for Your violations
+     of this Public License.
+
+  c. For the avoidance of doubt, the Licensor may also offer the
+     Licensed Material under separate terms or conditions or stop
+     distributing the Licensed Material at any time; however, doing so
+     will not terminate this Public License.
+
+  d. Sections 1, 5, 6, 7, and 8 survive termination of this Public
+     License.
+
+
+Section 7 -- Other Terms and Conditions.
+
+  a. The Licensor shall not be bound by any additional or different
+     terms or conditions communicated by You unless expressly agreed.
+
+  b. Any arrangements, understandings, or agreements regarding the
+     Licensed Material not stated herein are separate from and
+     independent of the terms and conditions of this Public License.
+
+
+Section 8 -- Interpretation.
+
+  a. For the avoidance of doubt, this Public License does not, and
+     shall not be interpreted to, reduce, limit, restrict, or impose
+     conditions on any use of the Licensed Material that could lawfully
+     be made without permission under this Public License.
+
+  b. To the extent possible, if any provision of this Public License is
+     deemed unenforceable, it shall be automatically reformed to the
+     minimum extent necessary to make it enforceable. If the provision
+     cannot be reformed, it shall be severed from this Public License
+     without affecting the enforceability of the remaining terms and
+     conditions.
+
+  c. No term or condition of this Public License will be waived and no
+     failure to comply consented to unless expressly agreed to by the
+     Licensor.
+
+  d. Nothing in this Public License constitutes or may be interpreted
+     as a limitation upon, or waiver of, any privileges and immunities
+     that apply to the Licensor or You, including from the legal
+     processes of any jurisdiction or authority.
+
+
+=======================================================================
+
+Creative Commons is not a party to its public
+licenses. Notwithstanding, Creative Commons may elect to apply one of
+its public licenses to material it publishes and in those instances
+will be considered the “Licensor.” The text of the Creative Commons
+public licenses is dedicated to the public domain under the CC0 Public
+Domain Dedication. Except for the limited purpose of indicating that
+material is shared under a Creative Commons public license or as
+otherwise permitted by the Creative Commons policies published at
+creativecommons.org/policies, Creative Commons does not authorize the
+use of the trademark "Creative Commons" or any other trademark or logo
+of Creative Commons without its prior written consent including,
+without limitation, in connection with any unauthorized modifications
+to any of its public licenses or any other arrangements,
+understandings, or agreements concerning use of licensed material. For
+the avoidance of doubt, this paragraph does not form part of the
+public licenses.
+
+Creative Commons may be contacted at creativecommons.org.
+
+
+
+OpenRage-MIT.txt
+
+MIT License
+
+Copyright (c) 2026 OpenRage contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+ViceHook-MIT.txt
+
+MIT License
+
+Copyright (c) 2026 Ethan Aldrich
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The MIT License covers ViceHook's own code. data/ and the generated
+sdk/inc/natives.h are under CC BY 4.0: see NOTICE.md.
+
+
+ViceHook-NOTICE.md
+
+# Third-party material
+
+## GTA VI NativeDB (CC BY 4.0)
+
+`data/natives-1794606036.json` is the GTA VI NativeDB from
+[ScriptHook VI](https://github.com/modpapi/scripthook-vi) (`nativedb/db/1794606036/native_table_full.json`,
+commit `505c54a`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+(`data/LICENSE-nativedb`). It is included unchanged.
+
+`sdk/inc/natives.h` and `src/native_table.inc` (the console's and tracer's name table) are adapted
+from it: `tools/gen_natives.py` turns each entry into a C++ wrapper and a table row.
+Names, ids, argument types and confidence come from that database; ViceHook binds each id to its
+handler in the running game itself.
+
+The licence covers only the rights its contributors hold in the database. It grants nothing over
+GTA VI or other Rockstar Games / Take-Two material or trademarks.
+
+No code from ScriptHook VI is used. `docs/SPAWNING.md` cites findings from its documentation, marked
+*(SHVI)* there.
+
+## MinHook (BSD 2-Clause)
+
+ViceHook links [MinHook](https://github.com/TsudaKageyu/minhook) v1.3.3 by Tsuda Kageyu, fetched at
+build time. Copyright (C) 2009-2017 Tsuda Kageyu. BSD 2-Clause licence; see its `LICENSE.txt`.
+
+## Lua 5.4.7 (MIT)
+
+ViceMenu.asi contains [Lua](https://www.lua.org) 5.4.7, fetched as source at build time and compiled unchanged (as
+C++); the build's `lua.exe` is the stock interpreter from the same source. Its licence:
+
+```
+Copyright (C) 1994-2024 Lua.org, PUC-Rio.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+## Game
+
+ViceHook contains no game code, data or assets. It needs your own dump of the game and
+VIctory to run it. GTA VI is a trademark of
+Take-Two Interactive. This project is not affiliated with Rockstar Games, Take-Two, the VIctory
+authors, or the authors of Script Hook V.

@@ -1,0 +1,17 @@
+# Whiteshark GTA VI dataset
+
+Start with the [offline index](index.html). For local searches clone with Git LFS, run `python restore.py` and open index.html. Keep the directories together.
+
+| Question | Start here |
+|---|---|
+| Which identifiers were in Skiller’s snapshot? | [Hashmap.txt](Hashmap.txt) · tab-separated, keep IDs as strings |
+| What does an English text label mean? | [Search 36,928 entries](string-search.html) |
+| Where do I find the extracted tables? | [Catalog](catalog/index.html) and [file index](catalog/contents.tsv) |
+| Which findings have supporting records? | [Research](research/index.html) and [table audit](research/table-audit.tsv) |
+| Which card locations were paired in game? | [Run 01–22 evidence](lookup/files/GTA-VI-Card-GUID-Pairings-R01-R22.tsv) |
+
+The [source snapshot list](catalog/sources.tsv) records versions and checksums. Counts overlap. A text match alone does not establish a safe edit. Use the Save Library for verified field behavior.
+
+This local research collection includes third-party archives, text and generated viewers. Preserve licenses and review redistribution rights before publishing. See [manifest](manifest.json) for file sizes and SHA-256 values.
+
+Run `python restore.py` from the repository root after cloning. It joins the large files offline and checks SHA-256 before installing each one. The manifest covers the restored workspace.

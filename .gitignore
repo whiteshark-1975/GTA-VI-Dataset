@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env*
+*.log
+*.key
+*.pem
+/catalog/sources/ItsMK1.zip
+/catalog/tables/puyodead1-129.js
+/catalog/tables/puyodead1-133.js

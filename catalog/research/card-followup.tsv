@@ -1,0 +1,184 @@
+﻿Inventory32	Collectible32	TeamKey	LibraryLabel	KeroseneLabel	WorldGUID64	MatchMethod	CatalogSource	Action
+0xcb0631aa	0xcd135d16	amhero	Great Uncle Sam & President Blunt (White)	Great Uncle Sam & President Blunt - White			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x097646b9	0x32f3cd36	amhero	Great Uncle Sam (Blue)	Great Uncle Sam - Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x89eac83e	0x1f9efe8f	amhero	Immigrantasma (Red)	Immigrantasma - Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x8e20947f	0xcca8c342	amhero	President Quinn (White)	President Quinn - White			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x34ab35e4	0x9da2089c	amhero	Right Wing (Red)	Right Wing - Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xcfd49d2a	0x43b480e2	amhero	The Educated Woman (Blue)	The Educated Woman - Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x4f9d7c7a	0x71eaf1c2	amhero	The Educated Woman (White)	The Educated Woman - White			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x1639e31a	0xa31a4dd7	amhero	They (Blue)	They - Blue	0xb2550e8b9b6ebdfc	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0x6ae549e5	0xc0216890	bywrestling	Axel Hughes	Axel Hughes - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xbf864e03	0x133604f0	bywrestling	Blood Smith	Blood Smith - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe9db31f9	0x627feb34	bywrestling	Cherry O' Glade	Cherry O' Glade - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x46186c24	0xcce23291	bywrestling	Chico Bonez	Chico Bonez - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x1cbb2946	0x2fa55a7c	bywrestling	Chrissy Deangelo	Chrissy Deangelo - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x19dac670	0x341ce88d	bywrestling	Danny McLean	Danny McLean - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xccd34222	0x4f1062af	bywrestling	J.D. Wild	J.D. Wild - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x46b3cc44	0x4cb81f91	bywrestling	Judas Sterling	Judas Sterling - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xb233299c	0x0ec8cc84	bywrestling	Katie K	Katie K - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0e13cd46	0x4de89038	bywrestling	L.Heavy	L.Heavy - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xc49f48cc	0x050c218c	bywrestling	Luke X	Luke X - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x249c15db	0x905b2dc8	bywrestling	Shovel	Shovel - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x9f5c4145	0x13947c0a	clubfutbol	Ellie Burke (Teal)	Ellie Burke - Teal			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x88bc8549	0xe31bef60	clubfutbol	Emma Croydon (Gold)	Emma Croydon - Gold	0x37afb2f51262c892	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xfedde7d3	0xd9558bac	clubfutbol	Emma Croydon (Pink)	Emma Croydon - Dusty Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x5e91eaf4	0x4f602f8c	clubfutbol	Gerry Northgate	Gerry Northgate - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x9aeef9fb	0x340f43ae	clubfutbol	Lupin Juarez	Lupin Juarez - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xb2247035	0xda632e8f	clubfutbol	Renata Vasquez (Silver)	Renata Vasquez - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x06bfc6f2	0xfa9daf56	corkers	Anthony Herndon (Bronze)	Anthony Herndon - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0f5bc280	0x0db76332	corkers	Anthony Herndon (Gold)	Anthony Herndon - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x78830409	0x31934269	corkers	Anthony Herndon (Silver)	Anthony Herndon - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x05d3d9b1	0x6789b250	corkers	Carlos Larios (Gold)	Carlos Larios - Gold	0xe1270f61f4106627	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xf1863692	0xb3d1bde1	corkers	Franklin Turner (Gold)	Franklin Turner - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xa2cdabc8	0x2feda9f6	corkers	Jesus De Fuente	Jesus De Fuente - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x63d7107b	0x59c57d17	corkers	Jonah Clemmons (Blue)	Jonah Clemmons - Navy Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x88099f20	0xd4fbc37a	corkers	Victor Maravilla	Victor Maravilla - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x38845506	0x5eab2610	delights	Amber	Amber - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xd91c0b2b	0xbadd9b00	delights	Chip	Chip - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xf4752c8b	0x800d7c8a	delights	Cleo	Cleo - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe1750eda	0x721099cd	delights	Crystal	Crystal - Standard #2			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x89a93886	0xc95e17b4	delights	Cyrus	Cyrus - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x50d26808	0x4c36ff68	delights	Daisy	Daisy - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x887ffef8	0xbb862ca0	delights	Harley	Harley - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0e0afdbc	0x1ef84be7	delights	Jason	Jason - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0bb1a300	0xb60960ed	delights	Kandi	Kandi - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x5ef96b24	0x3ff90023	delights	Lucky	Lucky - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x7da1611b	0xa8f8a6b2	delights	Mario	Mario - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x5f1cb75a	0x4e613e05	delights	Nevaeh	Nevaeh - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xbfe4bc01	0x24d59d1c	delights	Nicole	Nicole - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x1e0bb066	0x352aec78	delights	Perla	Perla - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x56239d87	0x94169672	delights	Thelma	Thelma - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xb1546ae4	0x22364108	delights	Tracy	Tracy - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xa8c93e54	0x20440a6a	delights	Vicki	Vicki - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x43400b21	0xc6d35567	eduni	Diagnosis (Orange)	Diagnosis - Orange			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xa8373218	0xfabee403	eduni	Diagnosis (Pink)	Diagnosis - Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x82cb8b85	0x455a340e	eduni	Dr. Placebo (Pink)	Dr. Placebo - Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x99165a10	0xef22a845	eduni	Femi-Nemesis (Bronze)	Femi-Nemesis - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x84243039	0xdd6228aa	eduni	Funny Bones (Orange)	Funny Bones - Orange			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x5ba22fad	0xf96fde74	eduni	General Surgeon (Orange)	General Surgeon - Orange			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xdc2dcd96	0xe33a6d7a	eduni	General Surgeon (Pink)	General Surgeon - Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xb9d063e0	0x2e58cad9	eduni	MR.I (Orange)	MR.I - Orange	0xbd713963439e4d44	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xe5d65d0f	0x58309dfa	eduni	Ratface (Bronze)	Ratface - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0b092b1f	0x8c87e1d5	eduni	Ratface (Silver)	Ratface - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe98e7441	0xe2e8ad2e	eduni	Right Wing (Bronze)	Right Wing - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x577d19cf	0x06c445b2	eduni	Side Effect (Blue)	Side Effect - Light Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xf33d98b8	0xe8031239	eduni	Vaccerine (Blue)	Vaccerine - Light Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x07e515bd	0x15dd4bcb	flamingos	Angel Cienfuegos (Pink)	Angel Cienfuegos - Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x02405be8	0xa90e42dc	flamingos	Elias Delgado (Silver)	Elias Delgado - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x3a6d15c5	0x97a50bc8	flamingos	Harold Toye (Pink)	Harold Toye - Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x86fccdfa	0xf0c56036	flamingos	Jude Flores	Jude Flores - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x1f3379b9	0x0d803ab7	flamingos	Julian Cruz (Gold)	Julian Cruz - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xd7de76b4	0x8cffb5bf	flamingos	Julian Cruz (Silver)	Julian Cruz - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x92b95c68	0x73d11232	flamingos	Sammy Woodsworth	Sammy Woodsworth - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x2e5be598	0xddb90a80	hooker	Angel (Bronze)	Angel - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xbafaa5d3	0x514a3436	hooker	Angel (Gold)	Angel - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x15b72301	0x81c6da2c	hooker	Angel (Silver)	Angel - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xd288a1a2	0x620d0c57	hooker	Bambi	Bambi - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x5b425ba6	0x9243f182	hooker	Beverly (Bronze)	Beverly - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x91fb76be	0xb071fa32	hooker	Beverly (Gold)	Beverly - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x7183c8b1	0xf694607c	hooker	Beverly (Silver)	Beverly - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xcabb9c7f	0xb1a147ee	hooker	Boris (Bronze)	Boris - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xaf9b613e	0x2a4de7b5	hooker	Boris (Gold)	Boris - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xc9ece599	0x5be3221a	hooker	Boris (Silver)	Boris - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x31148aaa	0xe1e95d20	hooker	Chastity	Chastity - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x47130b69	0x5300b78e	hooker	Crystal	Crystal - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x407b1422	0x2bf4af29	hooker	Diego	Diego - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x698340d0	0xe5ee1416	hooker	Drake (Bronze)	Drake - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x2d059fbd	0x74314490	hooker	Drake (Gold)	Drake - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xb29df0e0	0x2d2fae79	hooker	Drake (Silver)	Drake - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe4cb0a63	0x232a8d5d	hooker	Kalisha (Bronze)	Kalisha - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x3f3ee6fc	0x5d52749e	hooker	Kalisha (Gold)	Kalisha - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xcefe5c73	0xafa50449	hooker	Kalisha (Silver)	Kalisha - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x61d13e6d	0x48941959	hooker	Kalvyn	Kalvyn - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x4b19d735	0x4050b116	hooker	Sapphire (Bronze)	Sapphire - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xd346eb10	0x192e1dd8	hooker	Sapphire (Gold)	Sapphire - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xb4f81009	0xfd41e095	hooker	Sapphire (Silver)	Sapphire - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x759b992e	0xca690080	hooker	Skyla	Skyla - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x3ebdedf4	0x4d01e51d	joh	Brianna Blue (Red)	Brianna Blue - Deep Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x247ef803	0x514c6370	joh	Lexi Campbell (Gold)	Lexi Campbell - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x91cc9c06	0x55600f1e	joh	MonaLi$a (Gold)	MonaLi$a - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x773df4d1	0x1510a096	joh	Pricilla Pace (Silver)	Pricilla Pace - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xcc1c0c00	0x62afce89	joh	Vanessa (Gold)	Vanessa - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xa5f95e1f	0x6a66b4b9	joh	Zaria “RI RI” Luckett (Silver)	Zaria “RI RI” Luckett - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x2eb02a13	0xa88eb28c	manatees	Ali Zeidan	Ali Zeidan - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x515304c0	0xff938ecf	manatees	Anthony Ross (Green)	Anthony Ross - Green			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe171f9a2	0x7341ab52	manatees	Dominic Brizzolato (Bronze)	Dominic Brizzolato - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x7994df56	0x36e8d5b3	manatees	Georgie Macklerath (Silver)	Georgie Macklerath - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xf8f56e89	0xa18a53f9	manatees	John Morgan (Green)	John Morgan - Green			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xc9b0133c	0x64ef2d07	manatees	John Morgan (Pink)	John Morgan - Dusty Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x370e28e6	0xd477ad69	manatees	Maleek River (Gold)	Maleek River - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x2ed124e7	0x841cceb8	manatees	Tusi Taufua (Silver)	Tusi Taufua - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xfc687176	0x137b77d0	n1n	Aimie (Pink)	Aimie - Pink			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xd74b0660	0xc15610e6	n1n	Braelynn (Red)	Braelynn - Deep Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x65a0fdd0	0xf9675d91	n1n	Chrissie (Red)	Chrissie - Deep Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x93a5dec7	0x7329b6ad	n1n	Clarissa (Silver)	Clarissa - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x95743cc6	0x8a0d4170	n1n	Georgia (Purple)	Georgia - Purple			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x004f662a	0x41af7863	n1n	Jesenia (Gold)	Jesenia - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe8cf3a5e	0xddb0cb10	n1n	Jesenia (Silver)	Jesenia - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xc59ebb1c	0x8c307541	n1n	Julia (Bronze)	Julia - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xbbe76628	0x0da43565	n1n	Serena (Gold)	Serena - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x4d05c6d9	0x45c614ed	narcos	Beck R. Heffer (Silver)	Beck R. Heffer - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x4e2e7190	0x66f11953	narcos	Beck R. Heffer (Teal)	Beck R. Heffer - Teal	0x8cd1320dfe0b76f3	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0x7d4a0ad6	0x7020e158	narcos	Bryson Powers	Bryson Powers - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xb9e6e094	0x08fb3d65	narcos	Carl Kasey	Carl Kasey - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xed7c3d81	0xdb26cc1d	narcos	Christoph Schulz	Christoph Schulz - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x9dcd37f1	0xbfd206fb	narcos	Dylan Ezequiel Mack Jr. (Bronze)	Dylan Ezequiel Mack Jr. - Bronze	0xd7f7036ad4dbf595	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xae1b4ddc	0xd5badc22	narcos	Kyle Lewicki (Teal)	Kyle Lewicki - Teal			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x149f5044	0xdc287a59	narcos	Leroy Rook (Bronze)	Leroy Rook - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xf77fb98d	0x7f0a9519	narcos	Leroy Rook (Gold)	Leroy Rook - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x6eab07b0	0x351ae1d5	narcos	Leroy Rook (Silver)	Leroy Rook - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x52203263	0xe7937d92	narcos	Otis Adams (Silver)	Otis Adams - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x1c1f8026	0xc9d2ce29	panic	Chibuike Bello (Silver)	Chibuike Bello - Silver	0x070f1a8358eaa778	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xa231350d	0x41d0bdf5	panic	Jackson Belton	Jackson Belton - Standard	0xc68353a5d149e7d3	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0x991266e0	0x67dc8559	panic	Jakob Markic (Silver)	Jakob Markic - Silver	0x1086b4fc425cff79	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0x58818a33	0xd274f429	panic	Marquise Bernard	Marquise Bernard - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xccac60b4	0x6c6e29d4	panic	Oluwa Mohammed	Oluwa Mohammed - Standard	0x4cc1bcfd769e2164	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xc4f5a57b	0x2a7ad729	panic	Quinton Allen (Bronze)	Quinton Allen - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x70587277	0x2643e352	panic	Quinton Allen (Gold)	Quinton Allen - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0c673db7	0x2e054e23	panic	Quinton Allen (Silver)	Quinton Allen - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x5967ecc3	0xff358ccb	panic	Santiago Lopez	Santiago Lopez - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x808e9d20	0x46c45c76	panic	Terrance Ericks (Bronze)	Terrance Ericks - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x32f7896b	0xbfdb61e1	penetrators	Alexander Avain (Blue)	Alexander Avain - Navy Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x8c28c2ec	0x6594783f	penetrators	Demario Richardson (Gold)	Demario Richardson - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe429c235	0x263f5855	penetrators	Lamont Berry	Lamont Berry - Standard	0x074c7b7f898f6688	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0x2e558e5a	0x30545cfb	penetrators	Lev Volkov (Silver)	Lev Volkov - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xf3979bfc	0x79a860b4	penetrators	Noah Marcus (Gold)	Noah Marcus - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x9975b46e	0xd042a161	penetrators	Remy Herbert (Blue)	Remy Herbert - Navy Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x3e31c434	0x69818e68	penetrators	Remy Herbert (Orange)	Remy Herbert - Bright Orange			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0903d073	0xf2cc2369	penetrators	Remy Herbert (Silver)	Remy Herbert - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x48b77985	0x9e8c5f38	penetrators	Rion Yapa (Silver)	Rion Yapa - Silver	0x446c608f9ed740d4	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xea3c7ce9	0xe3f4df6e	penetrators	Wenyen Deng	Wenyen Deng - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xdd7f8869	0x305ea4a2	pounders	Dravy Mease (Red)	Dravy Mease - Deep Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x555cd5cd	0x9d8a7381	pounders	Dravy Mease (Yellow)	Dravy Mease - Yellow			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xbd7cd441	0x1f241309	pounders	Laki Maivia (Bronze)	Laki Maivia - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xd0a1d183	0x049e23a3	pounders	Lionel Taber	Lionel Taber - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xda23b97a	0x14bd4f01	pounders	Maximus Goldbart (Silver)	Maximus Goldbart - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x4d6e3aa6	0x5419be28	pounders	Randolph Topolski (Silver)	Randolph Topolski - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x91bd8f82	0xaaf44d24	ratface	Captain Kreuks (Maroon)	Captain Kreuks - Maroon			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x238528f0	0x6e1772d4	ratface	Death of Swallow (Blue)	Death of Swallow - Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x9e2266a3	0x62a4557c	ratface	Death of Swallow (Purple)	Death of Swallow - Purple	0x84e94dc6ba83cccc	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0xdc900c97	0x7e7c2259	ratface	Diddler (Purple)	Diddler - Purple	0xa67f4cba980fa6f8	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0x1c0dba86	0xc573f8fd	ratface	Illuminaughty (Maroon)	Illuminaughty - Maroon			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x2ef563bc	0x15b41cd5	ratface	Illuminaughty (Purple)	Illuminaughty - Purple			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x8a96cd39	0x8e68a5d2	ratface	Silver Age Betrayal (Maroon)	Silver Age Betrayal - Maroon			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x9ebe8542	0xb3760039	ratface	Swallow (Purple)	Swallow - Purple			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x8f37d463	0x5c5ff1a6	ratface	Wokester (Blue)	Wokester - Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x0eb577a1	0xb6e7969f	ratface	Wokester (Maroon)	Wokester - Maroon			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xfef89dda	0x46a57460	ratface	Wokester (Purple)	Wokester - Purple			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x5c01fda8	0x763592f8	swingers	Blake Balls (Silver)	Blake Balls - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xdab99f75	0x5ecd5d10	swingers	Christian Delgado	Christian Delgado - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x73a1cfc3	0xba057c5c	swingers	Duke King (Blue)	Duke King - Navy Blue			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x7e40edf3	0xc12ca6ff	swingers	Ichiro Yamada (Bronze)	Ichiro Yamada - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x441bb4dc	0x2f888f16	swingers	Ichiro Yamada (Gold)	Ichiro Yamada - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xaaeff334	0x2703387e	swingers	Ichiro Yamada (Silver)	Ichiro Yamada - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x061fac9b	0xa12d802f	swingers	Lalo Velasco (Bronze)	Lalo Velasco - Bronze			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x025ed890	0x470093f0	swingers	Lalo Velasco (Silver)	Lalo Velasco - Silver			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x8b3f214d	0x9c327f87	swingers	Mario Rugama (Red)	Mario Rugama - Deep Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x2b0478b0	0xf0531458	swingers	Ricardo Zamudio	Ricardo Zamudio - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x729a71cb	0x386388c3	wrath	Alvin Orlowski	Alvin Orlowski - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x63b264b3	0x32e13752	wrath	Anthony Poke II (Red)	Anthony Poke II - Deep Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x1dfbad65	0xb4a5d204	wrath	B'ryan Barnett (Gold)	B'ryan Barnett - Gold	0x00fb878a0105cd95	batch_route_order	ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Verify separately
+0x7fc1ef21	0x9878a8d4	wrath	Christian Yee (Red)	Christian Yee - Deep Red			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0xe4913175	0x2a1f8754	wrath	Dartanyon Pearson	Dartanyon Pearson - Standard			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x283423cb	0xe08f15a2	wrath	Robbie Stine (Gold)	Robbie Stine - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence
+0x89599be2	0x407d7114	wrath	Thien Trinh (Gold)	Thien Trinh - Gold			ACDevkit/Kerosene@317a47d0/src/items_catalog.inc	Find pickup evidence

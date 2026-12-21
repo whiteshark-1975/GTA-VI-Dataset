@@ -1,0 +1,197 @@
+﻿Slot definition ID	Source group	Source label	Incoming identifier	Incoming type	Name validation	Existing garage suffixes	Editor baseline
+0x1324c9da	Performance	Engine	engine	Content32.VehicleState.Part	Exact JOAAT of incoming name	engine: Engine	Editor modification slot
+0x3a25339a	Performance	Brakes	brakes	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x03bc4fb4	Performance	Transmission	Transmission	JOAAT32.UserSuppliedNormalizedPreimage.ReferenceOnly		transmission: Transmission	Editor modification slot
+0xe6de018f	Performance	Suspension	suspension	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xcf237743	Performance	Nitrous / Boost	Boost	JOAAT32.UserSuppliedNormalizedPreimage.ReferenceOnly		boost: Boost	Editor modification slot
+0xfb1f80ff	Performance	Engine Tune	handling	Opaque32Candidate.VehicleMetadataSchema	Exact JOAAT of incoming name		No exact existing suffix match
+0x9c0e774c	Performance	Weight	weight	Content32.Identifier.Uses(StatKey)	Exact JOAAT of incoming name		No exact existing suffix match
+0x473253ea	Performance	Drivetrain	drive	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xda2aa669	Performance	Induction	Induction	JOAAT32.UserSuppliedNormalizedPreimage.ReferenceOnly		induction: Induction	Editor modification slot
+0xba5dedee	Performance	Air Intakes	intakes	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	intakes: Intakes	Editor modification slot
+0x8a4a3454	Performance	Race Prep	race_prep	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x46e7a30f	Performance	Pro Builds	probuild_presets	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x235e97c9	Performance	Air Filter	power_mod_air_filter	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x3be36a74	Performance	Camshafts	power_mod_camshafts	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x21637767	Performance	Cooling	power_mod_cooling	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x895fe9cb	Performance	Cylinder Head	power_mod_cylinder_head	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x3850b474	Performance	Performance Exhaust	power_mod_exhaust	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x8a9adbb6	Performance	Exhaust Manifold	power_mod_exhaust_manifold	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x53964537	Performance	Fuel System	power_mod_fuel_system	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x6d5207fa	Performance	Ignition	power_mod_ignition	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x845694ee	Performance	Intake Manifold	power_mod_intake_manifold	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x2b3e2378	Performance	Pistons	power_mod_pistons	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xeff9f698	Performance	Valves	power_mod_valves	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x975ac445	Wheels & Tires	Rims	wheels	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x70cc453c	Wheels & Tires	Wheel Size	wheel_size	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x011a656d	Wheels & Tires	Wheel Size (Front)	wheel_size_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xf58f0e57	Wheels & Tires	Wheel Size (Rear)	wheel_size_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x39d5e253	Wheels & Tires	Rim Size	wheel_rim_size	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	wheel_rim_size: Wheel size	Editor modification slot
+0xc603838c	Wheels & Tires	Rim Size (Front)	wheel_rim_size_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x8cbb1281	Wheels & Tires	Rim Size (Rear)	wheel_rim_size_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xaff34718	Wheels & Tires	Wheel Width	wheel_width	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x5b3d6626	Wheels & Tires	Wheel Width (Front)	wheel_width_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x3e67c803	Wheels & Tires	Wheel Width (Rear)	wheel_width_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x22102152	Wheels & Tires	Camber	wheel_camber	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xf75a745a	Wheels & Tires	Camber (Front)	wheel_camber_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x96c92330	Wheels & Tires	Camber (Rear)	wheel_camber_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x2709d15c	Wheels & Tires	Track Width	wheel_spacing	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x45331854	Wheels & Tires	Track Width (Front)	wheel_spacing_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x7c20a488	Wheels & Tires	Track Width (Rear)	wheel_spacing_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x6132676b	Wheels & Tires	Rim Offset	wheel_rim_offset	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x53c722e4	Wheels & Tires	Rim Offset (Front)	wheel_rim_offset_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x3db98196	Wheels & Tires	Rim Offset (Rear)	wheel_rim_offset_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x8b99c9bc	Wheels & Tires	Wheel Spacing	wheel_suspension_spacing	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xe2cc7268	Wheels & Tires	Wheel Spacing (Front)	wheel_suspension_spacing_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x79259ac6	Wheels & Tires	Wheel Spacing (Rear)	wheel_suspension_spacing_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x5dabd1fe	Wheels & Tires	Ride Height (Front)	suspension_front	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xd2ba6a19	Wheels & Tires	Ride Height (Rear)	suspension_rear	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x90c4ff07	Wheels & Tires	Tires	tyre_presets	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	tyre_presets: tyre_presets	Existing inspection slot
+0x113e14bb	Wheels & Tires	Tires (Rear)	tyre_presets_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x17937b6a	Wheels & Tires	Tire Sidewall	tyres_wall	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x892f1b11	Wheels & Tires	Tire Tread	tyres_tread	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x40665bb5	Wheels & Tires	Tire Grip	tyres_performance	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xbcbda116	Wheels & Tires	Tire Removal	tyre_remove	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x1e262ed5	Wheels & Tires	Tire Lettering	tyres_sidewall_sticker	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	tyres_sidewall_sticker: Tyre lettering	Editor modification slot
+0x07be9004	Wheels & Tires	Center Caps	rims_stickers_centercap	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x9a861297	Wheels & Tires	Rim Cap Stickers	wheel_rim_cap_sticker	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x607f6345	Wheels & Tires	Rim Livery	livery_wheel_rims	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xe3bfb1ac	Wheels & Tires	Rim Colorway	manufacturer_wheel_colourway	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x9377c44b	Wheels & Tires	Factory Rims	manufacturer_wheel_layouts	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x69916bd7	Wheels & Tires	Rim Paint Type	manufacturer_wheel_paint_type	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x814a6407	Wheels & Tires	Brake Discs	brakediscs	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	brakediscs: brakediscs	Existing inspection slot
+0xe2f7859b	Wheels & Tires	Calipers	calipers	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xddb76582	Wheels & Tires	Caliper Stickers	calipers_sticker	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xec1ec086	Wheels & Tires	Caliper Angle (Front)	caliper_front_angle	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x13a1a102	Wheels & Tires	Caliper Angle (Rear)	caliper_rear_angle	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x7280f71f	Wheels & Tires	Brake Sets	brake_presets	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xfdb508cb	Paint & Wraps	Primary Paint	paint1_colour	Opaque32Candidate.VehicleModGroup	Exact JOAAT of incoming name		No exact existing suffix match
+0x96853611	Paint & Wraps	Secondary Paint	paint2_colour	Opaque32Candidate.VehicleModGroup	Exact JOAAT of incoming name		No exact existing suffix match
+0x5a3d8325	Paint & Wraps	Pearlescent / Third Paint	paint3_colour	Opaque32Candidate.VehicleModGroup	Exact JOAAT of incoming name		No exact existing suffix match
+0xe2a9482f	Paint & Wraps	Fourth Paint	paint4_colour	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xca4430c4	Paint & Wraps	Fifth Paint	paint5_colour	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x6111a819	Paint & Wraps	Primary Premix	paint1_premix	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x0ee0d415	Paint & Wraps	Secondary Premix	paint2_premix	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xaf7c31ec	Paint & Wraps	Third Premix	paint3_premix	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x6b7cd98d	Paint & Wraps	Fourth Premix	paint4_premix	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xfcc27e2b	Paint & Wraps	Fifth Premix	paint5_premix	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x45080836	Paint & Wraps	Factory Paint	manufacturer_paint	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	manufacturer_paint: manufacturer_paint	Existing inspection slot
+0x1b060a0c	Paint & Wraps	Paint Type	manufacturer_paint_type	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x805d8f10	Paint & Wraps	Livery / Wrap	livery	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	livery: Livery	Editor modification slot
+0x46268fee	Paint & Wraps	Livery Layer 2	livery_layer_2	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xd2d6addc	Paint & Wraps	Trim	manufacturer_trim_presets	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xca4ad6f8	Paint & Wraps	Stickers	stickers	JOAAT32.VehicleModDefinition.Group.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x22c10b34	Paint & Wraps	Sticker	sticker	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xfa976e8f	Paint & Wraps	Partner Tags	vehicle_tags_partner	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x316ce5e1	Paint & Wraps	Boat Name	sign_boat_name	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x1a98695d	Paint & Wraps	Boat Number	sign_boat_number	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xcba0b672	Paint & Wraps	Boat Number Removal	sign_boat_number_remove	Content32.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x578de5e6	Paint & Wraps	Sign Colour	sign_colour_override	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x0de015ea	Paint & Wraps	Emergency Number	sign_emg_number	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xd73595a6	Paint & Wraps	Flight Number	sign_flight_number	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x2f888063	Paint & Wraps	Taxi Number	sign_taxi_number	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x9dc13f7c	Paint & Wraps	Train Number	sign_train_number	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x62193769	Paint & Wraps	Bus Route Signs	stickers_bus_routes	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x87367f06	Paint & Wraps	Dealer Window Banner	stickers_dealership_fwin_banner	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x6c5a65df	Paint & Wraps	Dealer Price Sticker	stickers_dealership_fwin_price	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x0e13a5cb	Paint & Wraps	Dealer Window Sticker	stickers_dealership_fwin_right	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xa8729566	Paint & Wraps	Headlight Stickers	stickers_headlight	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x39352203	Paint & Wraps	Outboard Stickers	stickers_outboard	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x7fb0f9cc	Paint & Wraps	Train Route Signs	stickers_train_routes	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x655afdae	Paint & Wraps	Truck Back Stickers	stickers_truckback	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x573f2ff0	Paint & Wraps	Warning Stickers	stickers_warning	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x5d86bfb4	Paint & Wraps	L Plate	stickers_wear_l_plate	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xb341236f	Paint & Wraps	Side Window Stickers	stickers_windows_side	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xae6293fd	Paint & Wraps	Windscreen Stickers	stickers_windscreen_front	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x574ac2cd	Paint & Wraps	Rear Window Stickers	stickers_windscreen_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x6ae72f96	Paint & Wraps	Sun Strip	stickers_windscreen_sunstrip	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x9128a436	Paint & Wraps	Rear Window Decal (Pickup)	stickers_windscreen_x_rear_1_pickup	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x12e67559	Paint & Wraps	Rear Window Decal (Small)	stickers_windscreen_x_rear_2_small	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x9d8534a4	Paint & Wraps	Rear Window Decal (Medium)	stickers_windscreen_x_rear_3_medium	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x90f3c780	Paint & Wraps	Rear Window Decal (Large)	stickers_windscreen_x_rear_4_large	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x24976c6b	Paint & Wraps	Rear Window Decal (Full)	stickers_windscreen_x_rear_5_full	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x129c95b7	Paint & Wraps	Bike Colorway	manufacturer_mc_a_full_colorway	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xf7ba2819	Paint & Wraps	Bike Engine Colorway	manufacturer_mc_engine_colorway	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xa111027a	Paint & Wraps	Bike Exhaust Colorway	manufacturer_mc_exhaust_colorway	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x19b52ca7	Paint & Wraps	Bike Trim Colorway	manufacturer_mc_trim_colorway	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xee4632b2	Paint & Wraps	Boat Paint Layout	manufacturer_paints_boat_layouts	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x32e44efb	Paint & Wraps	Aero Cover Stickers	aerocovers_sticker	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x2b768e01	Paint & Wraps	Badge Stickers	badges_sticker	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x97b2584c	Paint & Wraps	Spoiler Stickers	spoiler_stickers	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xd1588a4a	Paint & Wraps	Sticker Pack	stickerpack_override	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x659da09b	Body	Hood	bonnet	Content32.VehicleState.Part	Exact JOAAT of incoming name	bonnet: Hood	Editor modification slot
+0xb55e9119	Body	Trunk	boot	Content32.VehicleState.Part	Exact JOAAT of incoming name		No exact existing suffix match
+0xe7a4b1f5	Body	Front Bumper	bumper_f	Content32.VehicleState.Part	Exact JOAAT of incoming name	bumper_f: Front bumper	Editor modification slot
+0x8d48fd33	Body	Rear Bumper	bumper_r	Content32.VehicleState.Part	Exact JOAAT of incoming name	bumper_r: Rear bumper	Editor modification slot
+0xa0e3ab7f	Body	Side Skirts	skirts	Content32.Appearance	Exact JOAAT of incoming name	skirts: Side skirts	Editor modification slot
+0x8cb81681	Body	Spoiler	spoiler	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	spoiler: Spoiler	Editor modification slot
+0xef9f3dc2	Body	Fenders	wings	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	wings: Wings	Editor modification slot
+0xbc96a7e5	Body	Roof	roof	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	roof: Roof	Editor modification slot
+0x87c4912b	Body	Doors	doors	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xf6a0ea1c	Body	Aero	aero	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xee6777a4	Body	Aerials	aerials	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	aerials: Aerial	Editor modification slot
+0x7057084c	Body	Bull Bars	bullbars	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	bullbars: Bull bar	Editor modification slot
+0x661831ad	Body	Snorkel	snorkel	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	snorkel: Snorkel	Editor modification slot
+0x8d608ff1	Body	Towing	towing	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	towing: Towing	Editor modification slot
+0x1c9dd6fe	Body	Truck Bed	truckbed	Opaque32Candidate.VehicleModGroup	Exact JOAAT of incoming name		No exact existing suffix match
+0xd450d996	Body	Cargo	cargo_container	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x6a3db192	Body	Curb Feelers	curbfeelers	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x3f7f3587	Body	Badges	badges	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xa49e0f7d	Body	Plaques	plaques	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	plaques: Interior plaque	Editor modification slot
+0x80116e55	Body	Exhaust	exhaust	Content32.VehicleState.Part	Exact JOAAT of incoming name	exhaust: Exhaust	Editor modification slot
+0x2a1b3fe0	Body	Exhaust Flames	exhaust_vfx	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	exhaust_vfx: Exhaust flames	Editor modification slot
+0x232d2b5f	Body	Exterior Props	propset_exterior	Opaque32Candidate.VehicleModGroup	Exact JOAAT of incoming name		No exact existing suffix match
+0x63e56ddf	Body	Bodywork	manufacturer_bodywork_layout	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xa657751c	Body	Chassis	manufacturer_chassis_layout	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x11af89ba	Body	Styling	mod_styling	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xbf7dcc43	Body	Windows	windows	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xe03dfe17	Body	Factory Suspension	manufacturer_suspension_layout	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x5a6d7716	Body	Factory Truck Bed	manufacturer_truckbed_layout	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x1e614435	Lights	Headlights	lights_front	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	lights_front: Front lights	Editor modification slot
+0x439fddac	Lights	Rim Lights	lights_rims	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x253270ab	Lights	Roof Lights	lights_roof	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	lights_roof: Roof lights	Editor modification slot
+0x4149e54f	Lights	Bed Lights	lights_truckbed	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x1ead7c99	Lights	Headlight Tint	light_tint_front	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	light_tint_front: Headlight tint	Editor modification slot
+0x95786aeb	Lights	Tail Light Tint	light_tint_rear	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name	light_tint_rear: Tail light tint	Editor modification slot
+0xa3f3538a	Lights	Searchlight	searchlight	Opaque32Candidate.Catalog	Exact JOAAT of incoming name		No exact existing suffix match
+0x75139cd6	Windows & Interior	Window Tint (Front)	window_tint_f_windows	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x1466f110	Windows & Interior	Windscreen Tint	window_tint_f_windscreen	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x312aab15	Windows & Interior	Window Tint (Rear)	window_tint_r_windows	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x40c38113	Windows & Interior	Rear Windscreen Tint	window_tint_r_windscreen	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x8148c386	Windows & Interior	Window Tint Layout	window_tints_layouts	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xa008b82c	Windows & Interior	Window Tint 1	window_tints_tint1	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x8eca95b0	Windows & Interior	Window Tint 2	window_tints_tint2	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xa6c3459d	Windows & Interior	Window Tint 3	window_tints_tint3	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x8fa5bfc6	Windows & Interior	Factory Window Tint	manufacturer_window_tints	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	manufacturer_window_tints: manufacturer_window_tints	Existing inspection slot
+0x216993ea	Windows & Interior	Interior	interior	Content32.Identifier.Uses(BoneId)	Exact JOAAT of incoming name		No exact existing suffix match
+0xf977af0d	Windows & Interior	Seats	seats	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name	seats: Seats	Editor modification slot
+0x74d5e091	Windows & Interior	Steering Wheel	steering	JOAAT32.VehicleProperty.Category.DerivedCandidate	Exact JOAAT of incoming name	steering: Steering wheel	Editor modification slot
+0x6efc5677	Windows & Interior	Steering Wheel Stickers	steering_stickers	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x4c41a65e	Windows & Interior	Steering Rack	steerrack	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x172feb5a	Windows & Interior	Speakers	speakers	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x6e24e5b7	Windows & Interior	Radio	radio	Content32.Identifier.Uses(BoneId)	Exact JOAAT of incoming name		No exact existing suffix match
+0xac89920d	Windows & Interior	Interior Props	propset_interior	Opaque32Candidate.VehicleModGroup	Exact JOAAT of incoming name		No exact existing suffix match
+0xfc3062ec	Windows & Interior	Door Props	propset_interior_door	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x3c382d35	Windows & Interior	Engine Bay Colorway	manufacturer_engine_colorway	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xfb653f49	Windows & Interior	Engine Bay Layout	manufacturer_engine_layout	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x7e462aec	Windows & Interior	Interior Colorway	manufacturer_interior_colourway	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x3957be3f	Windows & Interior	Interior Layout	manufacturer_interior_layout_full	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x8c570222	Police & Emergency	Tracker	tracker	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x290f4879	Police & Emergency	Sirens	sirens_ext	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x89ff4acf	Police & Emergency	Interior Sirens	sirens_interior	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x3df45510	Police & Emergency	Light Bar	sirens_roof	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x6bb95519	Police & Emergency	Siren Sound	siren_sfx	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xa622a940	Plates	Plate Text	plate_text	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x5f2ac772	Plates	Plate Style	plate_text_control	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xdcca0177	Advanced	Animscript Boat Radar	animscript_boat_radar	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x6da00764	Advanced	Animscript Boat Wind	animscript_boat_wind	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xeebef1a2	Advanced	Damage Scale	damage_scale	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x18824e6b	Advanced	Dirt	dirt	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0x3ba81545	Advanced	Flag	flag	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x3be4d2cc	Advanced	Rental	rental	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xf634926d	Advanced	Spec Level	spec_level	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xc120c701	Advanced	Taxi Ads Anim	taxi_ads_anim	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0xc6475e18	Advanced	Taxi Ads Disable Slots	taxi_ads_disable_slots	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
+0xd71712c2	Advanced	Taxi Ads Static	taxi_ads_static	JOAAT32.VehicleModDefinition.Slot.DerivedCandidate	Exact JOAAT of incoming name		No exact existing suffix match
+0x75939b79	Advanced	Wear	wear	JOAAT32.VehicleMaterial.LexicalWitness.ReferenceOnly	Exact JOAAT of incoming name		No exact existing suffix match
+0x5f826643	Advanced	Wear Lock	wear_lock	Opaque32Candidate.VehicleModSlot	Exact JOAAT of incoming name		No exact existing suffix match
