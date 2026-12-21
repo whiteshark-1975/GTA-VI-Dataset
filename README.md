@@ -1,6 +1,6 @@
 # Whiteshark GTA VI dataset
 
-Start with the [offline index](index.html). For local searches clone with Git LFS, run `python restore.py` and open index.html. Keep the directories together.
+Start with the [offline index](index.html). For local searches clone this repository, run `python restore.py` and open index.html. Keep the directories together.
 
 | Question | Start here |
 |---|---|
@@ -12,6 +12,6 @@ Start with the [offline index](index.html). For local searches clone with Git LF
 
 The [source snapshot list](catalog/sources.tsv) records versions and checksums. Counts overlap. A text match alone does not establish a safe edit. Use the Save Library for verified field behavior.
 
-This local research collection includes third-party archives, text and generated viewers. Preserve licenses and review redistribution rights before publishing. See [manifest](manifest.json) for file sizes and SHA-256 values.
+This research collection includes third-party archives, text and generated viewers. Preserve licenses and review redistribution rights before publishing. See [manifest](manifest.json) for file sizes and SHA-256 values.
 
 Run `python restore.py` from the repository root after cloning. It joins the large files offline and checks SHA-256 before installing each one. The manifest covers the restored workspace.
