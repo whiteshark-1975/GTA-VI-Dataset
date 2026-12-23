@@ -3228,12 +3228,12 @@
     "sha256": "cb8c945c3b36888ac1ff454e463d82adf7283dc8a8f2e4161c1d35e48f3d7cc5"
   },
   "CHANGELOG.md": {
-    "bytes": 1723,
-    "sha256": "c24c767edfb5e74e4131284e1ab702fa3ea55df2118c5b9f1037ddaad27b21d2"
+    "bytes": 1899,
+    "sha256": "c414113b4a2a3ebb9c5a87d479237c8e55c6313d87fdf36945e908d98caa851d"
   },
   "Hashmap.txt": {
-    "bytes": 52614569,
-    "sha256": "673cae63fb06570d6d2a252147e919ab5cb94c6a30556d3a73ff9bc85e268934"
+    "bytes": 53226058,
+    "sha256": "0b4304954f341e597c320c204910251df07aa5ebccde8562c1f07db1cb62de23"
   },
   "index.html": {
     "bytes": 962,
