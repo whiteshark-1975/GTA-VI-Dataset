@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added searchable appearance tables covering 438 selectable kits, 23 observed look records and 154 drawing place IDs. External associations stay separate from save observations and the shared name lookup.
+
 - Matched scenario ordinal 222 to a measured pickup in the existing 474-point table. Updated the offline viewer and linked the current edition audit.
 
 - Skiller’s third 23 December snapshot (0b4304954f34) contains 618,841 IDs. It adds 8,228 IDs, bringing the shared lookup to 621,997. All 548 alternate names are preserved.

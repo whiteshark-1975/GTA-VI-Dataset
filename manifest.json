@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 2050,
-    "sha256": "0a9ffd4efb02f339ba7c9897e831fdbfb087c164646483303abd233bd1365f6d"
+    "bytes": 2257,
+    "sha256": "fba22ce195188f1c2f5066aa473f8cf84d80ea386d47d9f97792b9cc65e1bad5"
   },
   "Hashmap.txt": {
     "bytes": 53226058,
     "sha256": "0b4304954f341e597c320c204910251df07aa5ebccde8562c1f07db1cb62de23"
   },
   "README.md": {
-    "bytes": 1591,
-    "sha256": "6c155225e9550348b5152e0a04edc0f26a4b5f315e9846c4382194e1be945cc8"
+    "bytes": 1848,
+    "sha256": "c48a3e965b6219f7dc2e89c811e075708f55b8d553e7d0cc33fe190af0e5bdc3"
   },
   "VERSION": {
     "bytes": 6,
@@ -3511,9 +3511,25 @@
     "bytes": 1482073,
     "sha256": "e8c217cfc200beb4c4807d86ebed26d4984e25401441a9587b35fb80454d7c47"
   },
+  "research/LICENSE-shape-options.txt": {
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "research/NOTICE-SaveGarage": {
+    "bytes": 5053,
+    "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
+  },
   "research/README.md": {
-    "bytes": 4705,
-    "sha256": "0434fb378f84d0629a2ed5ac1b0b2d5694cd5ae8305b55a6979b392041a87efd"
+    "bytes": 6641,
+    "sha256": "e43a510a174df0dca18753f673a5974cb8eb7f153408b396d134dc13feca16cd"
+  },
+  "research/appearance-builds.js": {
+    "bytes": 1655,
+    "sha256": "ef4e5750810fcbc8acd6eff4aad628fae18d8f66596ba2e4c1789f2e74cec38f"
+  },
+  "research/appearance-builds.tsv": {
+    "bytes": 1232,
+    "sha256": "90ba356be633c0167f8bcea3f1255550f07aac58fb4e7d23110e9bf3a5a66ad8"
   },
   "research/card-family-definitions-without-exported-point.js": {
     "bytes": 1254,
@@ -3540,12 +3556,20 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 4629,
-    "sha256": "78715be9d3c851f99f147dc4fc2080aa97ae5e7feaa2a569a94593868f2c694a"
+    "bytes": 6029,
+    "sha256": "095be8e7721b312965fb2aa5df2812c295b62b34ee9bfe8c11a4942ac59706cb"
   },
   "research/credits.txt": {
     "bytes": 150009,
     "sha256": "87ea50fd713fc440b0cf0b45618bdda160f3fa1d65d764f6cbd40a5bf6b57ace"
+  },
+  "research/drawing-places.js": {
+    "bytes": 8363,
+    "sha256": "574fb4201b30f9b60e3109f7910e4faf625dc76b200fb2771f5108a62ea8992e"
+  },
+  "research/drawing-places.tsv": {
+    "bytes": 6774,
+    "sha256": "54895c938a10b3788b2b68b448e4d5a1080a792a65bc22e4743979af75cc9e6e"
   },
   "research/garage-options.js": {
     "bytes": 1254285,
@@ -3638,6 +3662,14 @@
   "research/screen-labels.tsv": {
     "bytes": 35466,
     "sha256": "02adc988c3b6c6ff3ff906a88cbfb44e50d47d1d569ae8d21306ed46ee208876"
+  },
+  "research/shape-options.js": {
+    "bytes": 37305,
+    "sha256": "b54a90a0e235ce25650ec31c18b33750cc81d147cdfc18e1425ef0f6feaaf986"
+  },
+  "research/shape-options.tsv": {
+    "bytes": 30242,
+    "sha256": "816b3f0b4863e4fd18b40289ae2019ad129820a75ba62cc504ae2911342ea1ab"
   },
   "research/sources.tsv": {
     "bytes": 619,

@@ -1,4 +1,20 @@
-# Research progress • 21 December 2026
+# Research progress
+
+## Character appearance · 23 December 2026
+
+Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)
+
+Whiteshark adapted the shape option table for lookup comparison on 23 December 2026. NotHGM did not make, check or support this adaptation. The editable [source table](shape-options.tsv) and its viewer data retain the [GPLv3 license](LICENSE-shape-options.txt) and [additional terms](NOTICE-SaveGarage). The viewer uses the TSV header as columns and the remaining rows as strings.
+
+[Shape options](index.html#shape-options) · [Base and alternate builds](index.html#appearance-builds) · [Drawing place coverage](index.html#drawing-places)
+
+The shape table compares the [NotHGM data packaged by Astra XO](https://github.com/jazzbuzz/astraxo-gta6-save-editor/blob/17d1d4020dfc8e5c6ecdd4ae97baa0dad26ac50a/engine/sgx164/bodysliders.py) with our 621,997-ID lookup. The labels describe controls. They are not recovered internal names. All 438 options map to the stated layer. Five kit IDs and two layer IDs are absent from that lookup. A missing override and a kit explicitly representing zero are different states. Build layer 1e047664 is excluded.
+
+The build observations come from four read-only files. No selectable override was present in the 23 head-bearing records. Each of the eight character entries has 31 appearance records and 23 drawing cache entries. Only 11 record IDs belong to the saved-outfit allowlist. No raw saves or account data are included in these tables.
+
+Drawing coverage groups the [Save Library kit table](https://github.com/whiteshark-1975/GTA-VI-Save-Library/blob/main/22-outfits-tattoos-styles.md#character-appearance-and-persistence) by place. Recompute the game identifier for a candidate word before using it as a label. A match does not establish a safe write. The original source words, library matches, zero values and unknowns remain distinct.
+
+## Historical snapshot · 21 December 2026
 
 This compares the four downloaded snapshots against the preceding local save library and editor catalogs. No changes were made to save files, editor behavior or automatic pickup clearing. The complete comparison includes all 400 viewer tables. Table-audit records dimensions, source and exact review token counts for 359 external tables. The rest are existing, derived or index tables. An identifier appearing in a file is not proof of meaning.
 

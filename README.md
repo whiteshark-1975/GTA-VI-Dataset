@@ -6,6 +6,7 @@ Start with the [offline index](index.html). For local searches clone this reposi
 
 | Question | Start here |
 |---|---|
+| Which appearance layers and records can I compare? | [Shape options](research/shape-options.tsv) · [Build evidence](research/appearance-builds.tsv) · [Drawing places](research/drawing-places.tsv) · [Offline viewer](research/index.html#shape-options) |
 | Which identifiers were in Skiller’s snapshot? | [Hashmap.txt](Hashmap.txt) · tab-separated, keep IDs as strings |
 | What does an English text label mean? | [Search 36,928 entries](string-search.html) |
 | Where do I find the extracted tables? | [Catalog](catalog/index.html) and [file index](catalog/contents.tsv) |
