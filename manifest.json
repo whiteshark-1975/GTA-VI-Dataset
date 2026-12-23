@@ -3224,12 +3224,12 @@
     "sha256": "cb8c945c3b36888ac1ff454e463d82adf7283dc8a8f2e4161c1d35e48f3d7cc5"
   },
   "CHANGELOG.md": {
-    "bytes": 894,
-    "sha256": "374fa4e67d4580a03871f3f2a5aba28c77af2dcec9d30197385d2b7dcf907f1e"
+    "bytes": 1492,
+    "sha256": "50b9722462e7796fb8acac05c247f5c8a8358dc69d2270acda22f120a659f496"
   },
   "Hashmap.txt": {
-    "bytes": 52157870,
-    "sha256": "8a675f4826cf6c481b3a2605508e7c49eac1ab32e2fe38526b797b4608bfc1da"
+    "bytes": 52255341,
+    "sha256": "8d6d7291b6a543923604ba6d8deb0ed03edc440dc3df0806739e91abc9869f38"
   },
   "index.html": {
     "bytes": 962,
@@ -3497,7 +3497,7 @@
   },
   "README.md": {
     "bytes": 1400,
-    "sha256": "46fbacaf866b33012ae7427c8a1cee7e74a4bf8b7e50a85e41fd44ca12ca60ff"
+    "sha256": "e6e62651bd592363a045088e6577f45b84853a12c89662f1a2beb4e62999a28c"
   },
   "research/card-family-definitions-without-exported-point.js": {
     "bytes": 1254,
@@ -3666,5 +3666,13 @@
   "VERSION": {
     "bytes": 6,
     "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+  },
+  "catalog/files/GTA-VI-Card-GUID-Pairings-R01-R25.tsv": {
+    "bytes": 119961,
+    "sha256": "85b0038c8eb0d06db71cedbacf007706253a3465fe83c61a123381eab95ce5f4"
+  },
+  "lookup/files/GTA-VI-Card-GUID-Pairings-R01-R25.tsv": {
+    "bytes": 119961,
+    "sha256": "85b0038c8eb0d06db71cedbacf007706253a3465fe83c61a123381eab95ce5f4"
   }
 }
