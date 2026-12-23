@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Current 480-edition audit](https://github.com/whiteshark-1975/GTA-VI-Save-Library/blob/main/sections/cards/fixed-card-audit.tsv) · [Scenario points](research/card-family-world-points.tsv)
+
 Start with the [offline index](index.html). For local searches clone this repository, run `python restore.py` and open index.html. Keep the directories together.
 
 | Question | Start here |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Matched scenario ordinal 222 to a measured pickup in the existing 474-point table. Updated the offline viewer and linked the current edition audit.
+
 - Skiller’s third 23 December snapshot (0b4304954f34) contains 618,841 IDs. It adds 8,228 IDs, bringing the shared lookup to 621,997. All 548 alternate names are preserved.
 
 - Skiller’s second 23 December snapshot (673cae63fb06) brings the lookup to 613,769 IDs. Its 610,613 entries add 4,612 new IDs, cover 20 formerly local-only IDs and fill 853 display names. All 548 alternate names are preserved.
