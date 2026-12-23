@@ -1,5 +1,10 @@
 # Change history
 
+## 2026-12-24 - Inventory research
+
+- Added 12 inventory relationships from Genesis and 999% without adding or renaming hashes.
+
+
 ## Unreleased
 
 - Added searchable appearance tables covering 438 selectable kits, 23 observed look records and 154 drawing place IDs. External associations stay separate from save observations and the shared name lookup.

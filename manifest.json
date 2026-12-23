@@ -8,8 +8,8 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 2450,
-    "sha256": "f72e04bb4a05088fa124a2a5b95a128050e6c0a0b7e233a30b608fe03a7f61ef"
+    "bytes": 2580,
+    "sha256": "d2b3ab2cd0c03aeebfaaa19c426c1f8c1705307f158a09e6d215451ffbf32dc1"
   },
   "Hashmap.txt": {
     "bytes": 53226058,
@@ -3556,8 +3556,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 6452,
-    "sha256": "d33a1aed21015e5654c5db8286ba37d7dc3b1566549197a43a5de4670a84d3c1"
+    "bytes": 6816,
+    "sha256": "e7e8a80a105a6504b5cf5f18dfc7d25dea4080584f0d6603cfec5a56f2ceeb01"
   },
   "research/credits.txt": {
     "bytes": 150009,
@@ -3590,6 +3590,14 @@
   "research/index.html": {
     "bytes": 22234,
     "sha256": "989923a594896236488a775b04450a98303e704e60f9b0d31e5a80875ef9b906"
+  },
+  "research/inventory-links.js": {
+    "bytes": 1358,
+    "sha256": "1de5102651b70343482c827319cdaf9dca0210d8392626cb031b037f44b22913"
+  },
+  "research/inventory-links.tsv": {
+    "bytes": 1059,
+    "sha256": "78bc9fb6faef029af9437e0462df0c94e482a2b6b7b9341ec54fc6637a67f56f"
   },
   "research/kit-drawable-evidence.js": {
     "bytes": 23447,
