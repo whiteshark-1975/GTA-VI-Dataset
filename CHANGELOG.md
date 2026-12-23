@@ -21,3 +21,7 @@
 ## 1.0.0 · Local baseline · 2026-12-21
 
 Indexed four source snapshots, the offline viewers, Run 22 card evidence, the English text browser and Skiller’s 577,542 identifiers. Record source versions in catalog/sources.tsv.
+
+## 2026-12-23 - Mission research
+
+- Added a searchable comparison for 16 records outside the Preview 11 chapter index. Seven are present in 999% v1.0.3. The existing hash lookup is unchanged.

@@ -43,3 +43,7 @@ All 10,001 NPC item and pack rows match earlier extra pieces. The useful additio
 17 untitled optional mission records match layout IDs. Twelve have corroborated internal names. Layouts do not establish progression or choice flags. All 393 stat screen rows match existing owner, base and qualifier combinations. They are labels, not new counters. All 191 open Ahol, racing and scan IDs appear in external sources, but the reviewed matches do not establish new individual placements or race groups.
 
 Source versions and credits are in sources.tsv and credits.txt. Raw source snapshots remain in GTA-VI-Dataset/sources. The research viewer includes tables of evidence. The editor continues to use the established catalogs.
+
+## Mission branches
+
+[16 existing mission IDs](mission-branches.tsv) grouped using [Save Garage by NotHGM](https://github.com/NotHGM/save-garage/blob/d0eb3fda972e5bd9cd8600da6db3a061d503a198/engine/missions.py#L91-L204). Presence was checked in 999% v1.0.3. Branch alternatives can share a title. No hash names changed.

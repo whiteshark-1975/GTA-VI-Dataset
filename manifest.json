@@ -8,8 +8,8 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 2257,
-    "sha256": "fba22ce195188f1c2f5066aa473f8cf84d80ea386d47d9f97792b9cc65e1bad5"
+    "bytes": 2450,
+    "sha256": "f72e04bb4a05088fa124a2a5b95a128050e6c0a0b7e233a30b608fe03a7f61ef"
   },
   "Hashmap.txt": {
     "bytes": 53226058,
@@ -3520,8 +3520,8 @@
     "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
   },
   "research/README.md": {
-    "bytes": 6641,
-    "sha256": "e43a510a174df0dca18753f673a5974cb8eb7f153408b396d134dc13feca16cd"
+    "bytes": 6966,
+    "sha256": "19279c60ede9dc18ff723d504dd9eb2e2bf9877707483ae9946a80071cdd1b5b"
   },
   "research/appearance-builds.js": {
     "bytes": 1655,
@@ -3556,8 +3556,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 6029,
-    "sha256": "095be8e7721b312965fb2aa5df2812c295b62b34ee9bfe8c11a4942ac59706cb"
+    "bytes": 6452,
+    "sha256": "d33a1aed21015e5654c5db8286ba37d7dc3b1566549197a43a5de4670a84d3c1"
   },
   "research/credits.txt": {
     "bytes": 150009,
@@ -3606,6 +3606,14 @@
   "research/livery-rules.tsv": {
     "bytes": 1178793,
     "sha256": "92b3b746e7cf09b7d5209ecf0ea7293a004395562abdf9336d3962512624a937"
+  },
+  "research/mission-branches.js": {
+    "bytes": 1049,
+    "sha256": "432cddc3ce727443d2a2d32c8e7cdd0e2af4c4099abbb5849ae7a31eb6daa66c"
+  },
+  "research/mission-branches.tsv": {
+    "bytes": 840,
+    "sha256": "eb75989d89ab5230adf82557bdb7abed5f74a54f71998e8c09131eab747aa739"
   },
   "research/mission-layout-leads.js": {
     "bytes": 3034,
