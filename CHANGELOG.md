@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Hair presets
+
+Matched 37 wardrobe hair kits to named preset records. Component colours and beard kits are excluded.
+
 ## 2026-12-24 - Garment states
 
 Mapped 726 clothing items to their state arrays, including 561 with non-default states. No cross-colour extrapolation.

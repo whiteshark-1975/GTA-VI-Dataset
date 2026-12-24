@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Hair presets](research/index.html#hair-presets) · Compare 37 hair kit names to explicit strand colour preset names.
+
 [Garment states](research/index.html#garment-states) · Look up 1,927 state choices by exact garment ID and inspect the source offsets.
 
 [Weapon references](research/index.html#weapon-references) · Inspect 288 references, including six with no proven specification.

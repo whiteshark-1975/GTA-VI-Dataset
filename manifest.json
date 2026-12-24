@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 5552,
-    "sha256": "30f6e8a102a2dd5e23087938a721a81b02e73c6b620201e9acdc0e6c7189073b"
+    "bytes": 5685,
+    "sha256": "b9abe73a3de0aed1527908c575b41f4f8b695c52bb7348a6244fb92204ff32b2"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 3764,
-    "sha256": "34237a69ab8c6d15a917e39f2ffa94539709fb7f131ca2c1a5143428ea8f02a8"
+    "bytes": 3883,
+    "sha256": "2baca14391c53aaf72091daffb54c01832fb2873155430ba7137c5900a8ff5de"
   },
   "VERSION": {
     "bytes": 6,
@@ -3588,8 +3588,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 13448,
-    "sha256": "50320d459f7bc07ba87b0a7b34d6c7cc1e9ad75d544767a47ead2ef00934a125"
+    "bytes": 13717,
+    "sha256": "ff0554a3c22a9819561dad112f25b349955d65fbcac4b3d4956c2b2c3d560be6"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3666,6 +3666,14 @@
   "research/garment-states.tsv": {
     "bytes": 131179,
     "sha256": "d62f050efd04473b084dc23d3939fc877ac56980ebeb48f9bf54f6000ba6c26a"
+  },
+  "research/hair-presets.js": {
+    "bytes": 3450,
+    "sha256": "4291c3a4a4bc700b13f0a5431c2066961363fb99d9a37d1a6c13679e2eb819f6"
+  },
+  "research/hair-presets.tsv": {
+    "bytes": 3031,
+    "sha256": "9072289eb345a00b4d463db4a68d41af1b663b0c0ebd308024c26012eb5ed4d1"
   },
   "research/index.html": {
     "bytes": 22234,
