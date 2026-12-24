@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Catalogue prices](research/index.html#catalogue-prices) · Find the base price and number of offers for a catalogue item.
+
 [Completion groups](research/index.html#completion-groups) · Trace two checklist percentages to their collection definitions.
 
 [Salon polish](research/index.html#salon-polish) · Match 116 salon entries by service, design, length and variant.

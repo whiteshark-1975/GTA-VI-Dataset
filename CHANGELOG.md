@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Catalogue prices
+
+Matched 23,985 cash prices within a single tier. All 28 known weapon shop prices agree. An absent price is never interpreted as free.
+
 ## 2026-12-24 - Completion groups
 
 Separated the flamingo category from the two playlist groups and their seven locations.
