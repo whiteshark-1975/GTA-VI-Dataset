@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Shop documents](research/index.html#shop-documents) · Trace 189 labelled items, including both range waivers and all eight gym documents.
+
 [Help unlocks](research/index.html#help-gates) · Trace 30 Help references to their saved unlock records.
 
 [Hair presets](research/index.html#hair-presets) · Compare 37 hair kit names to explicit strand colour preset names.

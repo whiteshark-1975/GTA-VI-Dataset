@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Shop documents
+
+Matched 215 typed references in business metadata to 189 catalogue items. Verified both range document IDs in the save.
+
 ## 2026-12-24 - Help unlocks
 
 Matched 11 explicit Help unlock IDs and 30 text references. Kept the modded checkpoint separate.
