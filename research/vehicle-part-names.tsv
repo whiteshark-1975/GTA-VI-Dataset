@@ -1,0 +1,9 @@
+ID	Internal name	Part label	Source	Record offset
+d418625e	chassis	Chassis	2e730c8ac8406f39.zdatb	960
+659da09b	bonnet	Bonnet	2e730c8ac8406f39.zdatb	1000
+b55e9119	boot	Boot	2e730c8ac8406f39.zdatb	1040
+43e2e4c9	bumper_front	Front Bumper	2e730c8ac8406f39.zdatb	1080
+17c256d9	unknownmod	unknown mod type	2e730c8ac8406f39.zdatb	1120
+47943ce3	wing	Wing	2e730c8ac8406f39.zdatb	1160
+a478703e	lights	Lights	2e730c8ac8406f39.zdatb	1200
+e6de018f	suspension	Suspension	2e730c8ac8406f39.zdatb	1240

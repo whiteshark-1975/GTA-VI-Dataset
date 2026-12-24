@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Vehicle part names](research/index.html#vehicle-part-names) · Look up eight exact part labels and their source offsets.
+
 [Hunting prices](research/index.html#hunting-prices) · Find the exact species record and sale value for each named hunting item.
 
 [Stats groups](research/index.html#stat-members) · Find the items behind a stats group, including nested groups.

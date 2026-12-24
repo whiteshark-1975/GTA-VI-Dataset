@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Vehicle part names
+
+Added bumper_front and unknownmod to research lookup. Confirmed wing and suspension alongside four existing spellings. Preserved original hashmap entries.
+
 ## 2026-12-25 - Hunting prices
 
 Joined 156 hunting items to 65 species. The count and cash for each of the 54 species with sales in the reference admit at least one combination of these values.
