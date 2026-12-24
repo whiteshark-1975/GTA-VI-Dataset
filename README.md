@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Stats groups](research/index.html#stat-members) · Find the items behind a stats group, including nested groups.
+
 [Catalogue prices](research/index.html#catalogue-prices) · Find the base price and number of offers for a catalogue item.
 
 [Completion groups](research/index.html#completion-groups) · Trace two checklist percentages to their collection definitions.

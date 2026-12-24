@@ -1,5 +1,13 @@
 # Change history
 
+## 2026-12-25 - Stats groups
+
+Indexed 335 groups with 3,837 explicit entries. Separate selection rules, display labels and verified internal names. The 651 shop locations include 35 handled under Robberies.
+
+## 2026-12-25 - Stats groups
+
+Indexed the 335 group definitions by their exact member order. The 651 shop locations include 35 handled under Robberies.
+
 ## 2026-12-25 - Body armour
 
 Linked four armour awards to the eight character-specific vest IDs and base prices. Added the missing Lucia Earthy Green classification.

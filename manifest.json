@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 7145,
-    "sha256": "d7cf8c1882a51970575eceb837beda2bd597f61e0787c81e6885cec3242d8825"
+    "bytes": 7506,
+    "sha256": "64993cd60926a04a30e7db9680de19df867a2724cc28b5e05223f0c824e08cd9"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 5035,
-    "sha256": "f09b79c103a891a76ed6c8addab33a94b9baba33bd5463875c4ee2ffc8b1dd76"
+    "bytes": 5150,
+    "sha256": "33c45bcb71a23c9a6354136620357ade3eb16c87a8f5815bb424912de70f5d88"
   },
   "VERSION": {
     "bytes": 6,
@@ -3596,8 +3596,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 16474,
-    "sha256": "4514874206fcf1ba7477bfb1fb062f0ad851a155e2075de53e0474285ba75bd3"
+    "bytes": 16813,
+    "sha256": "2870f21bbfc8e5fd5a9e02d1aa68d57e1f1b4bbd05c138a1b4f0249b6e4cbb7b"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3882,6 +3882,14 @@
   "research/sources.tsv": {
     "bytes": 619,
     "sha256": "dfb5f0a9f9735d29c8a067ca474bf5317f8b7321a8cd6021aacfda5397f99b8e"
+  },
+  "research/stat-members.js": {
+    "bytes": 394041,
+    "sha256": "850bc8436b52a9eb54c7047b9648e4a0b446792f99b34eae86de3b7362498d1e"
+  },
+  "research/stat-members.tsv": {
+    "bytes": 332164,
+    "sha256": "fb2e7d6923071f20ec85f755ab51ce8fd3420dd135504e18ae70b307258b1cea"
   },
   "research/station-records.js": {
     "bytes": 2812,
