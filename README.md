@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Pocket and loot quantities](research/index.html#slot-quantities) · Compare catalogue quantities and refill suggestions by item and slot.
+
 [Item display names](research/index.html#item-labels) · Find the English label for 21,811 catalogue items. The display name and internal name have separate columns.
 
 [Door groups and names](research/index.html#door-groups) · Search by GUID or group.
