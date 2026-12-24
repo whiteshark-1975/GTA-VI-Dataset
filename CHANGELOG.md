@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Encounter families
+
+Matched 173 family hashes to script names. Preserved 93 unnamed families without assigning speculative labels.
+
 ## 2026-12-24 - Tattoo designs
 
 Matched 687 existing names and added 85 through the English catalogue. Derived 289 body areas from exact kit names.

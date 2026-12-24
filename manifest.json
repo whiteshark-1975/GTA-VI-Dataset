@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 6115,
-    "sha256": "d2fcfce70adcc3b3c5afb7c81aa81a3bc56add82f84fbeef0e9133f13754ef43"
+    "bytes": 6263,
+    "sha256": "706d36c223b23a07da2ab2d17c04d15b94c69a7e1c384c4558123a89780d4c87"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 4256,
-    "sha256": "39d085e5850d1cc2578197be7bdad8034f88a59bb361a082a78d5f720a9d9782"
+    "bytes": 4398,
+    "sha256": "53fd418a8eaebf626c6c8bd4df78d8538636d91723b3ebd697702c5c931bf28d"
   },
   "VERSION": {
     "bytes": 6,
@@ -3588,8 +3588,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 14673,
-    "sha256": "9762a5c40982e8cf0e9754d4128003fe26ef4ece4b1efd70161db825386af0ed"
+    "bytes": 14984,
+    "sha256": "cf516d4ef24f341c34057a286f4356eef38714fab67e4f82684172af3bdbb9ba"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3642,6 +3642,14 @@
   "research/drawing-places.tsv": {
     "bytes": 6774,
     "sha256": "54895c938a10b3788b2b68b448e4d5a1080a792a65bc22e4743979af75cc9e6e"
+  },
+  "research/encounter-families.js": {
+    "bytes": 22754,
+    "sha256": "082ba5bf23411beb7c8d1dde6fe52ceac38c7ea9175af2e1e994353b7c6c7bcb"
+  },
+  "research/encounter-families.tsv": {
+    "bytes": 18443,
+    "sha256": "26283a4e9f165e752a4a4c02cca6e90284ca931b61897afb2d984b234fa32759"
   },
   "research/garage-options.js": {
     "bytes": 1254285,

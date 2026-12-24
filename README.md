@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Encounter families](research/index.html#encounter-families) · Compare 266 families and their variation and category pairs across 17 saves.
+
 [Tattoo designs](research/index.html#tattoo-designs) · Search all 772 tattoo items by wearer, name, finish and known area.
 
 [Shop documents](research/index.html#shop-documents) · Trace 189 labelled items, including both range waivers and all eight gym documents.
