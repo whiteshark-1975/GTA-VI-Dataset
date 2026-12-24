@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 4884,
-    "sha256": "bb39c5a2c4db61c330c7c74f9786e17c966ee98e48fbb5aebea5f0f8f94b7e52"
+    "bytes": 5028,
+    "sha256": "71f82b2386c33c4c2b3be2f1f1f60340d57d21e744d888465442c8b08539e073"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 3239,
-    "sha256": "df962c1f134f7e90b25f14539012d31159c59836e253a38ada685ab650094e75"
+    "bytes": 3358,
+    "sha256": "8dfc7a4415fdd7b9b5e0c860a3dbad9ec30ed0afda8033cbc1f1c546ce2316ce"
   },
   "VERSION": {
     "bytes": 6,
@@ -3531,6 +3531,14 @@
     "bytes": 11562,
     "sha256": "b66dce181b3ede03e68debd6527c7f9b8be9e4fb9a9a72950200fd26cffa4ff7"
   },
+  "research/animal-loot.js": {
+    "bytes": 162412,
+    "sha256": "70f40e0e1a210fff8d069ca3d333300fbc7260138487a3ca64edd060f269e0d7"
+  },
+  "research/animal-loot.tsv": {
+    "bytes": 141553,
+    "sha256": "8fa5dbb241a03670a466cbd1ce95cf10a3d35eb5ef0055e58fa9e8fcb54c0229"
+  },
   "research/appearance-builds.js": {
     "bytes": 1655,
     "sha256": "ef4e5750810fcbc8acd6eff4aad628fae18d8f66596ba2e4c1789f2e74cec38f"
@@ -3580,8 +3588,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 12217,
-    "sha256": "3295f0cb0e0bb1e9df9a864a8612f56769ae6c8395913631abb00ff81e049351"
+    "bytes": 12488,
+    "sha256": "f7b9b0d093db02fbc727d09a2bc5186af78751bd5e3a64fc78fba77461034d47"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,

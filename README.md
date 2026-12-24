@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Animal loot paths](research/index.html#animal-loot) · Trace 186 animal sources through 1,040 paths to 624 item IDs.
+
 [Phone news](research/index.html#news-headlines) · Look up 294 saved articles and their English headlines.
 
 [Stock vehicle ratings](research/index.html#vehicle-ratings) · Compare 252 models on road and off-road.
