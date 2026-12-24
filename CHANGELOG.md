@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Salon polish
+
+Matched 108 exact English nail labels. Eight other designs use model numbers.
+
 ## 2026-12-24 - Radio station records
 
 Matched 14 hidden station names and Media Player separately from the 24 metadata rows. The Vault unlock is separate from the track list.

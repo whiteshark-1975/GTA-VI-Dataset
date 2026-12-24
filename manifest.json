@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 6576,
-    "sha256": "fb1999856f72fc520a17c6343b17c19be349e742167c5841b54582556a45d1a0"
+    "bytes": 6685,
+    "sha256": "9414969063537d4cc526b7cf3b702742989706eb8a36a0caa5a1b741d66e4bc1"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 4666,
-    "sha256": "ce21b0c3abf0b3d197ce4d54a25924e1575c21d4ad0e452a5a322038367586ad"
+    "bytes": 4783,
+    "sha256": "bfd39776160973bf9b959ffb9df1f4bd665ed2803f8503093672d83acd4f9e99"
   },
   "VERSION": {
     "bytes": 6,
@@ -3596,8 +3596,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 15558,
-    "sha256": "aa4a1f2ab9b0dd725862fd810c1cb998ec1e7238fa3618821b042ac0d3bed87a"
+    "bytes": 15852,
+    "sha256": "6dfb1dd658c346dfbefcdf2cbb4d47fbcdae3e0b65920cd9375ff6c191ccef1b"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3822,6 +3822,14 @@
   "research/review-hits.tsv": {
     "bytes": 897935,
     "sha256": "243c93320edb422f92e4c4634fa3d03043a9a67d4645c4d8a9cbe880731afe03"
+  },
+  "research/salon-polish.js": {
+    "bytes": 15828,
+    "sha256": "37e44a6ec10b91ab40d1bc17d024692da7b3d177a01e114cfe81bdf2c6970231"
+  },
+  "research/salon-polish.tsv": {
+    "bytes": 13683,
+    "sha256": "e3829d09e77924b86709e367cad7f6539c966ae0fb254e5d5b73a26bed3a5e88"
   },
   "research/screen-labels.js": {
     "bytes": 42199,
