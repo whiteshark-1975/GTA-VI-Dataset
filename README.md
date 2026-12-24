@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Hunting prices](research/index.html#hunting-prices) · Find the exact species record and sale value for each named hunting item.
+
 [Stats groups](research/index.html#stat-members) · Find the items behind a stats group, including nested groups.
 
 [Catalogue prices](research/index.html#catalogue-prices) · Find the base price and number of offers for a catalogue item.

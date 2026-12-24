@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Hunting prices
+
+Joined 156 hunting items to 65 species. The count and cash for each of the 54 species with sales in the reference admit at least one combination of these values.
+
 ## 2026-12-25 - Stats groups
 
 Indexed 335 groups with 3,837 explicit entries. Separate selection rules, display labels and verified internal names. The 651 shop locations include 35 handled under Robberies.
