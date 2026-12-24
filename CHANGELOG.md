@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Completion groups
+
+Separated the flamingo category from the two playlist groups and their seven locations.
+
 ## 2026-12-24 - Salon polish
 
 Matched 108 exact English nail labels. Eight other designs use model numbers.

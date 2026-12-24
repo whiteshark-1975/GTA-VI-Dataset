@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Completion groups](research/index.html#completion-groups) · Trace two checklist percentages to their collection definitions.
+
 [Salon polish](research/index.html#salon-polish) · Match 116 salon entries by service, design, length and variant.
 
 [Radio station records](research/index.html#station-records) · Compare 24 station metadata entries to the 31 station identifiers with saved track flags.
