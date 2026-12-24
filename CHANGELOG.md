@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Radio station records
+
+Matched 14 hidden station names and Media Player separately from the 24 metadata rows. The Vault unlock is separate from the track list.
+
 ## 2026-12-24 - Barber choices
 
 Separated the purchased ID, inventory override, worn kit and additional shades for each barber option.

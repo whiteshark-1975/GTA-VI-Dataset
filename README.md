@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Radio station records](research/index.html#station-records) · Compare 24 station metadata entries to the 31 station identifiers with saved track flags.
+
 [Barber choices](research/index.html#barber-options) · Inspect 413 barber and appearance choices by character.
 
 [Encounter families](research/index.html#encounter-families) · Compare 266 families and their variation and category pairs across 17 saves.
