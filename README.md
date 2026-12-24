@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Door groups and names](research/index.html#door-groups) · Search by GUID or group.
+
 [Award targets](research/index.html#award-targets) · 35,734 direct item and unlock entries searchable by award or target.
 
 [Training requirements](research/index.html#training-requirements) · [Body appearance states](research/index.html#body-states)

@@ -3228,8 +3228,8 @@
     "sha256": "cb8c945c3b36888ac1ff454e463d82adf7283dc8a8f2e4161c1d35e48f3d7cc5"
   },
   "CHANGELOG.md": {
-    "bytes": 3494,
-    "sha256": "e2f7093d76d79401dcbfcd7ebdf4011763e1f0b8350e888f3be01bd6bb7b81a5"
+    "bytes": 3624,
+    "sha256": "ec108e2b62c933f735e4e9d81fd0fe50532873f6fb2c58e73105caddfa290e22"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
@@ -3504,8 +3504,8 @@
     "sha256": "9d641fc485ae082f7d2fc76413fcebbe7308cc7857e5abe4bfa4f6438dd474cf"
   },
   "README.md": {
-    "bytes": 2351,
-    "sha256": "fabf699ee290d8865670061347e3d16bff32b29d282288132e2f3be2fa6e2c14"
+    "bytes": 2437,
+    "sha256": "518711642b58e0f616ec01c7639854267be7b42a616d0fcbeef8af2ef9c1c947"
   },
   "research/appearance-builds.js": {
     "bytes": 1655,
@@ -3556,8 +3556,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 9887,
-    "sha256": "4115dc7111b20cebd3ba5a5daba57ef71e84a8f74ed86d49a4002771ee3972e0"
+    "bytes": 10202,
+    "sha256": "e4a6333d331da733c72e4d1aaa8df4d4136419278b4a062b784aad52b74211d5"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3594,6 +3594,14 @@
   "research/credits.txt": {
     "bytes": 150009,
     "sha256": "87ea50fd713fc440b0cf0b45618bdda160f3fa1d65d764f6cbd40a5bf6b57ace"
+  },
+  "research/door-groups.js": {
+    "bytes": 265556,
+    "sha256": "d9211afd63ef89e051735c9216ff8871856056d42152e8ef2b3180f41e72fc5f"
+  },
+  "research/door-groups.tsv": {
+    "bytes": 186095,
+    "sha256": "eec9763cca7e486c18cf1fa6e76a66dfe1f624358db3fdea465b3d36acbfafdd"
   },
   "research/drawing-places.js": {
     "bytes": 8363,
@@ -3712,8 +3720,8 @@
     "sha256": "ddfdda76912f443c241d9461a9233459007f64c46a2d17e6c477481cdcd5b20e"
   },
   "research/README.md": {
-    "bytes": 9090,
-    "sha256": "8a9a177d2fe5cf291cff668882e80f07ec7e37be4f1f41c0e976466f31db1696"
+    "bytes": 9403,
+    "sha256": "0999c7b011723cd7bdc6790b631703401217d9d9ff3587076bb96e318b3964d1"
   },
   "research/review-coverage.js": {
     "bytes": 85982,

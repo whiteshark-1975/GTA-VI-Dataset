@@ -1,5 +1,7 @@
 # Research progress
 
+[Door groups and names](door-groups.tsv) joins 188 door groups with 3,570 name records. The table keeps 2,913 ordered membership entries and 2,759 name-only entries. The overlap is 811 distinct GUIDs. Lookup text requires a matching 32-bit hash and a single structured name. Blank cells preserve unknown values.
+
 [Award targets](award-targets.tsv) maps 2,388 single-player awards to 3,962 direct item entries and 31,772 unlock rules. Each target resolves to the item catalogue. Repeat targets retain their position. Unlocked, Visible and Purchasable show configured flag values. A blank means the rule omits that flag. A suffix after @ preserves a nonzero qualifier, and the fourth flag remains unnamed. Only awards that also have a matching unlock lookup have a name here. An empty name does not imply a missing target.
 
 [Training requirements](training-requirements.tsv) and [Body appearance states](body-states.tsv) come from the two story character configurations. The appearance values agree with the corresponding saved level calculations across all 33 states. Configured values do not prove which combinations occur in normal play.

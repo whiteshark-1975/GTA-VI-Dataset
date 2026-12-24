@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Door records
+
+Linked door groups and name records by complete GUID. Preserved unmatched entries and group order.
+
 ## 2026-12-24 - Award targets
 
 Added a searchable cross-reference separating direct items from unlock rules. Includes all 2,388 award definitions.
