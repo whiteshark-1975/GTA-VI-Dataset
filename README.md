@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Tattoo designs](research/index.html#tattoo-designs) · Search all 772 tattoo items by wearer, name, finish and known area.
+
 [Shop documents](research/index.html#shop-documents) · Trace 189 labelled items, including both range waivers and all eight gym documents.
 
 [Help unlocks](research/index.html#help-gates) · Trace 30 Help references to their saved unlock records.

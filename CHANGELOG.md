@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Tattoo designs
+
+Matched 687 existing names and added 85 through the English catalogue. Derived 289 body areas from exact kit names.
+
 ## 2026-12-24 - Shop documents
 
 Matched 215 typed references in business metadata to 189 catalogue items. Verified both range document IDs in the save.
