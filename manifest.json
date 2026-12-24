@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 5028,
-    "sha256": "71f82b2386c33c4c2b3be2f1f1f60340d57d21e744d888465442c8b08539e073"
+    "bytes": 5400,
+    "sha256": "451d9e2737765036ea56879b45ef5c3fe6b81a5d35befa20cd6fc160c920abe6"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 3358,
-    "sha256": "8dfc7a4415fdd7b9b5e0c860a3dbad9ec30ed0afda8033cbc1f1c546ce2316ce"
+    "bytes": 3627,
+    "sha256": "4e3a4f7d91e8678bf3f02a56d57a6876fc1af2dc5a4bec107a6c7aa354fc32ed"
   },
   "VERSION": {
     "bytes": 6,
@@ -3588,8 +3588,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 12488,
-    "sha256": "f7b9b0d093db02fbc727d09a2bc5186af78751bd5e3a64fc78fba77461034d47"
+    "bytes": 13135,
+    "sha256": "8336b234a7410982a116189e0d17ad0d3ed5c7c7de316ee4f9d8794aef473ffe"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3718,6 +3718,14 @@
   "research/mission-layout-leads.tsv": {
     "bytes": 2603,
     "sha256": "616838a51854e0027738d39a73ab67ffc753aa64eaca9f59cb3428163525d8da"
+  },
+  "research/mission-loadouts.js": {
+    "bytes": 18754,
+    "sha256": "b5261319bb690a276d0c550f5912ee7bd421517bd2b8b0267bf4698f235e7f5d"
+  },
+  "research/mission-loadouts.tsv": {
+    "bytes": 16123,
+    "sha256": "5367835470e0f6cf6860d91754e9f41b94f378e3ee1280b4634d97665c9b52bd"
   },
   "research/new-card-family-guids.js": {
     "bytes": 9033,
@@ -3866,6 +3874,14 @@
   "research/weapon-builds.tsv": {
     "bytes": 780685,
     "sha256": "9dac81cae7d8fb27c086c3242b140a066a03e3065e8773023acbd9b89fa8a090"
+  },
+  "research/weapon-references.js": {
+    "bytes": 53955,
+    "sha256": "422fd0db4f2ff8acb055d9459f46c198d69018614c8c895f126560fe1f08302d"
+  },
+  "research/weapon-references.tsv": {
+    "bytes": 47558,
+    "sha256": "8902e31dc83b868627c7b07a49b72144e8b6597574f9941074cfc57978c94fab"
   },
   "restore.py": {
     "bytes": 744,

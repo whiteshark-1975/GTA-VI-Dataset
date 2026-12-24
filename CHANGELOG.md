@@ -1,5 +1,13 @@
 # Change history
 
+## 2026-12-24 - Weapon reference index
+
+Verified 268 adjacent reference and weapon ID pairs in 57 weapon files and 14 direct specifications across the complete loadout list.
+
+## 2026-12-24 - Mission loadouts
+
+Linked 28 distinct references to 18 weapon specifications across 80 entries. Preserve source offsets, mission restrictions, ammunition and character assignments.
+
 ## 2026-12-24 - Animal loot paths
 
 Resolved all 186 roots including three derived names. Intermediate tables stay distinct from animal models.

@@ -1,5 +1,9 @@
 # Whiteshark GTA VI dataset
 
+[Weapon references](research/index.html#weapon-references) · Inspect 288 references, including six with no proven specification.
+
+[Mission weapon loadouts](research/index.html#mission-loadouts) · Compare 24 character loadouts with their exact weapon specifications.
+
 [Animal loot paths](research/index.html#animal-loot) · Trace 186 animal sources through 1,040 paths to 624 item IDs.
 
 [Phone news](research/index.html#news-headlines) · Look up 294 saved articles and their English headlines.
