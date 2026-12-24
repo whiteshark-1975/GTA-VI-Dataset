@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 4750,
-    "sha256": "8bc5254e6786edb160df2d11ec3dcb766b4c848f76940bfdbc7914e84f2fd5b9"
+    "bytes": 4884,
+    "sha256": "bb39c5a2c4db61c330c7c74f9786e17c966ee98e48fbb5aebea5f0f8f94b7e52"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 3130,
-    "sha256": "b0b505b55a9793ef4027a11e083688c134192f56912a8eb4358f5ae9a330aff3"
+    "bytes": 3239,
+    "sha256": "df962c1f134f7e90b25f14539012d31159c59836e253a38ada685ab650094e75"
   },
   "VERSION": {
     "bytes": 6,
@@ -3580,8 +3580,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 11920,
-    "sha256": "a613de8cea398dcd80ab723630066ca147579df333e535cc9bb078ce5a3ef882"
+    "bytes": 12217,
+    "sha256": "3295f0cb0e0bb1e9df9a864a8612f56769ae6c8395913631abb00ff81e049351"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3718,6 +3718,14 @@
   "research/new-card-family-guids.tsv": {
     "bytes": 7516,
     "sha256": "51cbf2b42a23202335fdde5a340db91198a37a669454af77f50dbe041a5d1aff"
+  },
+  "research/news-headlines.js": {
+    "bytes": 23063,
+    "sha256": "6776314a3a73fdd58d4c5f50383c62780b1acccbf60727f23a8e7ee543ecb3b9"
+  },
+  "research/news-headlines.tsv": {
+    "bytes": 20680,
+    "sha256": "5130bdc292e5781c4a0d2ba6b6d67a467769164eb9a191fa90c079078adc50b1"
   },
   "research/npc-drawables.js": {
     "bytes": 2497846,

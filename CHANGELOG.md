@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Phone news
+
+Resolved 294 published article IDs to English headlines including 43 additions and four expanded titles.
+
 ## 2026-12-24 - Stock vehicle ratings
 
 Added eleven stock values per model and linked 234 models to exact base discovery groups.
