@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Item display names](research/index.html#item-labels) · Find the English label for 21,811 catalogue items. The display name and internal name have separate columns.
+
 [Door groups and names](research/index.html#door-groups) · Search by GUID or group.
 
 [Award targets](research/index.html#award-targets) · 35,734 direct item and unlock entries searchable by award or target.

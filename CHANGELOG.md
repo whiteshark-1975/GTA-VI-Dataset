@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Item display names
+
+Joined item text records at 50b297c8 to English by label ID in c9b8217d, type 506634683, list 33429e55. The item key must match e9806307. Require one English result and omit conflicting text and formatting codes. Of 22,412 records, 21,910 yielded one label of that type and 21,811 passed the plain text filter. Display text does not resolve an internal hash name.
+
 ## 2026-12-24 - Door records
 
 Linked door groups and name records by complete GUID. Preserved unmatched entries and group order.

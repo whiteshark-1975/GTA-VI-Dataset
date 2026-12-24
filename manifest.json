@@ -7,6 +7,26 @@
     "bytes": 137,
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
+  "CHANGELOG.md": {
+    "bytes": 4025,
+    "sha256": "75b5fb583921c5a3a003ea6d8caf399660b97d4d820f5e3368955fea1f6980a6"
+  },
+  "Hashmap.txt": {
+    "bytes": 53239643,
+    "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
+  },
+  "README.md": {
+    "bytes": 2604,
+    "sha256": "55d8bf3a729b726c16333706d7e254da9b2b87cd131804cbccb4716d708b878d"
+  },
+  "VERSION": {
+    "bytes": 6,
+    "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+  },
+  "catalog/README.txt": {
+    "bytes": 495,
+    "sha256": "c1937f1ff6d9b637a91806c76e93e97e59dacf359cba90b3cc1376f8ddc85204"
+  },
   "catalog/catalog.js": {
     "bytes": 153083,
     "sha256": "0ecd0f757d35debcf3b3c2d213b5e30bce386aa0a37fe8e069196a7afa5f1510"
@@ -1251,6 +1271,10 @@
     "bytes": 13269,
     "sha256": "1d17f7ced04f106db53cd8936efee57ecbcca3c9c8b5d5c6a82aa4b61e32b5e1"
   },
+  "catalog/data/NotHGM/data/community-gpl/hashes.tsv": {
+    "bytes": 1517833,
+    "sha256": "7f3be3db32d1fb9d7c0109a84f5bee26016cf68d3d66039a738dda2b56c3ea73"
+  },
   "catalog/data/NotHGM/data/community/hashes_0.tsv": {
     "bytes": 5409391,
     "sha256": "51e04ad5f3ab9c80b6b2e781637863f84c8aaae0f5ef12b66ffeb9dd3ed8a1aa"
@@ -1314,10 +1338,6 @@
   "catalog/data/NotHGM/data/community/hashes_f.tsv": {
     "bytes": 5451472,
     "sha256": "3fc1b444524d70ca61a128aa78260e01e5dfacad935e8b8afdbbddd7d615b639"
-  },
-  "catalog/data/NotHGM/data/community-gpl/hashes.tsv": {
-    "bytes": 1517833,
-    "sha256": "7f3be3db32d1fb9d7c0109a84f5bee26016cf68d3d66039a738dda2b56c3ea73"
   },
   "catalog/data/NotHGM/data/game/game_data.tsv": {
     "bytes": 110671,
@@ -1459,14 +1479,6 @@
     "bytes": 22554900,
     "sha256": "2c707a960858d31e76951754ba6e3a4d2d5627bec0a507cca2594b40e2bff258"
   },
-  "catalog/files/collectibles.tsv": {
-    "bytes": 39078,
-    "sha256": "5e27596465cee21f1de9cdd16e861ad7b4bf5cd4b21a0eb01c10257dc73528b9"
-  },
-  "catalog/files/flags.json": {
-    "bytes": 1969396,
-    "sha256": "533a424d89a40c78cd7d86c5b2e9f0182a54c1f82958e124b4cf9e2cce0e3511"
-  },
   "catalog/files/GTA-VI-Archive-Lookup.tsv": {
     "bytes": 4186,
     "sha256": "ea444c987473871b30e995f77050e836e674d7bb6316ae16b7823f3ecdf6dfb9"
@@ -1495,6 +1507,30 @@
     "bytes": 207617,
     "sha256": "4dcfff974002b5e962cfa50ed596e4ae71bd87b2aaf8e23492d1b28b220d8303"
   },
+  "catalog/files/Text-key-sources.csv": {
+    "bytes": 295056,
+    "sha256": "19002e13f26fcb1c59d8ce33e3f700033c6ba24ddfc41750d2a822896df1db58"
+  },
+  "catalog/files/Weapon-finish-variants.csv": {
+    "bytes": 211039,
+    "sha256": "4c03e57d9875314d5fe1646bba04a75e125a9997c40892adcfe7d74102a6ca30"
+  },
+  "catalog/files/Weapon-presets.csv": {
+    "bytes": 44259,
+    "sha256": "9427b3e346d32e35690fa068c55a2fb71612c0fb87eb1b67fec3098fec3ea2a6"
+  },
+  "catalog/files/Weapon-slot-options.csv": {
+    "bytes": 125641,
+    "sha256": "8bff601dd0680f13cfbada20c6afe01cf54d7ae39874c2262b3b06c733016b4c"
+  },
+  "catalog/files/collectibles.tsv": {
+    "bytes": 39078,
+    "sha256": "5e27596465cee21f1de9cdd16e861ad7b4bf5cd4b21a0eb01c10257dc73528b9"
+  },
+  "catalog/files/flags.json": {
+    "bytes": 1969396,
+    "sha256": "533a424d89a40c78cd7d86c5b2e9f0182a54c1f82958e124b4cf9e2cce0e3511"
+  },
   "catalog/files/items.tsv": {
     "bytes": 1294870,
     "sha256": "51e55c3e38b205810b7775a4c17662b10a11bfc5f97afb152a60528c67d887d1"
@@ -1510,10 +1546,6 @@
   "catalog/files/suffix_text_ids.tsv": {
     "bytes": 125584,
     "sha256": "b8e8b343b63622c8dc8215a09727ca5a59472ec4a5406ba6eb573a8004db6148"
-  },
-  "catalog/files/Text-key-sources.csv": {
-    "bytes": 295056,
-    "sha256": "19002e13f26fcb1c59d8ce33e3f700033c6ba24ddfc41750d2a822896df1db58"
   },
   "catalog/files/text_ids.tsv": {
     "bytes": 194051,
@@ -1531,18 +1563,6 @@
     "bytes": 1812000,
     "sha256": "5d99f5d5d92c128d498d9f564280d7894b27f9ddaaea940c25af21ab15f125c8"
   },
-  "catalog/files/Weapon-finish-variants.csv": {
-    "bytes": 211039,
-    "sha256": "4c03e57d9875314d5fe1646bba04a75e125a9997c40892adcfe7d74102a6ca30"
-  },
-  "catalog/files/Weapon-presets.csv": {
-    "bytes": 44259,
-    "sha256": "9427b3e346d32e35690fa068c55a2fb71612c0fb87eb1b67fec3098fec3ea2a6"
-  },
-  "catalog/files/Weapon-slot-options.csv": {
-    "bytes": 125641,
-    "sha256": "8bff601dd0680f13cfbada20c6afe01cf54d7ae39874c2262b3b06c733016b4c"
-  },
   "catalog/files/weapon_mods_catalog.inc": {
     "bytes": 230055,
     "sha256": "8b722f00966fbf9a246b9c6b14aa77600d20e5e5a598613151986a54b41a4465"
@@ -1550,10 +1570,6 @@
   "catalog/index.html": {
     "bytes": 22219,
     "sha256": "c1c3c3207f7d2744fd45bf7101b9cd850630aa9fc59715de9dbc04554a74714a"
-  },
-  "catalog/README.txt": {
-    "bytes": 495,
-    "sha256": "c1937f1ff6d9b637a91806c76e93e97e59dacf359cba90b3cc1376f8ddc85204"
   },
   "catalog/research/archive-overlap.tsv": {
     "bytes": 11523046,
@@ -1607,6 +1623,10 @@
     "bytes": 31645,
     "sha256": "325d9ad0dd258e0f9532fb2351e817eb0faa697f18cec9b3db7ce49c4a1fcd69"
   },
+  "catalog/sources.tsv": {
+    "bytes": 619,
+    "sha256": "dfb5f0a9f9735d29c8a067ca474bf5317f8b7321a8cd6021aacfda5397f99b8e"
+  },
   "catalog/sources/ACDevkit.zip": {
     "bytes": 19084563,
     "sha256": "bcd3cf127d1d06434375f0d19d0dbeb7e99122513e85d693356f8590f0c1b3ec"
@@ -1622,10 +1642,6 @@
   "catalog/sources/Puyodead1.zip": {
     "bytes": 41773809,
     "sha256": "34b10eb0572c0d6944ea69105709f69dd40e9107a628159c239add004b7ba8e2"
-  },
-  "catalog/sources.tsv": {
-    "bytes": 619,
-    "sha256": "dfb5f0a9f9735d29c8a067ca474bf5317f8b7321a8cd6021aacfda5397f99b8e"
   },
   "catalog/tables/acdevkit-100.js": {
     "bytes": 22974,
@@ -3227,14 +3243,6 @@
     "bytes": 243231,
     "sha256": "cb8c945c3b36888ac1ff454e463d82adf7283dc8a8f2e4161c1d35e48f3d7cc5"
   },
-  "CHANGELOG.md": {
-    "bytes": 3624,
-    "sha256": "ec108e2b62c933f735e4e9d81fd0fe50532873f6fb2c58e73105caddfa290e22"
-  },
-  "Hashmap.txt": {
-    "bytes": 53239643,
-    "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
-  },
   "index.html": {
     "bytes": 962,
     "sha256": "c897bb2175acb1cdee41718add0a657901881050c4746e3c6369630c47487306"
@@ -3246,14 +3254,6 @@
   "lookup/credits.txt": {
     "bytes": 150009,
     "sha256": "87ea50fd713fc440b0cf0b45618bdda160f3fa1d65d764f6cbd40a5bf6b57ace"
-  },
-  "lookup/files/collectibles.tsv": {
-    "bytes": 39078,
-    "sha256": "5e27596465cee21f1de9cdd16e861ad7b4bf5cd4b21a0eb01c10257dc73528b9"
-  },
-  "lookup/files/flags.json": {
-    "bytes": 1969396,
-    "sha256": "533a424d89a40c78cd7d86c5b2e9f0182a54c1f82958e124b4cf9e2cce0e3511"
   },
   "lookup/files/GTA-VI-Archive-Lookup.tsv": {
     "bytes": 4186,
@@ -3283,6 +3283,30 @@
     "bytes": 207617,
     "sha256": "4dcfff974002b5e962cfa50ed596e4ae71bd87b2aaf8e23492d1b28b220d8303"
   },
+  "lookup/files/Text-key-sources.csv": {
+    "bytes": 295056,
+    "sha256": "19002e13f26fcb1c59d8ce33e3f700033c6ba24ddfc41750d2a822896df1db58"
+  },
+  "lookup/files/Weapon-finish-variants.csv": {
+    "bytes": 211039,
+    "sha256": "4c03e57d9875314d5fe1646bba04a75e125a9997c40892adcfe7d74102a6ca30"
+  },
+  "lookup/files/Weapon-presets.csv": {
+    "bytes": 44259,
+    "sha256": "9427b3e346d32e35690fa068c55a2fb71612c0fb87eb1b67fec3098fec3ea2a6"
+  },
+  "lookup/files/Weapon-slot-options.csv": {
+    "bytes": 125641,
+    "sha256": "8bff601dd0680f13cfbada20c6afe01cf54d7ae39874c2262b3b06c733016b4c"
+  },
+  "lookup/files/collectibles.tsv": {
+    "bytes": 39078,
+    "sha256": "5e27596465cee21f1de9cdd16e861ad7b4bf5cd4b21a0eb01c10257dc73528b9"
+  },
+  "lookup/files/flags.json": {
+    "bytes": 1969396,
+    "sha256": "533a424d89a40c78cd7d86c5b2e9f0182a54c1f82958e124b4cf9e2cce0e3511"
+  },
   "lookup/files/items.tsv": {
     "bytes": 1294870,
     "sha256": "51e55c3e38b205810b7775a4c17662b10a11bfc5f97afb152a60528c67d887d1"
@@ -3299,10 +3323,6 @@
     "bytes": 125584,
     "sha256": "b8e8b343b63622c8dc8215a09727ca5a59472ec4a5406ba6eb573a8004db6148"
   },
-  "lookup/files/Text-key-sources.csv": {
-    "bytes": 295056,
-    "sha256": "19002e13f26fcb1c59d8ce33e3f700033c6ba24ddfc41750d2a822896df1db58"
-  },
   "lookup/files/text_ids.tsv": {
     "bytes": 194051,
     "sha256": "9bf9b30091587ac8a38a0810e68d29294b4e44487c6cb3aa546c0acec777e555"
@@ -3318,18 +3338,6 @@
   "lookup/files/wardrobe_catalog.inc": {
     "bytes": 1812000,
     "sha256": "5d99f5d5d92c128d498d9f564280d7894b27f9ddaaea940c25af21ab15f125c8"
-  },
-  "lookup/files/Weapon-finish-variants.csv": {
-    "bytes": 211039,
-    "sha256": "4c03e57d9875314d5fe1646bba04a75e125a9997c40892adcfe7d74102a6ca30"
-  },
-  "lookup/files/Weapon-presets.csv": {
-    "bytes": 44259,
-    "sha256": "9427b3e346d32e35690fa068c55a2fb71612c0fb87eb1b67fec3098fec3ea2a6"
-  },
-  "lookup/files/Weapon-slot-options.csv": {
-    "bytes": 125641,
-    "sha256": "8bff601dd0680f13cfbada20c6afe01cf54d7ae39874c2262b3b06c733016b4c"
   },
   "lookup/files/weapon_mods_catalog.inc": {
     "bytes": 230055,
@@ -3459,6 +3467,10 @@
     "bytes": 243213,
     "sha256": "9099a9329f3d09f495c8d134c5ee1c194e6318862150daf83d2df896f0a6ee61"
   },
+  "parts.json": {
+    "bytes": 772,
+    "sha256": "9d641fc485ae082f7d2fc76413fcebbe7308cc7857e5abe4bfa4f6438dd474cf"
+  },
   "parts/ItsMK1.zip.000": {
     "bytes": 41943040,
     "sha256": "d2701c9e3e772a6cec3297d87a4c12002c7bcc9855e333c99ff4fbec8af95754"
@@ -3499,13 +3511,17 @@
     "bytes": 1482073,
     "sha256": "e8c217cfc200beb4c4807d86ebed26d4984e25401441a9587b35fb80454d7c47"
   },
-  "parts.json": {
-    "bytes": 772,
-    "sha256": "9d641fc485ae082f7d2fc76413fcebbe7308cc7857e5abe4bfa4f6438dd474cf"
+  "research/LICENSE-shape-options.txt": {
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
   },
-  "README.md": {
-    "bytes": 2437,
-    "sha256": "518711642b58e0f616ec01c7639854267be7b42a616d0fcbeef8af2ef9c1c947"
+  "research/NOTICE-SaveGarage": {
+    "bytes": 5053,
+    "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
+  },
+  "research/README.md": {
+    "bytes": 9403,
+    "sha256": "0999c7b011723cd7bdc6790b631703401217d9d9ff3587076bb96e318b3964d1"
   },
   "research/appearance-builds.js": {
     "bytes": 1655,
@@ -3556,8 +3572,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 10202,
-    "sha256": "e4a6333d331da733c72e4d1aaa8df4d4136419278b4a062b784aad52b74211d5"
+    "bytes": 10555,
+    "sha256": "868a3131567ac092fd80546f8046660e599e7dbc2b3becee6618fdc5f1ca5853"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3639,6 +3655,14 @@
     "bytes": 1059,
     "sha256": "78bc9fb6faef029af9437e0462df0c94e482a2b6b7b9341ec54fc6637a67f56f"
   },
+  "research/item-labels.js": {
+    "bytes": 1862216,
+    "sha256": "328ae6131692861f81fb083b7b48d1d1f5b3a815dbc5d9b280ea5d0b96f44513"
+  },
+  "research/item-labels.tsv": {
+    "bytes": 1644213,
+    "sha256": "0b07f04f0a780cd19f86a5fd18ec6233e796c3f64349b5c9963576d3e243688f"
+  },
   "research/kit-drawable-evidence.js": {
     "bytes": 23447,
     "sha256": "1fc26b8ca2fcce19387d217ca7a67f19634cc76f501e7d3f9b87427e46b6d043"
@@ -3646,10 +3670,6 @@
   "research/kit-drawable-evidence.tsv": {
     "bytes": 19920,
     "sha256": "29e6c69fcc0d6c728c016326d827f7e8946f9c5cd2998392b04a7d8dfb7ec38d"
-  },
-  "research/LICENSE-shape-options.txt": {
-    "bytes": 35149,
-    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
   },
   "research/livery-rules.js": {
     "bytes": 1512605,
@@ -3691,10 +3711,6 @@
     "bytes": 7516,
     "sha256": "51cbf2b42a23202335fdde5a340db91198a37a669454af77f50dbe041a5d1aff"
   },
-  "research/NOTICE-SaveGarage": {
-    "bytes": 5053,
-    "sha256": "965b642d708927164ae08556e55541d5c2a73bf3eee6ceb2aee9606cd85e3056"
-  },
   "research/npc-drawables.js": {
     "bytes": 2497846,
     "sha256": "8362ba5292d8cdc7705288dfd83b43bd6c9509fe05dc4dfdd55b6ffb8540f030"
@@ -3718,10 +3734,6 @@
   "research/progression-analysis.tsv": {
     "bytes": 6701,
     "sha256": "ddfdda76912f443c241d9461a9233459007f64c46a2d17e6c477481cdcd5b20e"
-  },
-  "research/README.md": {
-    "bytes": 9403,
-    "sha256": "0999c7b011723cd7bdc6790b631703401217d9d9ff3587076bb96e318b3964d1"
   },
   "research/review-coverage.js": {
     "bytes": 85982,
@@ -3814,9 +3826,5 @@
   "string-search.html": {
     "bytes": 4554007,
     "sha256": "d40f6caf9eb44fd315907cd85f996530469eba715e0a0392369df8721e1113fc"
-  },
-  "VERSION": {
-    "bytes": 6,
-    "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
   }
 }
