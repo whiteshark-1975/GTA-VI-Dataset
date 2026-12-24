@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Help unlocks](research/index.html#help-gates) · Trace 30 Help references to their saved unlock records.
+
 [Hair presets](research/index.html#hair-presets) · Compare 37 hair kit names to explicit strand colour preset names.
 
 [Garment states](research/index.html#garment-states) · Look up 1,927 state choices by exact garment ID and inspect the source offsets.

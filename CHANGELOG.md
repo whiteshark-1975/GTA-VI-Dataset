@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Help unlocks
+
+Matched 11 explicit Help unlock IDs and 30 text references. Kept the modded checkpoint separate.
+
 ## 2026-12-24 - Hair presets
 
 Matched 37 wardrobe hair kits to named preset records. Component colours and beard kits are excluded.

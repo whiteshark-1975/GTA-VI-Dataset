@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 5685,
-    "sha256": "b9abe73a3de0aed1527908c575b41f4f8b695c52bb7348a6244fb92204ff32b2"
+    "bytes": 5813,
+    "sha256": "933a89f239d73440e907aedea5a5c4c51c6dac18c647c4375036aec6204f429f"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 3883,
-    "sha256": "2baca14391c53aaf72091daffb54c01832fb2873155430ba7137c5900a8ff5de"
+    "bytes": 3990,
+    "sha256": "0db7d8930c4c7a547e3af7022839b2b47ad44e8e50083df72a5750cf192a2a59"
   },
   "VERSION": {
     "bytes": 6,
@@ -3588,8 +3588,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 13717,
-    "sha256": "ff0554a3c22a9819561dad112f25b349955d65fbcac4b3d4956c2b2c3d560be6"
+    "bytes": 14021,
+    "sha256": "c6edd419c36ad2bab63f23032fd51c8f608837a4b2cedf420188e5dd10640513"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3674,6 +3674,14 @@
   "research/hair-presets.tsv": {
     "bytes": 3031,
     "sha256": "9072289eb345a00b4d463db4a68d41af1b663b0c0ebd308024c26012eb5ed4d1"
+  },
+  "research/help-gates.js": {
+    "bytes": 4070,
+    "sha256": "5e0e4ae2e4c3ff8d7642ac9b5d74377c7612c18d37ed65caa83a2d19c184d3ef"
+  },
+  "research/help-gates.tsv": {
+    "bytes": 3411,
+    "sha256": "c007a074950034b4cbf7304f09fcc919cf4edc7b00b132635027398524f93ae2"
   },
   "research/index.html": {
     "bytes": 22234,
