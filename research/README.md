@@ -1,5 +1,18 @@
 # Research progress
 
+## Progression and inventory · 24 December 2026
+
+[Open the offline explorer](index.html#story-links). Each table has a TSV download. IDs use lowercase hexadecimal with leading zeros. Missing links remain blank. Source metadata comes from Xbox 1.0.2.1. The save comparison uses the unchanged PS5 v1.0.3 story release. Platform differences and game updates can affect the results.
+
+- [Mission index](mission-keys.tsv) — 145 replay keys. Match the numeric index separately from the mission hash.
+- [Story branches and owners](story-links.tsv) — Compare editor assignments, decoded groups, paired tables and the released v1.0.3 save.
+- [Challenge groups](challenge-groups.tsv) — Ordered definitions, group unlocks and individual awards.
+- [Cheat reward paths](progression-analysis.tsv) — Follow a tracker through its award to its unlock. Blank thresholds require the full condition.
+- [Collection groups](collection-groups.tsv) — Direct references and counts after expanding nested groups.
+- [Collectible definitions](collection-membership.tsv) — Look up a definition, category, group or card inventory ID.
+- [Unlock catalogue](unlock-membership.tsv) — Check item, award and price table membership. A listed ID does not imply ownership.
+- [Catalogue overlaps](catalogue-overlap.tsv) — Compare distinct IDs across the source tables.
+
 ## Character appearance · 23 December 2026
 
 Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)

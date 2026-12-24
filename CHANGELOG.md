@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Story, challenges and catalogue joins
+
+Added eight searchable tables with 145 mission entries, 143 owner relationships, 212 grouped challenges, 62 cheat grants, 32 collection groups, 1,085 collectible definitions, 28,028 unlocks and a cross-table overlap summary. Prior candidate lists and aliases remain available.
+
 ## 2026-12-24 - Inventory research
 
 - Added 12 inventory relationships from Genesis and 999% without adding or renaming hashes.
