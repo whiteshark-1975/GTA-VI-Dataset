@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Stock vehicle ratings](research/index.html#vehicle-ratings) · Compare 252 models on road and off-road.
+
 [Weapon variant awards](research/index.html#variant-awards) · Look up all 130 kits, their base items, dedicated awards and 28 matching shop prices.
 
 [Animal progress and study](research/index.html#animal-aliases) · Follow variant links and compare study details by menu entry.
