@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Award targets
+
+Added a searchable cross-reference separating direct items from unlock rules. Includes all 2,388 award definitions.
+
 ## 2026-12-24 - Character progression
 
 Added the 33 training requirements and 33 visual states to the offline browser with downloadable tables.

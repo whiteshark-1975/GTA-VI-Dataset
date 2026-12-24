@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Award targets](research/index.html#award-targets) · 35,734 direct item and unlock entries searchable by award or target.
+
 [Training requirements](research/index.html#training-requirements) · [Body appearance states](research/index.html#body-states)
 
 [Search the mission index](research/index.html#mission-keys) · [Collection groups](research/index.html#collection-groups) · [Challenge rewards](research/index.html#progression-analysis) · [Unlock catalogue](research/index.html#unlock-membership)
