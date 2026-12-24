@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Body armour
+
+Linked four armour awards to the eight character-specific vest IDs and base prices. Added the missing Lucia Earthy Green classification.
+
 ## 2026-12-25 - Catalogue prices
 
 Matched 23,985 cash prices within a single tier. All 28 known weapon shop prices agree. An absent price is never interpreted as free.
