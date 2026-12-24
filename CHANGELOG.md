@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Variant awards
+
+Matched 130 dedicated base and kit grants. Verified prices on 28 store variants against both award and item offers. Linked means the engine has an ownership recipe that handles the award.
+
 ## 2026-12-24 - Animal study metadata
 
 Matched 92 animal records by their exact progress IDs, including 29 explicit aliases and 78 study entries. Empty fields remain blank.

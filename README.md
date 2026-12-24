@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Weapon variant awards](research/index.html#variant-awards) · Look up all 130 kits, their base items, dedicated awards and 28 matching shop prices.
+
 [Animal progress and study](research/index.html#animal-aliases) · Follow variant links and compare study details by menu entry.
 
 [Pocket and loot quantities](research/index.html#slot-quantities) · Compare catalogue quantities and refill suggestions by item and slot.
