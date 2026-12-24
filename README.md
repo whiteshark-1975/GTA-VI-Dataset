@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Training requirements](research/index.html#training-requirements) · [Body appearance states](research/index.html#body-states)
+
 [Search the mission index](research/index.html#mission-keys) · [Collection groups](research/index.html#collection-groups) · [Challenge rewards](research/index.html#progression-analysis) · [Unlock catalogue](research/index.html#unlock-membership)
 
 [Current 480-edition audit](https://github.com/whiteshark-1975/GTA-VI-Save-Library/blob/main/sections/cards/fixed-card-audit.tsv) · [Scenario points](research/card-family-world-points.tsv)

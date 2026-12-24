@@ -1,5 +1,7 @@
 # Research progress
 
+[Training requirements](training-requirements.tsv) and [Body appearance states](body-states.tsv) come from the two story character configurations. The appearance values agree with the corresponding saved level calculations across all 33 states. Configured values do not prove which combinations occur in normal play.
+
 ## Progression and inventory · 24 December 2026
 
 [Open the offline explorer](index.html#story-links). Each table has a TSV download. IDs use lowercase hexadecimal with leading zeros. Missing links remain blank. Source metadata comes from Xbox 1.0.2.1. The save comparison uses the unchanged PS5 v1.0.3 story release. Platform differences and game updates can affect the results.

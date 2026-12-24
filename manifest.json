@@ -3228,8 +3228,8 @@
     "sha256": "cb8c945c3b36888ac1ff454e463d82adf7283dc8a8f2e4161c1d35e48f3d7cc5"
   },
   "CHANGELOG.md": {
-    "bytes": 3201,
-    "sha256": "ac2349481f3acfac163eebb9d45080149af9137803144fa43b1e3dc623758df1"
+    "bytes": 3346,
+    "sha256": "0196db527db7b6520d5a0a79ebbf8464629b1b83aadfb0d18e8a674692f52c1a"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
@@ -3504,8 +3504,8 @@
     "sha256": "9d641fc485ae082f7d2fc76413fcebbe7308cc7857e5abe4bfa4f6438dd474cf"
   },
   "README.md": {
-    "bytes": 2098,
-    "sha256": "099f7ba6859f55cdfc83bd74c8d68880e5a3c273edf4be749f2aba79fc166049"
+    "bytes": 2227,
+    "sha256": "fc8f0fdc62b059dd9bd2daf24de9fc116cc0b7caba92e281dc581741b2dbed1b"
   },
   "research/appearance-builds.js": {
     "bytes": 1655,
@@ -3514,6 +3514,14 @@
   "research/appearance-builds.tsv": {
     "bytes": 1232,
     "sha256": "90ba356be633c0167f8bcea3f1255550f07aac58fb4e7d23110e9bf3a5a66ad8"
+  },
+  "research/body-states.js": {
+    "bytes": 1658,
+    "sha256": "a3cc3129107e266d0cbc1bf57c80bfc0974307d2282a1dd6f6e2f10e1cf19b91"
+  },
+  "research/body-states.tsv": {
+    "bytes": 1075,
+    "sha256": "51a7c88afa4d6c76bc9cde76f890d2ef842602812f4d4c49a1bdbb884a62d3b3"
   },
   "research/card-family-definitions-without-exported-point.js": {
     "bytes": 1254,
@@ -3540,8 +3548,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 8946,
-    "sha256": "7151b210546e1442e87a115e69eda101db39bf8a9dfdb9a49eb87210b81b71cd"
+    "bytes": 9567,
+    "sha256": "3d4b05370829a9273561478d5f9c81554577aedd8ed0d582b962ad0371c5cbd9"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3696,8 +3704,8 @@
     "sha256": "ddfdda76912f443c241d9461a9233459007f64c46a2d17e6c477481cdcd5b20e"
   },
   "research/README.md": {
-    "bytes": 8263,
-    "sha256": "af2da4a2221e0cc9d5c07cee8300a184a5e451139ad42f212b9801d9afdda254"
+    "bytes": 8581,
+    "sha256": "b3fc63f0b8399b56fb499a0562dd42d18274015bc0ea85d60ca7994f7f605667"
   },
   "research/review-coverage.js": {
     "bytes": 85982,
@@ -3750,6 +3758,14 @@
   "research/table-audit.tsv": {
     "bytes": 37177,
     "sha256": "11a90c3530310b6775ec32ecae5cecc1e41a76f444e7e7fded87ffab231a66de"
+  },
+  "research/training-requirements.js": {
+    "bytes": 2379,
+    "sha256": "a6edba91062adf47c96aa7cf0078e23f5f7fdd65cebee69182744bb08b941b37"
+  },
+  "research/training-requirements.tsv": {
+    "bytes": 1660,
+    "sha256": "2e1e76d5e5f535cc0eb91ba945de0e5cc34e78ad081015c68134e060321e2ce9"
   },
   "research/triaged-names.js": {
     "bytes": 1415,
