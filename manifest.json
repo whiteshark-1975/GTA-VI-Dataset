@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 5400,
-    "sha256": "451d9e2737765036ea56879b45ef5c3fe6b81a5d35befa20cd6fc160c920abe6"
+    "bytes": 5552,
+    "sha256": "30f6e8a102a2dd5e23087938a721a81b02e73c6b620201e9acdc0e6c7189073b"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 3627,
-    "sha256": "4e3a4f7d91e8678bf3f02a56d57a6876fc1af2dc5a4bec107a6c7aa354fc32ed"
+    "bytes": 3764,
+    "sha256": "34237a69ab8c6d15a917e39f2ffa94539709fb7f131ca2c1a5143428ea8f02a8"
   },
   "VERSION": {
     "bytes": 6,
@@ -3588,8 +3588,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 13135,
-    "sha256": "8336b234a7410982a116189e0d17ad0d3ed5c7c7de316ee4f9d8794aef473ffe"
+    "bytes": 13448,
+    "sha256": "50320d459f7bc07ba87b0a7b34d6c7cc1e9ad75d544767a47ead2ef00934a125"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3658,6 +3658,14 @@
   "research/garage-slot-evidence.tsv": {
     "bytes": 10292058,
     "sha256": "0489ad2401302ca0e1a9f9b9935e7dd5123546e758649da92ed51f1036ae7cee"
+  },
+  "research/garment-states.js": {
+    "bytes": 165922,
+    "sha256": "191a1f08ec166c313dd737ccb25aee96e9118dd24c88aacf13b5ecf291dbbc39"
+  },
+  "research/garment-states.tsv": {
+    "bytes": 131179,
+    "sha256": "d62f050efd04473b084dc23d3939fc877ac56980ebeb48f9bf54f6000ba6c26a"
   },
   "research/index.html": {
     "bytes": 22234,

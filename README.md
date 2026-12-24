@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Garment states](research/index.html#garment-states) · Look up 1,927 state choices by exact garment ID and inspect the source offsets.
+
 [Weapon references](research/index.html#weapon-references) · Inspect 288 references, including six with no proven specification.
 
 [Mission weapon loadouts](research/index.html#mission-loadouts) · Compare 24 character loadouts with their exact weapon specifications.

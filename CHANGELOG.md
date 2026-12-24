@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Garment states
+
+Mapped 726 clothing items to their state arrays, including 561 with non-default states. No cross-colour extrapolation.
+
 ## 2026-12-24 - Weapon reference index
 
 Verified 268 adjacent reference and weapon ID pairs in 57 weapon files and 14 direct specifications across the complete loadout list.
