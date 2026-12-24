@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 4225,
-    "sha256": "fe7e5b7eeb47ba0d784eb706471198006c9854838007eac1979f9efcedbe514c"
+    "bytes": 4399,
+    "sha256": "90c9919b11daab2a47b96fcedede17d435ff0d2d9ef03dc6bacd3dcd861d12ce"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 2744,
-    "sha256": "1a77b038cddcc7540f749e2c775a14b50c0a9dc02a72d4d940d10fc7e8c92990"
+    "bytes": 2874,
+    "sha256": "496fd19ac86dec857b280fe2c416b68b1300a3d0b5dbbca34675181b0fab1745"
   },
   "VERSION": {
     "bytes": 6,
@@ -3523,6 +3523,14 @@
     "bytes": 9403,
     "sha256": "0999c7b011723cd7bdc6790b631703401217d9d9ff3587076bb96e318b3964d1"
   },
+  "research/animal-aliases.js": {
+    "bytes": 13275,
+    "sha256": "3c820c545308248b5838ab1b4dfc57c2938ef0a29f4591d63735fa9fdd1a8d78"
+  },
+  "research/animal-aliases.tsv": {
+    "bytes": 11562,
+    "sha256": "b66dce181b3ede03e68debd6527c7f9b8be9e4fb9a9a72950200fd26cffa4ff7"
+  },
   "research/appearance-builds.js": {
     "bytes": 1655,
     "sha256": "ef4e5750810fcbc8acd6eff4aad628fae18d8f66596ba2e4c1789f2e74cec38f"
@@ -3572,8 +3580,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 10921,
-    "sha256": "11bbf9c57daa79902abff861eb9713060229d41027b6288bae2b0f4ce9dfb931"
+    "bytes": 11248,
+    "sha256": "0cb6d027bd0c7a6874bcf7ed77c688c5124daba78147b8859b4dbc48e778852a"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,

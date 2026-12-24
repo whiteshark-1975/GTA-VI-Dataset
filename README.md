@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Animal progress and study](research/index.html#animal-aliases) · Follow variant links and compare study details by menu entry.
+
 [Pocket and loot quantities](research/index.html#slot-quantities) · Compare catalogue quantities and refill suggestions by item and slot.
 
 [Item display names](research/index.html#item-labels) · Find the English label for 21,811 catalogue items. The display name and internal name have separate columns.

@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Animal study metadata
+
+Matched 92 animal records by their exact progress IDs, including 29 explicit aliases and 78 study entries. Empty fields remain blank.
+
 ## 2026-12-24 - Slot quantities
 
 Matched 76 positive pocket and 30 positive bag loot quantities by item and slot. The five higher pocket quantities are separate from the observed refill suggestions.
