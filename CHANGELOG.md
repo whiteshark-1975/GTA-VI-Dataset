@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-24 - Barber choices
+
+Separated the purchased ID, inventory override, worn kit and additional shades for each barber option.
+
 ## 2026-12-24 - Encounter families
 
 Matched 173 family hashes to script names. Preserved 93 unnamed families without assigning speculative labels.

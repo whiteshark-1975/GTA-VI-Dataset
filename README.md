@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Barber choices](research/index.html#barber-options) · Inspect 413 barber and appearance choices by character.
+
 [Encounter families](research/index.html#encounter-families) · Compare 266 families and their variation and category pairs across 17 saves.
 
 [Tattoo designs](research/index.html#tattoo-designs) · Search all 772 tattoo items by wearer, name, finish and known area.

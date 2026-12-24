@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 6263,
-    "sha256": "706d36c223b23a07da2ab2d17c04d15b94c69a7e1c384c4558123a89780d4c87"
+    "bytes": 6399,
+    "sha256": "5a52fbbbb779ea94fedb9ce2a28763f899d7d98a3ed4e07500fe5dbd1e454961"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 4398,
-    "sha256": "53fd418a8eaebf626c6c8bd4df78d8538636d91723b3ebd697702c5c931bf28d"
+    "bytes": 4511,
+    "sha256": "04c2ef0c8d869437bab20e6d29abe173905872097c08e630645e45f7e12b40a1"
   },
   "VERSION": {
     "bytes": 6,
@@ -3555,6 +3555,14 @@
     "bytes": 3080417,
     "sha256": "df6a87612dfbf2c5cb1e8b78b53aa7bf3b1e5ee3f847f9ccac1738608f986400"
   },
+  "research/barber-options.js": {
+    "bytes": 43942,
+    "sha256": "d5c4239d508e69f65a8932fef609116d224fce4dede616185f26a701be140398"
+  },
+  "research/barber-options.tsv": {
+    "bytes": 33967,
+    "sha256": "55ba5db6078464b89297a75470063e2bd1daab650b56916e3f7732013211d6ef"
+  },
   "research/body-states.js": {
     "bytes": 1658,
     "sha256": "a3cc3129107e266d0cbc1bf57c80bfc0974307d2282a1dd6f6e2f10e1cf19b91"
@@ -3588,8 +3596,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 14984,
-    "sha256": "cf516d4ef24f341c34057a286f4356eef38714fab67e4f82684172af3bdbb9ba"
+    "bytes": 15284,
+    "sha256": "98ddacf23ff9ccb2d0364fbbf1def33a522690282f4c365ca0ce2ea3d22219b9"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
