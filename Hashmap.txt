@@ -373057,84 +373057,84 @@ ID	Type	Name	DisplayName
 0x8086679a	JOAAT32.Schedule	jasonchapter5	
 0x932cc5e2	JOAAT32.Enterprise	frontcriminalacidshop	Art Shop Acid Front
 0xacf60628	JOAAT32.Task	cmp_ccart_officesafe	Office Safe
-0xe920dfde	JOAAT32.Task	cmp_ccart_uniquevehicle	
-0x8dfb441e	JOAAT32.Task	cmp_ccart_uniqueweapon	
+0xe920dfde	JOAAT32.Task	cmp_ccart_uniquevehicle	Custom vehicle
+0x8dfb441e	JOAAT32.Task	cmp_ccart_uniqueweapon	Custom weapon
 0xc6e7fcb8	JOAAT32.Task	cmp_drgkp_armorysafe1	Armory Safe
 0xb48f5807	JOAAT32.Task	cmp_drgkp_armorysafe2	Armory Safe
 0x37d50f8d	JOAAT32.Task	cmp_drgkp_uniquevehicle	Supercar
 0x40b5d76a	JOAAT32.Task	cmp_drgkp_uniqueweapon	Unique Variant
-0xbc990401	JOAAT32.Task	industrialweedgrowsafe	
-0x8c8b252d	JOAAT32.Task	industrialweedgrowuniquevehicle	
-0x912d0830	JOAAT32.Task	industrialweedgrowuniqueweapon	
-0x6491ece0	JOAAT32.Task	chopshopsafe	
-0x8d4c3fc8	JOAAT32.Task	chopshopuniquevehicle	
-0xe2f46dde	JOAAT32.Task	weaponsexportuniquesafe	
-0x0dfe598f	JOAAT32.Task	weaponsexportuniquevehicle	
-0xe882001f	JOAAT32.Task	weaponsexportuniquewatchcollectible	
-0xc71099d7	JOAAT32.Task	weaponsexportuniqueweapon	
+0xbc990401	JOAAT32.Task	industrialweedgrowsafe	Safe
+0x8c8b252d	JOAAT32.Task	industrialweedgrowuniquevehicle	Custom vehicle
+0x912d0830	JOAAT32.Task	industrialweedgrowuniqueweapon	Custom weapon
+0x6491ece0	JOAAT32.Task	chopshopsafe	Office Safe
+0x8d4c3fc8	JOAAT32.Task	chopshopuniquevehicle	Custom vehicle
+0xe2f46dde	JOAAT32.Task	weaponsexportuniquesafe	Rob the safe
+0x0dfe598f	JOAAT32.Task	weaponsexportuniquevehicle	Canis Gunrunner Kamacho
+0xe882001f	JOAAT32.Task	weaponsexportuniquewatchcollectible	Crowex Watch
+0xc71099d7	JOAAT32.Task	weaponsexportuniqueweapon	GRX 556 Assault Rifle
 0xe7a57fa9	JOAAT32.Task	carwashsafe	Office Safe
-0x375f5d10	JOAAT32.Task	carwashuniquevehicle	
+0x375f5d10	JOAAT32.Task	carwashuniquevehicle	Custom Motorcycle
 0xe1d1ffbe	JOAAT32.Task	carwashuniqueweapon	Custom Shotgun
 0x3c5287dc	JOAAT32.Task	clubhousesafe	Safe
 0xb8609005	JOAAT32.Task	clubhouseuniqueweapon	Weapon
-0x6a5cbc83	JOAAT32.Task	methfacilitysafe	
-0x9a2ee7ae	JOAAT32.Task	methfacilityuniqueweapon	
-0xbc4421b1	JOAAT32.Task	methfacilityvehicle	
+0x6a5cbc83	JOAAT32.Task	methfacilitysafe	Office Safe
+0x9a2ee7ae	JOAAT32.Task	methfacilityuniqueweapon	Custom weapon
+0xbc4421b1	JOAAT32.Task	methfacilityvehicle	Custom Vehicle
 0x11ebeb94	JOAAT32.Task	cmp_boaty_officesafe	Office Safe
 0x73bf0bf3	JOAAT32.Task	cmp_boaty_uniquevehicle	Custom vehicle
 0x6bf73a3c	JOAAT32.Task	cmp_boaty_uniqueweapon	Unique Variant
-0xaddaa985	JOAAT32.Task	distributioncentersafe	
+0xaddaa985	JOAAT32.Task	distributioncentersafe	Office Safe
 0xb8209999	JOAAT32.Task	distributioncenteruniqueweapon	Custom weapon
-0xec93eedb	JOAAT32.Task	distributioncenterwatch	
-0xd7ff7d09	JOAAT32.Task	stagingpointsafe	
-0x6faf639b	JOAAT32.Task	stagingpointuniquevehicle	
+0xec93eedb	JOAAT32.Task	distributioncenterwatch	Blanc & Giroux Watch
+0xd7ff7d09	JOAAT32.Task	stagingpointsafe	Upstairs Safe
+0x6faf639b	JOAAT32.Task	stagingpointuniquevehicle	Custom vehicle
 0xd4b7311b	JOAAT32.Task	stagingpointuniqueweapon	Custom weapon
-0xa70aa36e	JOAAT32.Task	stagingpointwatch	
+0xa70aa36e	JOAAT32.Task	stagingpointwatch	Crowex Watch
 0xf2104c65	JOAAT32.Task	cmp_breed_dockhousesafe	Dock Warehouse Safe
 0xb238ba76	JOAAT32.Task	cmp_breed_receptionsafe	Office Safe
 0x7ed5927c	JOAAT32.Task	cmp_breed_uniqueweapon	Weapon
-0x2c63ad9b	JOAAT32.Task	fishingshacksuniqueweapon	
-0x3c0f8c11	JOAAT32.Task	cmpseedtasksafe	
-0xfc0ea58f	JOAAT32.Task	cmpseedtaskweapon	
+0x2c63ad9b	JOAAT32.Task	fishingshacksuniqueweapon	Kingfishers W-22
+0x3c0f8c11	JOAAT32.Task	cmpseedtasksafe	Motel Room Safe
+0xfc0ea58f	JOAAT32.Task	cmpseedtaskweapon	Custom weapon
 0xaa7004f6	JOAAT32.Task	abandonedhotelsafe	Lieutenant Room Safe
-0x33e00671	JOAAT32.Task	abandonedhoteluniquevehicle	
+0x33e00671	JOAAT32.Task	abandonedhoteluniquevehicle	Custom vehicle
 0xdcda97ab	JOAAT32.Task	abandonedhoteluniqueweapon	Custom weapon
 0xa027441f	JOAAT32.Task	dockshangoutsafe	Office Safe
 0x5dfd7334	JOAAT32.Task	dockssmg	Custom weapon
 0x971d3f2f	JOAAT32.Task	dockstruck	Unique Truck
 0x2d5b19d4	JOAAT32.Task	dockswarehousesafe	Warehouse Safe
-0x60f39af5	JOAAT32.Task	bowlingalleycollectwatch	
+0x60f39af5	JOAAT32.Task	bowlingalleycollectwatch	Crowex Watch
 0xaf11df94	JOAAT32.Task	bowlingalleyrobsafe	Office Safe
-0x66a977f4	JOAAT32.Task	bowlingalleyuniqueweapon	
+0x66a977f4	JOAAT32.Task	bowlingalleyuniqueweapon	Custom weapon
 0x1c11e9c1	JOAAT32.Task	cmp_kstsh_safe	Safe
 0xdb2d5ebc	JOAAT32.Task	cmp_kstsh_uniqueweapon	Weapon
-0x85d285ac	JOAAT32.Task	koltworkgun	
-0x62f59685	JOAAT32.Task	koltworksafe	
-0x2f0e50fc	JOAAT32.Task	koltworkuniquevehicle	
-0x3262fec3	JOAAT32.Task	fishwarehousesafe	
+0x85d285ac	JOAAT32.Task	koltworkgun	Custom weapon
+0x62f59685	JOAAT32.Task	koltworksafe	Safe
+0x2f0e50fc	JOAAT32.Task	koltworkuniquevehicle	Custom vehicle
+0x3262fec3	JOAAT32.Task	fishwarehousesafe	Safe
 0xc38d3ae8	JOAAT32.Task	fishwarehousewatch	Crowex Watch
-0x71d605d5	JOAAT32.Task	fishwarehouseweapon	
-0xdf32cac3	JOAAT32.Task	safehousesafe	
+0x71d605d5	JOAAT32.Task	fishwarehouseweapon	Custom weapon
+0xdf32cac3	JOAAT32.Task	safehousesafe	Safe
 0x66d15863	JOAAT32.Task	safehousewatch	Blanc & Giroux Watch
-0x5502d13d	JOAAT32.Task	safehouseweapon	
+0x5502d13d	JOAAT32.Task	safehouseweapon	Custom weapon
 0x377826af	JOAAT32.Task	junkyardsafe	Garage Safe
-0x43e307ae	JOAAT32.Task	junkyarduniquevehicle	
+0x43e307ae	JOAAT32.Task	junkyarduniquevehicle	Custom vehicle
 0xb501d98d	JOAAT32.Task	junkyarduniqueweapon	Custom weapon
-0x5b7d3198	JOAAT32.Task	m7weedgrowfindvehicle	
-0x81a945f4	JOAAT32.Task	m7weedgrowfindweapon	
-0x98716d44	JOAAT32.Task	m7weedgrowopensafe	
-0xd4144a19	JOAAT32.Task	m7weedgrowwarehousesafe	
+0x5b7d3198	JOAAT32.Task	m7weedgrowfindvehicle	Steal the collectible vehicle
+0x81a945f4	JOAAT32.Task	m7weedgrowfindweapon	Steal the collectible weapon
+0x98716d44	JOAAT32.Task	m7weedgrowopensafe	Rob the safe
+0xd4144a19	JOAAT32.Task	m7weedgrowwarehousesafe	Rob the safe
 0xa2ada323	JOAAT32.Task	abandonedcommunitycentercollectiblewatch	Novak Watch
-0x256fa9a7	JOAAT32.Task	abandonedcommunitycenterrewardweapon	
+0x256fa9a7	JOAAT32.Task	abandonedcommunitycenterrewardweapon	Custom weapon
 0x9b0f3f41	JOAAT32.Task	houselockupcollectiblewatch	Blanc & Giroux Watch
-0x795fcf5f	JOAAT32.Task	compoundpttyillegalgoodsstorerewardvehicle	
-0xabfe8ae6	JOAAT32.Task	compoundpttyillegalgoodsstorerewardweapon	
+0x795fcf5f	JOAAT32.Task	compoundpttyillegalgoodsstorerewardvehicle	Custom vehicle
+0xabfe8ae6	JOAAT32.Task	compoundpttyillegalgoodsstorerewardweapon	Custom weapon
 0xa1cf7c6b	JOAAT32.Task	illegalgoodsstoresafe	Safe
-0xb9aac54d	JOAAT32.Task	drughouseuniquevehicle	
-0x4254b57f	JOAAT32.Task	drughouseuniqueweapon	
-0x00c59807	JOAAT32.Task	cmpimprttasksafe	
-0xb9c83813	JOAAT32.Task	cmpimprttaskvehicle	
-0x49d5264c	JOAAT32.Task	cmpimprttaskweapon	
+0xb9aac54d	JOAAT32.Task	drughouseuniquevehicle	Custom vehicle
+0x4254b57f	JOAAT32.Task	drughouseuniqueweapon	Custom weapon
+0x00c59807	JOAAT32.Task	cmpimprttasksafe	Garage Safe
+0xb9c83813	JOAAT32.Task	cmpimprttaskvehicle	Custom vehicle
+0x49d5264c	JOAAT32.Task	cmpimprttaskweapon	Custom weapon
 0xa803df63	JOAAT32.Task	recordingstudiosafe	Safe
 0x1e41eb1b	JOAAT32.Task	recordingstudiouniqueweapon	Weapon
 0x57a15e80	JOAAT32.Task	recordingstudiovehicle	Vehicle
@@ -373145,8 +373145,8 @@ ID	Type	Name	DisplayName
 0x0f6e39e4	JOAAT32.Task	fro_exotc_safe	Safe
 0x92fca29d	JOAAT32.Task	fro_gasme_safe	Safe
 0xcecd5075	JOAAT32.Task	bikerbarsafe	Safe
-0x18a56d89	JOAAT32.Task	bikerbaruniquevehicle	
-0x567a9cff	JOAAT32.Task	bikerbaruniqueweapon	
+0x18a56d89	JOAAT32.Task	bikerbaruniquevehicle	Custom vehicle
+0x567a9cff	JOAAT32.Task	bikerbaruniqueweapon	Custom weapon
 0x80e2d6c3	JOAAT32.Task	fro_rshoe_safe	Safe
 0x14e78db9	JOAAT32.Tip	firstencountersafe	
 0x3b7361ed	JOAAT32.Tip	swo_abaho_jason	
@@ -429212,7 +429212,7 @@ ID	Type	Name	DisplayName
 0xc7f145b7	JOAAT32.Scoped.HunterContact	findhcset8_parent	Target Deck: Boar Meat and Bear Meat
 0xc8671f97	JOAAT32.Scoped.StoryEvent	motelgetclothes	
 0xc8ba9f48	JOAAT32.Scoped.StoryEvent	syntheticslabvicecitylockup	Vice City Lab
-0xc9248bd0	JOAAT32.Scoped.EnterpriseTask	safehouseuniquevehicle	
+0xc9248bd0	JOAAT32.Scoped.EnterpriseTask	safehouseuniquevehicle	Custom vehicle
 0xc9e6efcc	JOAAT32.Scoped.ScriptCellphoneSim	mechanicplayer_jasonplayer_lucia	
 0xca59c10c	JOAAT32.Scoped.ScriptAmbientObjective	syntheticslabbalserotrailerdestroyed	
 0xcab30d04	JOAAT32.Scoped.StoryEvent	hotelplayboypenthouseparty	
@@ -618840,3 +618840,176 @@ ID	Type	Name	DisplayName
 0xffd66e8e9effd449	Opaque64Candidate.BaseArchetypeGuid		prop_am_coke_powder_03a
 0xfff4047288994fc0	Opaque64Candidate.InteriorInstance		Vice City Firearms
 0xfff432a012a0a0c0	Opaque64Candidate.BaseArchetypeGuid		prop_am_clutter_workshop_13a
+0x6d16e7923e4bebab	WorldGUID64.CardPickup		Diagnosis (Orange) · Ed Comics Universe card
+0x3330d83fdca62da3	WorldGUID64.CardPickup		Diagnosis (Pink) · Ed Comics Universe card
+0xe373665fcaba92b9	WorldGUID64.CardPickup		Femi-Nemesis (Bronze) · Ed Comics Universe card
+0x62c26c5014f23c06	WorldGUID64.CardPickup		Ratface (Bronze) · Ed Comics Universe card
+0xbfc8ec0d32e2428a	WorldGUID64.CardPickup		Ratface (Silver) · Ed Comics Universe card
+0xacbaece18a7c62d3	WorldGUID64.CardPickup		Vaccerine (Blue) · Ed Comics Universe card
+0x5e6c874aa676592d	WorldGUID64.CardPickup		Pricilla Pace (Silver) · Jack of Hearts card
+0x06fd0f2f50565073	WorldGUID64.CardPickup		Alexander Avain (Blue) · Liberty City Penetrators card
+0xf9281cbbecfc7cfe	WorldGUID64.CardPickup		Noah Marcus (Gold) · Liberty City Penetrators card
+0x6eca3cd12693c34b	WorldGUID64.CardPickup		Wenyen Deng · Liberty City Penetrators card
+0xe3ebc6124f9b92a7	WorldGUID64.CardPickup		Christian Delgado · Liberty City Swingers card
+0x415a3fb45c7a0b98	WorldGUID64.CardPickup		Duke King (Blue) · Liberty City Swingers card
+0x8a5ef97b34e09b57	WorldGUID64.CardPickup		Lalo Velasco (Bronze) · Liberty City Swingers card
+0x276510156c1df4b3	WorldGUID64.CardPickup		Lalo Velasco (Silver) · Liberty City Swingers card
+0xd3ecc14de3bb0051	WorldGUID64.CardPickup		Mario Rugama (Red) · Liberty City Swingers card
+0x5e4ade9a83e838ab	WorldGUID64.CardPickup		Christian Yee (Red) · Liberty City Wrath card
+0x2a87ec3f3c31b97c	WorldGUID64.CardPickup		Thien Trinh (Gold) · Liberty City Wrath card
+0xe5673bb94f756ed7	WorldGUID64.CardPickup		Jesus De Fuente · Los Santos Corkers card
+0x90f340ea155a822b	WorldGUID64.CardPickup		Jonah Clemmons (Blue) · Los Santos Corkers card
+0x8d8a2d09e4e46c13	WorldGUID64.CardPickup		Dravy Mease (Red) · Los Santos Pounders card
+0xa0f7b424fd677354	WorldGUID64.CardPickup		Maximus Goldbart (Silver) · Los Santos Pounders card
+0x8444379315d31088	WorldGUID64.CardPickup		Jesenia (Silver) · Nine1Nine card
+0xeed21569e29de74e	WorldGUID64.CardPickup		Immigrantasma (Red) · Right Wing: America's Hero card
+0xb91085ec456c02c5	WorldGUID64.CardPickup		Captain Kreuks (Maroon) · The Legends of Ratface card
+0xe95d3b69d3d02828	WorldGUID64.CardPickup		Wokester (Maroon) · The Legends of Ratface card
+0xd0e7d36c1d16b0ad	WorldGUID64.CardPickup		Renata Vasquez (Silver) · Vice City Club De Fútbol card
+0x4bb2660fabe2010a	WorldGUID64.CardPickup		Angel Cienfuegos (Pink) · Vice City Flamingos card
+0x287f2cbf98d29f07	WorldGUID64.CardPickup		Julian Cruz (Silver) · Vice City Flamingos card
+0x24ed9e241e8959e6	WorldGUID64.CardPickup		Anthony Ross (Green) · Vice City Manatees card
+0x277a063e8f32125e	WorldGUID64.CardPickup		Beck R. Heffer (Silver) · Vice City Narcos card
+0x12908a23	Content32.Identifier.Uses(BoneId)	BM_Spine1	
+0x3f84e40b	Content32.Identifier.Uses(BoneId)	BM_Spine4	
+0xdd55d570	Content32.Identifier.Uses(BoneId)	BM_L_Breast	
+0xe88d8510	TextLabel32.PartnerMessage		~BLIP_EMOJI_THUMBS_UP~
+0x9486153e	TextLabel32.PartnerMessage		Yo! Had a chill night. Went to the spa. Ate dinner. Kicked it by the pool. Gonna get to bed now. Xoxo
+0x569120bb	TextLabel32.PartnerMessage		Got home, I'm beat, gonna go sleep. Doors locked. Hope you're behaving ~BLIP_EMOJI_WINK~
+0xd64625ff	TextLabel32.PartnerMessage		At Gigi's. Tried to break into his office. No dice. Gonna call it a night.
+0xfb4c383c	TextLabel32.Wardrobe		Stripper
+0x7143b9e6	TextLabel32.PartnerMessage		Back at Gigis. Took a long-ass hottub. Max relaxed. Gonna go to bed now.
+0xfa99c5fc	TextLabel32.PartnerMessage		Sup? Find any cool trash?
+0xbae3cd21	TextLabel32.PartnerMessage		Back at the sky palace, tired as a mf. gonna go put these 2k threadcount sheets to fuckin work. Gnite!
+0x50bece07	TextLabel32.PartnerMessage		Thinking maybe I'll join ya. Don't worry have key.
+0x0ce5d246	TextLabel32.Wardrobe		Soldier
+0x670752ee	TextLabel32.PartnerMessage		Without me? Damn, headed back.
+0x73cce10e	TextLabel32.PartnerMessage		Going stir-crazy in this giant-ass goldfish bowl. Think I'm gonna crash. Enjoy the outside. Xo.
+0x3cb9fd4b	TextLabel32.Wardrobe		Mascot
+0xaa618487	TextLabel32.Wardrobe		Lingerie
+0x30005f6d	TextLabel32.Wardrobe		Jumpsuit
+0x8eda79cbc017e881	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x334eed7bd780375d	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0xe34d9e83b5dfc158	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0x68d84c96ebffcac2	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0xe534509f49d73fd4	WorldGUID64.ScenarioArtwork		Artwork - TV
+0xbd7b7753b7d1f38a	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0x6d011c958350ec41	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0xe8363941666416f5	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x5c8794c0a864ff56	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0xc67091179791785c	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0x7efe411431e02f7f	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0xa06921eed4b12ebd	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x5be64c1b4c58bf06	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x3f1db372cf50dd9f	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x0776a6009ee54403	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0x1cee89b3bae1fb4a	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0xe22341cbf06d972e	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0xdf7b4d2def8c3845	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0xb1bf6c6278369719	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0x6a7e12ab08a364c3	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x334d7b3e9039ddf2	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0xcc3edc94172cb9be	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0xaf67eac862a3b9de	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x050fb5c6730342bf	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0x3282735fc28254c0	WorldGUID64.ScenarioArtwork		Artwork - Chair
+0x421c1426c38da59c	WorldGUID64.ScenarioArtwork		Artwork - Container
+0xac83924462046458	WorldGUID64.ScenarioArtwork		Artwork - Container
+0xeeacdd39f90caf32	WorldGUID64.ScenarioArtwork		Artwork - Chair
+0x8a411e7eeac5ab21	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0x2125528dcf58791a	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x3c0ca9b5f2eb4fc7	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0xf660943cad0fe981	WorldGUID64.ScenarioArtwork		Artwork - Chair
+0xbe6ef5e32b57a9c6	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x91aa4c4864f8a7d6	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0xd18ccd3796bf672d	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x66c8d7648ae8bd98	WorldGUID64.ScenarioArtwork		Artwork - Chair
+0x70a52459e8370d0d	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0x5dd0573a47735013	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0x3f67c0234f74e28f	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x7a06a506fae0187b	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0x57334fdcabe90907	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0x0494a13c0226f18f	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0x1638173556519e6f	WorldGUID64.ScenarioArtwork		Artwork - TV
+0xe8ec6465c18c70ad	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0x45e3c68c03381a8b	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x9ed4ddcba4b5e9b4	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0xdc64d6f1865d3980	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0x0d5b699539af7595	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x19b77a9649578ada	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0x9c7fb49e2b145dcd	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x84a9eb2a2c647674	WorldGUID64.ScenarioArtwork		Artwork - TV
+0x17b955a881e8d4f6	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0xe28cf8606caaefb9	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x3120697e51a504e0	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x1c98a3ac71e3c6f7	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0xab66158d72c764e5	WorldGUID64.ScenarioArtwork		Artwork - Chair
+0x3df4ddd7e86ebecb	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x70a9d4ee1611a4dc	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x515d43daf3f6e133	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x83252fef84de7f55	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x7a07ec30dc24cc68	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0x99ba4f0f2c445446	WorldGUID64.ScenarioArtwork		Artwork - TV
+0xe80287598592a83a	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0xaa77856b6e7bb4fd	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x6a17f2bc39ca57b6	WorldGUID64.ScenarioArtwork		Artwork - TV
+0x8329d37c37495a16	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x249874fe056d3473	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0x983bd3bcbe6ef56f	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0x2f932c7e9ab0827e	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x95f676d4c7432f30	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0xd7b3d4c7160e02a6	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0x78b0f19b541c6e43	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0x918c9d1ed898f40b	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0x71ec1059c1a02f5c	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0xe50fffe6bd49ab5e	WorldGUID64.ScenarioArtwork		Artwork - Metal chair
+0x64d95037522ee97e	WorldGUID64.ScenarioArtwork		Artwork - Chair
+0x66f04fbe6a6606e8	WorldGUID64.ScenarioArtwork		Artwork - TV
+0xfc563df622dcc67b	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x6e3bfd5a03f8230f	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x0c619b6690d677de	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x14ce36c93c82f299	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0xd30dfe06e16bcf65	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x88e7beb85884cb32	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x6b8c1156f4f5d989	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0xca48e979c707d60f	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0xcfbf0f5cde8a7ef1	WorldGUID64.ScenarioArtwork		Artwork - Container
+0xc6919c077c8c204e	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x434757544f0a199e	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x288c6d6d25941a8e	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x6f208f36ceedb94c	WorldGUID64.ScenarioArtwork		Artwork - Discarded fridge
+0xb767c93b313a30dd	WorldGUID64.ScenarioArtwork		Artwork - Chair
+0x333473b4084219a1	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x83ce475d065e793a	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0xa8f794f91ce04ac2	WorldGUID64.ScenarioArtwork		Artwork - Container
+0xcfa58939f7a091f4	WorldGUID64.ScenarioArtwork		Artwork - Mattress
+0x05d8879d89b732f3	WorldGUID64.ScenarioArtwork		Artwork - TV
+0xa06bc89e5958db9c	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0x31ce0ff7ba5c6495	WorldGUID64.ScenarioArtwork		Artwork - Paint tub
+0xa0f3b2cc4614ed7b	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0x2a077d53a524958e	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x6a973104a0a1af64	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0xa866262d5362544c	WorldGUID64.ScenarioArtwork		Artwork - Container
+0x7c50aed6793c9492	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0x592a031d0a652d3d	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0xa5c0b1bb3008c302	WorldGUID64.ScenarioArtwork		Artwork - Container
+0xbcb0ae68be298883	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0x888218ae53e89aaa	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x564ee6d1f5588b72	WorldGUID64.ScenarioArtwork		Artwork - Wheel
+0x79c4cace11418118	WorldGUID64.ScenarioArtwork		Artwork - Pallet
+0x0d75c2fa5d2de00e	WorldGUID64.ScenarioArtwork		Artwork - Traffic drum
+0x02a47b4621a8986b	WorldGUID64.ScenarioArtwork		Artwork - Tyre
+0xaf385d1554ed1387	WorldGUID64.ScenarioArtwork		Artwork - TV
+0x0ceba9020bcce902	WorldGUID64.ScenarioCard		Chastity (Standard) card
+0x9afb6f49b2924113	WorldGUID64.ScenarioCard		Bryson Powers (Standard) card
+0x03f469cd	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_tyre_01a	
+0x3306bfd6	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_paint_tub_01a	
+0x4b687e1b	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_metal_chair_01a	
+0x9210453b	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_matress_01a	
+0x98ebe989	Opaque32Candidate.ItemCatalogValue	prop_am_card_pene_herbert_brorange_01a	
+0xa03b085f	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_rub_fridge_01a	
+0xa64ed343	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_pallet_01a	
+0xe42a05cd	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_container_01a	
+0xfcba9aff	Opaque32Candidate.ItemCatalogValue	prop_am_ld_artwork_chair_01a	
+0x0f5f24903fb2347d	WorldGUID64.CardPlacement		Gerry Northgate · Vice City Club De Fútbol card
+0xd2c8e7da35c2b2cb	WorldGUID64.CardPlacement		MonaLi$a (Gold) · Jack of Hearts card
