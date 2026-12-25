@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Phone cases
+
+Matched 44 case definitions to the phone case slot. Both defaults occur in saves. The other 42 are catalogue entries with base prices.
+
 ## 2026-12-25 - Tool inventory evidence
 
 Matched 15 of 24 tool definitions to actual inventory entries across 19 saves. Catalogue quantities are separate from observed row counts.
