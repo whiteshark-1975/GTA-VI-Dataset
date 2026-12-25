@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 17248,
-    "sha256": "363832e1dbd5d718265840bde7ed4ec84c93f83b9dff83a7a70dfe90463d04fd"
+    "bytes": 17698,
+    "sha256": "763e0d666d5b96fb30dfc876b72f5b1fda9c2990a3f8843f7d638937e0d472d1"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 10792,
-    "sha256": "68712a244e4e4044399670a14637a5bcdfb2d018a99c44d0b2362a674f4f6d1f"
+    "bytes": 11009,
+    "sha256": "79f7780359b30b61da6facc57586e6ab470a1737f91e947fc3e6a21f10bc0dca"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 33373,
-    "sha256": "b4aaf4e0b5626b04b672734430259b80d1f9666260e0873e7e6115584d6d8f84"
+    "bytes": 34117,
+    "sha256": "6ad07549f4fd98858dd8cfa88758bdc23a10c45f7c379a0eb9500a10aa7deec4"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4402,5 +4402,21 @@
   "research/vehicle-preset-save-observations.tsv": {
     "bytes": 4913,
     "sha256": "1a021701d101221fbb7c97116c5f8e7c4a2e3338f4c0b563e4137f9bd5ab288b"
+  },
+  "research/weapon-runtime-slot-bridges.js": {
+    "bytes": 43836,
+    "sha256": "07ea0e88d680f2b2813122e4c2ca64fddc74dc471f792c36a3843c66fd62a546"
+  },
+  "research/weapon-runtime-slot-bridges.tsv": {
+    "bytes": 36357,
+    "sha256": "16218b21211000d154b07094e7dcfad93df80696a43fc8fa4c607732d21214ff"
+  },
+  "research/weapon-missing-item-slot-leads.js": {
+    "bytes": 11175,
+    "sha256": "d5a79cd3e30805f391c51da9573dbdb16bace3439032616e795af667505a7171"
+  },
+  "research/weapon-missing-item-slot-leads.tsv": {
+    "bytes": 10124,
+    "sha256": "028d54a4d616ceaf4693d8916c25c14d8d6b64a6d919b9e6514ceb0c398ddef0"
   }
 }

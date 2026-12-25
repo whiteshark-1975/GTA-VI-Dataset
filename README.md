@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Weapon runtime slot bridges](research/index.html#weapon-runtime-slot-bridges) · [Weapon missing item slot leads](research/index.html#weapon-missing-item-slot-leads) · Weapon slot evidence and outstanding part IDs
+
 [Handling hierarchy](research/index.html#handling-hierarchy) · [Vehicle handling reference](research/index.html#vehicle-handling-reference) · [Vehicle modelsets](research/index.html#vehicle-modelsets) · [Vehicle modelset preset recipe links](research/index.html#vehicle-modelset-preset-recipe-links) · [Vehicle unique reference links](research/index.html#vehicle-unique-reference-links) · [Vehicle preset save observations](research/index.html#vehicle-preset-save-observations) · Vehicle handling and model-set evidence
 
 [Body shape options](research/index.html#body-shape-options) · [Body shape observations](research/index.html#body-shape-observations) · [Surface maps](research/index.html#surface-maps) · [Surface texture references](research/index.html#surface-texture-references) · Player body shapes from kit settings
