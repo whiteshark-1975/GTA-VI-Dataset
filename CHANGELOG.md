@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Availability by editor area
+
+Mapped the 585 comparison rows to editor areas and documented which actions affect inventory, individual bits or paired records. The original observation columns remain unchanged.
+
 ## 2026-12-25 - Salon labels
 
 Matched three blank availability labels by exact item ID against the engine’s English item names. The 585 entries now have 568 display labels. Internal lookups and observed save values are unchanged.
