@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Payment records](research/index.html#payment-records) · Compare ten payment pairs and their bank recipients, including an enabled but unpaid example.
+
 [Availability evidence](research/index.html#availability-evidence) · Compare 585 award targets across 19 snapshots, including 208 clothing and accessory flags.
 
 [Paired awards](research/index.html#paired-awards) · Compare saved availability and character-specific award records across 19 saves.

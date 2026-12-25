@@ -1,0 +1,20 @@
+Payment or payee	Enabled ID	Paid ID	Enable awards	Paid awards	Payee IDs	Payee lookups	Neither	Enabled only	Both	Paid only	Payee present	Slot ID	Parent ID
+abe_gonzales_clear_criminal_record_fee_enabled	c89e9b66	a853e619	b3afe083	88b9de43	0674a4ae, 651d2091	bank_npc_lucretia_law_group, bank_npc_abe_gonzales	16	0	3	0	3	c83ae766	48c58e62
+abe_gonzales_lawyer_fee_001_enabled	c5ce3519	b1a8aa5d	0c640816	ecacefda	0674a4ae, 651d2091	bank_npc_lucretia_law_group, bank_npc_abe_gonzales	16	0	3	0	3	c83ae766	48c58e62
+csc_mlm_initiation_fee_001_enabled	a01f2b9c	5f8cf221	e88cc1f0	8d89f503	c446c57e	bank_npc_andy	15	0	4	0	4	c83ae766	48c58e62
+lorena_caminos_payment_001_enabled	a07edf73	c0fb2ddc	a03c5f3a	180c8566	c69422b2	bank_npc_lorena_caminos	15	1	3	0	4	c83ae766	48c58e62
+lorena_caminos_payment_002_enabled	690cea8c	143011d4	fa9213ec	51e2f912	c69422b2	bank_npc_lorena_caminos	16	0	3	0	4	c83ae766	48c58e62
+wyman_deviant_payment_enabled	2abc4172	fc86109d	74c08eb8	1b84ca2b, f6828f73	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
+wyman_kit_car_payment_enabled	43ed8f0a	40ef6512	69755627	63b8f275	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
+wyman_mamba_gt_payment_enabled	7ca58b33	231c17a1	48890ce5	08aeb9f9	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
+wyman_riata_classic_payment_enabled	63e41c9a	3ca65f46	3bb9df7b	82c96543	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
+wyman_transgressor_payment_enabled	7e625942	7317c23a	9ba5554a	15ac5dcf	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
+Recipient record					0674a4ae	bank_npc_lucretia_law_group					3	c83ae766	48c58e62
+Recipient record					2967b92f	bank_npc_wyman					3	c83ae766	48c58e62
+Recipient record					46c1eb21	bank_npc_parole_officer					0		
+Recipient record					651d2091	bank_npc_abe_gonzales					3	c83ae766	48c58e62
+Recipient record					6ecea9de	bank_npc_selina					0		
+Recipient record					c446c57e	bank_npc_andy					4	c83ae766	48c58e62
+Recipient record					c69422b2	bank_npc_lorena_caminos					4	c83ae766	48c58e62
+Recipient record					d16bd277	bank_npc_top_fun					4	c83ae766	48c58e62
+Recipient record					d6189a8c	bank_npc_lucresia_law_group					0		

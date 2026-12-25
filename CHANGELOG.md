@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Bank recipients
+
+Matched ten payment pairs to enable and paid awards. Six recipient items have shared inventory examples across the 19 snapshots. Three further definitions lack saved examples.
+
 ## 2026-12-25 - Availability evidence
 
 Cross-referenced all 585 varying targets of three-bit availability rules against 19 snapshots. The sample includes related checkpoints and modified saves. Values describe individual flags, not proof of purchase or story access.
