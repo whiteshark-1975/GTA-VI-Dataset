@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Phone case evidence
+
+Matched 21 additional Lucia case designs to a single save. Jason’s extra designs remain catalogue-only.
+
 ## 2026-12-25 - Safehouse stock
 
 Matched 343 rows under the shared safehouse container. Isolated 39 items seen only in a modified example. The sample includes related checkpoints and modified saves.

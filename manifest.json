@@ -8,8 +8,8 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 12015,
-    "sha256": "e2faa7449262febccf4d626e30f5e532a2a405947e89b5aa89397fb4a36c0674"
+    "bytes": 12159,
+    "sha256": "2429eedbdc63c4b52f46fcb69bb7ae22c4dc43ba9244917e78d048d0a5836a12"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
@@ -3864,12 +3864,12 @@
     "sha256": "3ba1a5a4bf528b32b492d5787cb87107e31e25c72d1e3afcd44fdff2e36ad2c4"
   },
   "research/phone-cases.js": {
-    "bytes": 5080,
-    "sha256": "7bba3fe969ca0304c4e13c4924ed5f5e9fa781473d973707a1265c4477bfd0c8"
+    "bytes": 5227,
+    "sha256": "a7661ac5cd597894655da133cbfa8ba030b94aca00a7aec8e4d53dec489adba4"
   },
   "research/phone-cases.tsv": {
-    "bytes": 4315,
-    "sha256": "b0e3ad51f9103888824ae476f4210da43a7ebcd8533a46863890d459d2ba6800"
+    "bytes": 4462,
+    "sha256": "95adf68b892348fab5d6f366c83c977a3691165f51e3dc899e54a1badee7dc7a"
   },
   "research/phone-settings.js": {
     "bytes": 1231,
