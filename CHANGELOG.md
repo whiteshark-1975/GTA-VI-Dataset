@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Safehouse stock
+
+Matched 343 rows under the shared safehouse container. Isolated 39 items seen only in a modified example. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Optional pocket items
 
 Matched catalogue quantities and individual pocket records for 45 items across both owners. The sample includes related checkpoints and modified saves.

@@ -1,0 +1,68 @@
+Item ID	Item lookup	Label	Type	Stored at 1	Stored at 2	Stored at 999	Suggested quantity	Only observed at 999	One only
+9a004546	consumable_drink_beer_bottle_barracho_001	Barracho Beer	drink	0	0	1	1	1	0
+a3e67035	consumable_drink_beer_bottle_dreich_001	Dreich Pilsner	drink	7	0	1	1	0	0
+a8b4c17a	consumable_drink_beer_bottle_lavazas_001	Lavazas Beer	drink	0	7	1	2	0	0
+1b00d542	consumable_drink_beer_bottle_logger_001	Logger Beer	drink	7	0	1	1	0	0
+367de062	consumable_drink_beer_bottle_patriot_001	Patriot Beer	drink	23	0	1	1	0	0
+644970a6	consumable_drink_beer_bottle_pindayho_001	Pindayho Beer	drink	7	0	1	1	0	0
+f6267653	consumable_drink_beer_bottle_pisswasser_001	Pißwasser Pilsner	drink	0	0	1	1	1	0
+bd76596e	consumable_drink_beer_bottle_stronzo_001	Stronzo Beer	drink	0	0	1	1	1	0
+6ce9804c	consumable_drink_beer_can_pisswasser_001	Pißwasser Can	drink	7	0	1	1	0	0
+a97b9828	consumable_drink_beer_pack_001	Pißwasser 6-Pack	drink	0	0	1	1	1	0
+0c6e5db4	consumable_drink_beer_pack_002	Patriot 6-Pack	drink	0	0	1	1	1	0
+aef4a2d2	consumable_drink_beer_pack_003	Logger 6-Pack	drink	0	0	1	1	1	0
+e7db948f	consumable_drink_beer_pack_004	Barracho 6-Pack	drink	0	0	1	1	1	0
+1b91fbfb	consumable_drink_beer_pack_005	Lavazas 6-Pack	drink	0	0	1	1	1	0
+5377ebc6	consumable_drink_beer_pack_006	Pindayho 6-Pack	drink	0	0	1	1	1	0
+559c7b9f	consumable_drink_bottle_protein_shake_001	Protein Shake	drink	24	0	0	1	0	1
+507f402d	consumable_drink_champagne_bottle_low_001	Champagne	drink	0	0	1	1	1	0
+dd0ac33a	consumable_drink_champagne_glass_001	La Nuit Étoilée Champagne	drink	0	0	1	1	1	0
+d36b5c2b	consumable_drink_coffee_grounds_001	Coffee Grounds	drink	0	0	1	1	1	0
+980a7e5e	consumable_drink_coffee_high_001	Coffee	drink	0	0	1	1	1	0
+08c43c79	consumable_drink_coffee_low_001	Coffee	drink	0	0	1	1	1	0
+f6f998e4	consumable_drink_coffee_low_002	Coffee	drink	0	0	1	1	1	0
+422829a1	consumable_drink_coffee_mid_001	Coffee	drink	0	0	1	1	1	0
+eb2f2d22	consumable_drink_coffee_mug_001	Coffee	drink	7	0	1	1	0	0
+f1141769	consumable_drink_energy_drink_001	Sprunk Fuel Soda	drink	7	0	1	1	0	0
+258b0101	consumable_drink_smoothie_001	Smoothie	drink	0	0	1	1	1	0
+24e8ffc5	consumable_drink_smoothie_002	Blitz Berry Smoothie	drink	8	0	0	1	0	1
+b6332257	consumable_drink_smoothie_003	Blitz Green Smoothie	drink	8	0	0	1	0	1
+c16ec68a	consumable_drink_soda_bottle_001	Soda Bottle	drink	0	0	1	1	1	0
+74d97430	consumable_drink_soda_can_001	eCola Soda	drink	7	0	1	1	0	0
+3f9c09b6	consumable_drink_soda_can_002	Sprunk Soda	drink	7	0	1	1	0	0
+40e3c482	consumable_drink_soda_can_cbd_001	CBD Soda	drink	8	0	0	1	0	1
+69bc5388	consumable_drink_water_bottle_001	Rainé Water	drink	23	0	1	1	0	0
+2a91a3b2	consumable_drink_whiskey_bottle_001	Macbeth Whiskey	drink	0	0	1	1	1	0
+2e232a99	consumable_drink_wine_bottle_red_low_001	Red: Crimson Harlot	drink	7	0	1	1	0	0
+ef98fd0e	consumable_food_cake_001	Bam's Buns	food	0	0	1	1	1	0
+9acf60dc	consumable_food_candy_001	Granola Bar	food	0	0	1	1	1	0
+016f1802	consumable_food_candy_bar_001	Candybox Milk Chocolate	food	0	7	1	2	0	0
+306775f6	consumable_food_candy_bar_002	Meteorite Bar	food	7	0	1	1	0	0
+8c89f165	consumable_food_cereal_box_001	Angel-Os	food	7	0	1	1	0	0
+36e74621	consumable_food_cereal_box_003	Muesli	food	7	0	1	1	0	0
+590ff684	consumable_food_chips_bocadillos_001	Bocadillos Chips	food	7	0	1	1	0	0
+c2af49a0	consumable_food_chips_flamingos_001	Flaming O's Chili Chips	food	0	0	1	1	1	0
+f3b3957b	consumable_food_chips_maizeballs_001	Maize Balls	food	0	0	1	1	1	0
+1bfbee46	consumable_food_chips_phatchips_001	Phat Chips	food	0	0	1	1	1	0
+e4679774	consumable_food_chips_quads_001	Quads Chips	food	0	7	1	2	0	0
+a73aaf14	consumable_food_condiment_001	Belial Hot Sauce	food	0	0	1	1	1	0
+b8399391	consumable_food_donut_001	Glazed Donut	food	0	0	1	1	1	0
+835296dd	consumable_food_empanada_001	Empanada	food	0	0	1	1	1	0
+2beda44a	consumable_food_energy_bar_001	Fuel Tank Protein Bar	food	23	0	1	1	0	0
+fb46c2fd	consumable_food_energy_bar_002	Throb Protein Bar	food	23	0	1	1	0	0
+f7680b7a	consumable_food_fruit_apple_001	Apple	food	7	0	1	1	0	0
+342c6fb4	consumable_food_hotdog_001	Hot Dog	food	0	0	1	1	1	0
+5cfd3336	consumable_food_mac_and_cheese_001	Mac and Cheese	food	7	0	1	1	0	0
+084e4017	consumable_food_ready_meal_001	Cheese Pasta	food	0	0	1	1	1	0
+b34b51f9	consumable_food_sandwich_001	Sandwich	food	7	0	1	1	0	0
+11b52f05	consumable_pocket_bullshark_001	Adrenaline	pocket	0	0	1	1	1	0
+3c9c3511	consumable_pocket_cigarettes_001	Cigarettes	pocket	0	0	1	1	1	0
+2c9435b6	consumable_pocket_cigars_001	Macizo Cigar	pocket	0	0	1	1	1	0
+d2801c3f	consumable_pocket_first_aid_kit_001	First Aid Kit	pocket	0	0	1	1	1	0
+71368dcf	consumable_pocket_health_bar_001	Energy Bar	pocket	0	0	1	1	1	0
+06210773	consumable_pocket_manifestick_001	Vitality Manifestick	pocket	0	0	1	1	1	0
+38586be1	consumable_pocket_manifestick_002	Pure Manifestick	pocket	0	0	1	1	1	0
+2d06662e	consumable_pocket_pills_001	Zombix	pocket	7	0	1	1	0	0
+5d2bdb2e	consumable_pocket_trauma_kit_001	Trauma Kit	pocket	0	0	1	1	1	0
+dbeca8c0	consumable_pocket_vape_001	Driip Vape	pocket	0	0	1	1	1	0
+a6d437af	consumable_pocket_vet_pills_001	Veterinary Pills	pocket	0	0	1	1	1	0

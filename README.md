@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Safehouse stock](research/index.html#safehouse-stock) · Compare food, drinks and supplies at the safehouse separately from pocket quantities.
+
 [Optional pocket items](research/index.html#pocket-collection) · Look up 45 pocket items by ID, label and stack limit.
 
 [Unlock observations](research/index.html#unlock-observations) · Compare every represented award target in the original 19 saves and six further examples.
