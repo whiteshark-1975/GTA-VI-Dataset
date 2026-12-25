@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 22240,
-    "sha256": "3124800650a297e8e795d3dafd27bf274fb3d0b0bb835a30b8aba7423ee4fc01"
+    "bytes": 22605,
+    "sha256": "50154790e57891cec6088fdcbb3088706addce04fb36a93499694ab2405157c2"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 15620,
-    "sha256": "eeff4de8d7299b454ef2dfd577a5107f29503980e99179a44922dc944bbb14f7"
+    "bytes": 16283,
+    "sha256": "42a73fd9b2a6fe3dfd9f0249dd2319fc7b0c0e1528adedac18bc63a910a74081"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 51523,
-    "sha256": "62dfb5a33212a9a9b1762c4034dcda607bbfe03a4e721ddc5c260a9d46bd88b1"
+    "bytes": 54108,
+    "sha256": "c10eeccec055b26c76a702e00455f325e0ddb2c37bcf3fca1d0ec226d051135b"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4882,5 +4882,77 @@
   "research/heist-tree-links.tsv": {
     "bytes": 16169,
     "sha256": "a875f25717823dc7567eb1f5c86bb1453b31d25cab444f3273ff5fb3730de84e"
+  },
+  "research/all-activity-aliases.js": {
+    "bytes": 14464,
+    "sha256": "8a0409002006de1eb99e9316b7de24c3fa6585346e006120544733773e6a6077"
+  },
+  "research/all-activity-aliases.tsv": {
+    "bytes": 12569,
+    "sha256": "a79a5244d7aa4dcf5d3222a0400e2c1871e2f0264a977ff0d78f21a4c50c379d"
+  },
+  "research/all-activity-overlaps.js": {
+    "bytes": 3062,
+    "sha256": "7d1ea4da37a31acca85cb92b887f88676340d13aa6e6830d87ff4df1b3914dcf"
+  },
+  "research/all-activity-overlaps.tsv": {
+    "bytes": 2523,
+    "sha256": "7abcc4d0fa2d28a570e37013b62ce7549fe5947c1129878ceeafe3899a66a54d"
+  },
+  "research/all-activity-summary.js": {
+    "bytes": 453,
+    "sha256": "0bd3c2223ad7eb3170959916d2f194abe969e47d46934c3c2d85d87fa8ff4d02"
+  },
+  "research/all-activity-summary.tsv": {
+    "bytes": 326,
+    "sha256": "76385857dd003d0c41a5b61dd4fd21f2bf6693db7b02efeb5c8db0980a2b39a7"
+  },
+  "research/all-result-operands.js": {
+    "bytes": 54251,
+    "sha256": "0b484807a45d99c6954b2fd321d9850cb60cfac70db2f0d592d073d4e2a5a7ff"
+  },
+  "research/all-result-operands.tsv": {
+    "bytes": 42530,
+    "sha256": "cf6a581424100703a8f38eb17d0a9a0c9c1ac37841c5f9d3a5b6f8baf838ff5a"
+  },
+  "research/all-tree-contentids.js": {
+    "bytes": 6057,
+    "sha256": "d6f348f0aa39b16ffd67b21d758a43e782d028b9a05372d0aa73491e0ac7ab67"
+  },
+  "research/all-tree-contentids.tsv": {
+    "bytes": 5330,
+    "sha256": "21ba468f8998617352bea23640b227a69530e89b75bfe790d151a6a79bd821fd"
+  },
+  "research/datb-contentids.js": {
+    "bytes": 21185,
+    "sha256": "15ee2b213c591dd43fdc1fd8f23b83a715757100b17fe4c3d75c5d9324acb2db"
+  },
+  "research/datb-contentids.tsv": {
+    "bytes": 18374,
+    "sha256": "b188e9fc969b5b2a9fdf151821f0c02f20941eaf41114c11f171aaf52dcf7e1a"
+  },
+  "research/activity-content-stat-joins.js": {
+    "bytes": 30671,
+    "sha256": "71a4af7f4b59c2df3309106a4a56e74e079b05ba5b067bcf112278d951a38de2"
+  },
+  "research/activity-content-stat-joins.tsv": {
+    "bytes": 27104,
+    "sha256": "dce0a490c2fbd5178567271a2d638590fb2241cc4198f02c055d74a998649be1"
+  },
+  "research/range-pool-corrections.js": {
+    "bytes": 1133,
+    "sha256": "f11c1194afb6934950d46c6779ee78499a2b466216fe9ea6934ab716d30c866d"
+  },
+  "research/range-pool-corrections.tsv": {
+    "bytes": 886,
+    "sha256": "cc5c06a6836c7aff51fe6b7b30634a832b1f212516e5999f7927f76f94ff78da"
+  },
+  "research/actual-stats-observations.js": {
+    "bytes": 15398,
+    "sha256": "1198a6a2e4964d463246739db5c9cb9643a73147d2201b2aa1174ca7b24bf1e2"
+  },
+  "research/actual-stats-observations.tsv": {
+    "bytes": 13559,
+    "sha256": "d367b90ba93716d8a5520a415a83888da3e969683d5e310ab8a2841fe47cad7f"
   }
 }

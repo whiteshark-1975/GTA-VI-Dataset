@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Verified activity identity bridge
+
+The first 64-bit lane of MurmurHash3 x64 128 over each little-endian UUID identifies all 125 ContentIds observed in the pool records of 43 saves. Only 109 were previously catalogued. Of 57 typed activity aliases, several share the same identifier. A direct text or integer search misses the derived relationship.
+
 ## 2026-12-25 - Story and activity identifiers
 
 A 24-byte entry starts with a 16-byte little-endian identifier followed by the four-byte ID and type. The main table identifies 4,412 entries across 26 repeated types. Adjacent runs contribute 42 more including 28 real estate entries. All 4,454 identifiers are distinct. 341 match other retained resources, including all 293 noninteractive events. One apparent aftermath ID (440d2da0) belongs to a run of eight-byte pairs and was excluded. The 1,739 indexed pairs are separate.

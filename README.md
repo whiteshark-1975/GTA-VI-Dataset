@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[All activity aliases](research/index.html#all-activity-aliases) · [All activity overlaps](research/index.html#all-activity-overlaps) · [All activity summary](research/index.html#all-activity-summary) · [All result operands](research/index.html#all-result-operands) · [All tree contentids](research/index.html#all-tree-contentids) · [Datb contentids](research/index.html#datb-contentids) · [Activity content stat joins](research/index.html#activity-content-stat-joins) · [Range pool corrections](research/index.html#range-pool-corrections) · [Actual stats observations](research/index.html#actual-stats-observations) · Verified activity identity bridge
+
 [Other payload structure](research/index.html#other-payload-structure) · [Datb type index](research/index.html#datb-type-index) · [Datb supplement](research/index.html#datb-supplement) · [Datb identities](research/index.html#datb-identities) · [Datb stat links](research/index.html#datb-stat-links) · [Heist tree links](research/index.html#heist-tree-links) · Story and activity identifiers
 
 [Schema records](research/index.html#schema-records) · [Schema item matches](research/index.html#schema-item-matches) · Typed inventory and saved unlock evidence
