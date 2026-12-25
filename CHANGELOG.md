@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Active content tags and typed references
+
+The 43 snapshots contain 10,265 active rows for 781 identifiers. Of those, 437 have a matching unambiguous lookup and the two metadata fields always equal zero. Six unnamed tags vary between snapshots. Preserve all unrecognized metadata. There are no duplicate tag IDs within an observed list.
+
 ## 2026-12-25 - World prop and watch pickup evidence
 
 The prop definitions match 535 saved models. Following GuidData.ClearIndex yields 682 world GUIDs with 724 model and position combinations. 25 GUIDs have multiple combinations. Never infer a unique template from one observation of those GUIDs.

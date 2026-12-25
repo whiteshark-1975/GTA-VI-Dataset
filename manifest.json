@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 18874,
-    "sha256": "76fe35fb6a7f8971238b1b0a2a3e0b5e82caf18500271483891a87ff560e74fd"
+    "bytes": 19227,
+    "sha256": "dc96bbd75433cb1dee188d38230d22abdcdc5b33bd3d95389b2ee52bcff3fb51"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 12036,
-    "sha256": "70891f17fa964a9fe525c7258dc5480ebf82793523bffec08146e73c1cc5d26a"
+    "bytes": 12764,
+    "sha256": "7f9445c83eba148815f0eb437a7365fa9530cea1bebee2078949484ae79e8f8d"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 37855,
-    "sha256": "df91a13e45224e8eae7afa318bd9ed6ac40efd78f47f6a1385bae72801ddd5ca"
+    "bytes": 40286,
+    "sha256": "4719a8b4c400a19cd28a36b236b85b81de7b17e8ee9ceed78a24fb1baeeece4d"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4412,12 +4412,12 @@
     "sha256": "16218b21211000d154b07094e7dcfad93df80696a43fc8fa4c607732d21214ff"
   },
   "research/weapon-missing-item-slot-leads.js": {
-    "bytes": 11175,
-    "sha256": "d5a79cd3e30805f391c51da9573dbdb16bace3439032616e795af667505a7171"
+    "bytes": 14529,
+    "sha256": "cb3b7078fcce3f60ce78a561aed0a39d636c60805f0193153a8da8be600f93a1"
   },
   "research/weapon-missing-item-slot-leads.tsv": {
-    "bytes": 10124,
-    "sha256": "028d54a4d616ceaf4693d8916c25c14d8d6b64a6d919b9e6514ceb0c398ddef0"
+    "bytes": 13202,
+    "sha256": "8c8baf29f226709762650142f5cf656b96069be47e915830993c58ad900faa30"
   },
   "research/persistent-character-identities.js": {
     "bytes": 815226,
@@ -4484,12 +4484,12 @@
     "sha256": "53670689d359fbf27a268eea76bc00e1eb9b59be82ef6074ed902cad5caba5f5"
   },
   "research/typed-family-identity-joins.js": {
-    "bytes": 1612421,
-    "sha256": "2b4203bfc630bda7f5d5f840dbf761d2e76df031d842623f58da8d3722e99fc6"
+    "bytes": 1955429,
+    "sha256": "36360a7a5a7154649903a3a85d25cd47b30aae7979f7255d576bb557230846d3"
   },
   "research/typed-family-identity-joins.tsv": {
-    "bytes": 1413642,
-    "sha256": "bbd7a823da934bf8bf4c71ca1d94753bee0e06ab0de74195c5505d4e10c7970d"
+    "bytes": 1736776,
+    "sha256": "4f38030a501599b021483af950f814490ccdb5d1a2ed9e8c39ec08b1660d1223"
   },
   "research/persistence-prop-world-points.js": {
     "bytes": 91282,
@@ -4506,5 +4506,69 @@
   "research/persistence-prop-observations.tsv": {
     "bytes": 1033091,
     "sha256": "c58a4ccafc471b907e17a61a2d56fbd05069406b46171d44fdd0f20cedcc7578"
+  },
+  "research/content-tag-evidence.js": {
+    "bytes": 42029,
+    "sha256": "1b9620a81cfb5044a715d1510bdf5f975781cb55bc3d146cf87d3af1ed38787e"
+  },
+  "research/content-tag-evidence.tsv": {
+    "bytes": 33230,
+    "sha256": "defd7c23cf0edcd06e4b6ce73db93767230f422bbdfb057d6506445ac2b9ff3b"
+  },
+  "research/active-content-tags.js": {
+    "bytes": 42677,
+    "sha256": "7e3fe605de25ca01f07d6ccfff6c0c5d9a7d627446fae9c268b4e0b6d463e07c"
+  },
+  "research/active-content-tags.tsv": {
+    "bytes": 29774,
+    "sha256": "1fee8de0e87c8a34953833ba967825828c0ed2ea48f730d076fe111547212ed5"
+  },
+  "research/typed-scan.js": {
+    "bytes": 451307,
+    "sha256": "6c43bdd4df909fcf2388b97bb6adea063762bd3215f2f038b11ab625efdb6b88"
+  },
+  "research/typed-scan.tsv": {
+    "bytes": 402344,
+    "sha256": "13ffa910aacafa6e7099b7c13a0a9b33e7e292b87751f07080e4603d43c8a9ac"
+  },
+  "research/typed-crosslinks.js": {
+    "bytes": 2961726,
+    "sha256": "471290ee0a123e5009287afca635e2ae205cd528e89c94f5271f474c029571c4"
+  },
+  "research/typed-crosslinks.tsv": {
+    "bytes": 2694247,
+    "sha256": "2b9be9f7e6a3803781db9fc735cfa804ab79b04a2d3175ac75c839bde8ebd378"
+  },
+  "research/script-crosslinks.js": {
+    "bytes": 2913842,
+    "sha256": "f3009da098e1bb3754cc35e092761fd5433146f5b9d99d4effbe6975c0e1f55b"
+  },
+  "research/script-crosslinks.tsv": {
+    "bytes": 2538647,
+    "sha256": "761e410977a96bf10f559e7e3a95c96bc549ae0e5f945812d6646925b44646ec"
+  },
+  "research/other-source-review.js": {
+    "bytes": 79807,
+    "sha256": "d71b32643e0733834565b3ad1b507617177ae6c36176d564ebe96e0cf2581314"
+  },
+  "research/other-source-review.tsv": {
+    "bytes": 72558,
+    "sha256": "a7ceb7d7bcb5cdfd2ee91675cc9d00809133e145da53b493798fd89b01a5cc43"
+  },
+  "research/other-source-references.js": {
+    "bytes": 56479,
+    "sha256": "ff705a989d25b678d0b17b82511bfb18105ca3bc5e9d3cd243dec7eede41725a"
+  },
+  "research/other-source-references.tsv": {
+    "bytes": 50910,
+    "sha256": "2e06b3539c4f72af63d6200477079bc3c86010ff7648ce2f5ec4e1f92fc69ff3"
+  },
+  "research/english-exact-overlaps.js": {
+    "bytes": 7360,
+    "sha256": "930fe73d50aa3cb138ad91328b95273e8f44cd467420565b69028ec11539d29b"
+  },
+  "research/english-exact-overlaps.tsv": {
+    "bytes": 5857,
+    "sha256": "638f6428b252bde13b9115b8b60cd26293945b4f7f5232671c68e26a3049f672"
   }
 }
