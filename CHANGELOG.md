@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Award contents
+
+Reconciled every direct item by award, position and item ID. Preserved 689 nested entries to depth four. All 4,651 item lookups reproduce their IDs. Quantities are recorded before any award modifiers.
+
 ## 2026-12-25 - Bank recipients
 
 Matched ten payment pairs to enable and paid awards. Six recipient items have shared inventory examples across the 19 snapshots. Three further definitions lack saved examples.
