@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Location lookups](research/index.html#location-lookups) · [Interior sites](research/index.html#interior-sites) · Named interior points from OpenSix
+
 [Plain xml sources](research/index.html#plain-xml-sources) · [Decoded sections](research/index.html#decoded-sections) · [Vehicle performance](research/index.html#vehicle-performance) · Vehicle performance maps from OpenSix
 
 The [conditional prices](research/index.html#conditional-prices) table includes 4,529 exact clothing matches for modifier 10058d87. Join on item, tier c96fec6b, currency 7c407083 and base amount. The other 106 clothing prices stay at base. Do not combine other tiers.

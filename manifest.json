@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 14706,
-    "sha256": "00d09bafb00beb90fd3e6e1e0f4c89a427d32748aea7f8923253bf5633594491"
+    "bytes": 15068,
+    "sha256": "b9b5edaa9338a47b5e85e401b713b2a5c6711c38b13a6c384103f6de5db50d7f"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 8987,
-    "sha256": "58eacd60b40dee0b1d61ba6def44dedf9456c2f2cbe1fd78c29f6277feb0dd37"
+    "bytes": 9139,
+    "sha256": "f56400c733d02c3ad8c769e812176904cb7f682c4aeadf4c5646caa63df285f2"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 25999,
-    "sha256": "fdab0b6b36ea1f24238b19f339a0b4b9a05a860db72ca51dccfef96c68005277"
+    "bytes": 26667,
+    "sha256": "82d01d1dadf988696e738f2cc05bb7fb016780da49d04ddf06bceaae3e037aa3"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4218,5 +4218,21 @@
   "research/vehicle-performance.tsv": {
     "bytes": 58325,
     "sha256": "cab55d057556ad2f751f5689b1dde1cf4d2b598f639b96b39d8b847c8d1df650"
+  },
+  "research/location-lookups.js": {
+    "bytes": 915911,
+    "sha256": "bd86761016a4a822b6d860d26a429971cc23e2aba51ec387533d17bd6500a134"
+  },
+  "research/location-lookups.tsv": {
+    "bytes": 794096,
+    "sha256": "16071a958f9af7c57d6e463a8a6c4a0534e22bcd28516cf78a9b8a45f1625690"
+  },
+  "research/interior-sites.js": {
+    "bytes": 293916,
+    "sha256": "2b218c7a3b52e7b0815f80f06883f9fd077d3fc4322eca86660c0360e44b1ce5"
+  },
+  "research/interior-sites.tsv": {
+    "bytes": 260797,
+    "sha256": "74e66790237d195ca377114081d79be22f68356323fc205cc0bca963e0f07ff0"
   }
 }

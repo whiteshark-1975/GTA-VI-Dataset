@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Named interior points from OpenSix
+
+LocationNameLookups.meta contains 5,073 entries including 2,280 interior points. Grouping by label ID and exact XYZ gives 1,653 sites, 1,137 with English labels. A display name does not uniquely identify a site. Multiple points may be above each other. Preserve height and the entity references for research.
+
 ## 2026-12-25 - Vehicle performance maps from OpenSix
 
 The XML root CVehiclePerformanceMaps supplies 285 stock model records with ten parameters per model. The two retained files are VehiclePerformanceData_nonWater.meta and VehiclePerformanceData_water.meta. All 251 non-water IDs match the stock rating table. The 34 water IDs add performance data where that table has none. 275 IDs match the picker. Keep catalogue-only models separate.
