@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Persistent character death records
+
+The PersChars section (56e4cf96) holds DeathInfos (24447d1b). All 18 distinct observed character IDs match named definitions among 3,689 persistent characters. The 43-snapshot review found 194 entries, including repeated checkpoints. The observed entry has d8469403 wrapping the character ID in $data and 1f9173b0 set to true. Remove the entry to clear recorded membership. A false row was never observed.
+
 ## 2026-12-25 - Weapon slot evidence and outstanding part IDs
 
 All 619 observed pairs of specification and runtime slot map to one inventory slot each. The same mapping gives 45 catalogue items a candidate destination. These 45 have no item representation in the current engine. A slot alone does not establish an ownership record, capacity, part dependencies or a valid equip operation. Capture an acquired and fitted example before adding writes.

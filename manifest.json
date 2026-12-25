@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 17698,
-    "sha256": "763e0d666d5b96fb30dfc876b72f5b1fda9c2990a3f8843f7d638937e0d472d1"
+    "bytes": 18157,
+    "sha256": "9a124f86ace3f5d4cdf1417ba20c19f7f4ef61d4ada3678583025d2ecf8824d1"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 11009,
-    "sha256": "79f7780359b30b61da6facc57586e6ab470a1737f91e947fc3e6a21f10bc0dca"
+    "bytes": 11241,
+    "sha256": "09d4a5bc403ce7dd6d0484bb0a7a44da5555451b95052f21914e550f778776d7"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 34117,
-    "sha256": "6ad07549f4fd98858dd8cfa88758bdc23a10c45f7c379a0eb9500a10aa7deec4"
+    "bytes": 34897,
+    "sha256": "32e2dbfa368132454904fd7f826c97f18716bc36f468a5183251cf2706ab4ffc"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4418,5 +4418,21 @@
   "research/weapon-missing-item-slot-leads.tsv": {
     "bytes": 10124,
     "sha256": "028d54a4d616ceaf4693d8916c25c14d8d6b64a6d919b9e6514ceb0c398ddef0"
+  },
+  "research/persistent-character-identities.js": {
+    "bytes": 815226,
+    "sha256": "974d2073771468c6910077deb5fa10b283b3b9f5c9d43d0bf6198f85c55217e4"
+  },
+  "research/persistent-character-identities.tsv": {
+    "bytes": 697107,
+    "sha256": "fdfceb53eda87a2c7fcb91babe56120b7fafc517ac890b52d3cb5804fc1ed8fb"
+  },
+  "research/persistent-character-death-observations.js": {
+    "bytes": 11568,
+    "sha256": "0df3ecfcac918b514ecfd473f4e18a22c9d49f0c2ad0b638a4b96d628c4cc2c0"
+  },
+  "research/persistent-character-death-observations.tsv": {
+    "bytes": 9189,
+    "sha256": "a4b40201b245ce9cf36c54c53e1568ec87a79fea8a4839cb969bae4af1a6d7b5"
   }
 }
