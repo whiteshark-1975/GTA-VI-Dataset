@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Tutorial records](research/index.html#tutorial-records) · Separate tutorial visibility and exhaustion
+
 [Phone settings](research/index.html#phone-settings) · Compare SIM settings and recent threads. [Message history](research/index.html#message-history) · Search the recorded text and status values.
 
 [Chapter 1 house](research/index.html#house-repairs) · Compare the three paint branches and repair markers. [Conditional prices](research/index.html#conditional-prices) · Search by item, modifier or condition.

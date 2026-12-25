@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Separate tutorial visibility and exhaustion
+
+Across 43 snapshots, all 257 nonzero tutorial IDs have names and 232 have English prompts. There are 95 distinct unlock IDs and 230 exhaustion IDs.
+
 ## 2026-12-25 - Saved messages and phone layouts
 
 Compared 129 SIM rows and 33,120 populated message records across 43 distinct files. English labels cover 2,383 IDs. The other 73 retain their identifiers. All 97 nonzero recent chats matched a unique thread in their own file.
