@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Paired awards](research/index.html#paired-awards) · Compare saved availability and both characters’ award records across 19 saves.
+
 [Savings interest](research/index.html#savings-interest) · Trace each savings threshold to the interest award and its specific modifier.
 
 [Phone cases](research/index.html#phone-cases) · Compare 44 designs and the character-specific tags that identify their owners.

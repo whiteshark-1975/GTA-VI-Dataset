@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Paired awards
+
+Matched nine unlock awards with exactly one record per character when enabled and none when disabled. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Savings interest
 
 Linked the six balance conditions for the savings interest award to their modifiers. The seventh modifier has no balance range.
