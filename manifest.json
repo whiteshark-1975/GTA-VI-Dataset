@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 20951,
-    "sha256": "98f23f1088989fe6c7aedaeb03b9235fd3d1095961fea3910340d3cfeb2f117e"
+    "bytes": 21311,
+    "sha256": "7884e5543afd1a4c37f9644f573ec63baf62fd16c54260c13ff1f3a9d19d5dc4"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 14809,
-    "sha256": "e0718dd61f4a4324d503a194b8a139e538e1408257380219c555bb584e33aafe"
+    "bytes": 15057,
+    "sha256": "396a006bb8479fbc598af4bea7ef2dd6c39587ad100175c17bd631f99048de97"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 48075,
-    "sha256": "01b48b568f9690ea32bfbf107f6341a6862642fd3ba982181bbe2dd66b13af22"
+    "bytes": 49144,
+    "sha256": "6e7b355201c5e4fb1e5a701aad424744a134fed86123bfc3f3ec98c58c9d3a39"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4786,5 +4786,37 @@
   "research/weapon-store-links.tsv": {
     "bytes": 3168,
     "sha256": "6fa4508ce1e7380d15065e49ce64ff9fefadaa0b226cb33041e92f051305a688"
+  },
+  "research/activity-aliases.js": {
+    "bytes": 2033,
+    "sha256": "462b0dcc8cd1f31777b84e7307ce1f32bddd0d0908e791cd013a7a235b252b52"
+  },
+  "research/activity-aliases.tsv": {
+    "bytes": 1658,
+    "sha256": "bc50a5e6fc5fc4a352ebf3d2b44e513ea634a05d5ffac32a549358439ab95bd1"
+  },
+  "research/result-blocks.js": {
+    "bytes": 23690,
+    "sha256": "2cd0acf92e127a6ba6d3d6b711b47f1df4e13a466f116d6df07e44434c879b6e"
+  },
+  "research/result-blocks.tsv": {
+    "bytes": 17955,
+    "sha256": "f7830cbae3e387eed7ed1265366568647344009d07dcdf1812fb796e8484b2db"
+  },
+  "research/exact-overlaps.js": {
+    "bytes": 5366,
+    "sha256": "9a817f1390787dd774fb6c09b7328fe49d612fb7bfbfe1ae2ec3ea4a2f942b4e"
+  },
+  "research/exact-overlaps.tsv": {
+    "bytes": 4747,
+    "sha256": "dbca9f2ae789322420635ef0f2faeadd566e2029f67ddce72098bc2b99ce84e7"
+  },
+  "research/guid-links.js": {
+    "bytes": 1756,
+    "sha256": "b6982c090aac63fb62413e5ea30debc6818cc2bb465b5fcb62e6c71441f372d5"
+  },
+  "research/guid-links.tsv": {
+    "bytes": 1437,
+    "sha256": "fb2738501c007c32c89749884fd95fb450e8155891eaba19de4c2d159d14451c"
   }
 }

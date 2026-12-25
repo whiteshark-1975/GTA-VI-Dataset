@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Street racing result aliases
+
+The 27 ten-result groups resolve to 18 distinct UUID and offset pairs. All 355 numeric operands match the signed or unsigned decimal text hash. Each block uses one additive offset across ten tokens. The tenth token e7ff26da is unnamed. These groups describe runtime results. Do not equate group count with races.
+
 ## 2026-12-25 - Weapon locations and component evidence
 
 30 item nodes reference 28 actual gun specifications across 24 named shop labels. These associations appear with scene position records. They do not prove that the weapon is for sale, fitted or unlocked. The other 85 weapon references are state identifiers.
