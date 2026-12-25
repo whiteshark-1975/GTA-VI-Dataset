@@ -1,0 +1,46 @@
+Item ID	Item lookup	Editor label	Group	Maximum quantity
+afe9dbaa	commodity_acid_tabs	Acid Baggie	Goods	10
+f60e30db	commodity_cs_champagne_bottle_001	Rare Cuban Champagne	Goods	1
+61e925fc	document_club_vip_pass_001	Club VIP Pass	Documents	2
+0216c468	document_excon_discocce_01	ScaredShit! Show Card	Documents	1
+93006584	document_excon_discoftho1_01	La Costa Hotel Card	Documents	1
+57bfc3ae	document_excon_discoll1_01	The Wizard's Ruin	Documents	1
+7433d770	document_excon_discoll2_01	Killer Prom	Documents	1
+dd2402eb	document_excon_discoll3_01	Highlanded	Documents	1
+ebc6ed63	document_excon_discoll4_01	Outback Gas Junkie	Documents	1
+f4cb69f2	document_excon_discoll5_01	Humanity vs Space	Documents	1
+756ec16a	document_excon_discoll6_01	Goodnight, Dollface, Goodnight	Documents	1
+27859bb9	document_excon_discoll7_01	Badlands Revenge	Documents	1
+30671095	document_excon_discopt1_01	Business Card	Documents	1
+3e383b8c	document_excon_discoshrs_01	Old Photo · Discovery	Documents	1
+fc26258e	document_excon_puzzbwpb_02	Old Dossier · Puzzle	Documents	1
+c9e2410b	document_excon_puzzbwpb_03	Old Photo · Puzzle	Documents	1
+ef431f14	document_excon_puzzbwsb_01	Old Note	Documents	1
+b7aecf48	document_excon_puzzempsu_01	No Flusher's Note	Documents	1
+f80db9e1	document_excon_puzzmba1_01	The Steel Drop Card	Documents	1
+b1e79a9e	document_excon_secrelm_01	Old Photo · Secret	Documents	1
+f729d944	document_excon_secrelt_01	Drawing by Tomás	Documents	1
+6dcfb5ca	document_excon_secremib2_01	Bottled Note 2	Documents	1
+51c0bd1a	document_excon_secremib3_01	Bottled Note 3	Documents	1
+65b2166b	document_excon_secremib4_01	Bottled Note 4	Documents	1
+a615fa32	document_excon_secremib5_01	Bottled Note 5	Documents	1
+9537a293	document_excon_secremib_01	Bottled Note 1	Documents	1
+8eaf02e9	document_excon_secreotrbf_01	Old Scrapbook	Documents	1
+89772893	document_excon_secresdr2_01	Photo 2	Documents	1
+c2dcc479	document_excon_secresdr3_01	Photo 3	Documents	1
+81a2c746	document_excon_secresdr4_01	Photo 4	Documents	1
+335fdd2b	document_excon_secrewm2_01	Watch Guard Logbook 2	Documents	1
+900e3256	document_excon_secrewm3_01	Watch Guard Logbook 3	Documents	1
+ae625b4b	document_excon_secrewm_01	Watch Guard Logbook 1	Documents	1
+5f1f5ae2	mission_ft_delja_item_001	Old Band T-Shirt for Jason	Story items	1
+bd6e8542	mission_ft_dellu_item_001	Bracelet for Lucia	Story items	1
+2f8097e5	valuable_blackmail_data	Blackmail Data	Valuables	10
+6fd2d455	valuable_cell_phone	Cell Phone	Valuables	10
+8db5310b	valuable_credit_card_001	Credit Card	Valuables	10
+7572a56f	valuable_data	Data	Valuables	10
+42356b56	valuable_diamond_chain_necklace	Diamond Chain	Valuables	1
+84443a8f	valuable_financial_data	Financial Data	Valuables	10
+b705af17	valuable_gemstones	Gems	Valuables	5
+11b6ea1e	valuable_personal_data	Personal Data	Valuables	10
+84648fa4	valuable_smart_phone_001	Smart Phone	Valuables	99
+8c3a2101	valuable_vip_data	VIP Data	Valuables	10

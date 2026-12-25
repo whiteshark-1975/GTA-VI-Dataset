@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Optional pocket items](research/index.html#pocket-collection) · Look up 45 pocket items by ID, label and stack limit.
+
 [Unlock observations](research/index.html#unlock-observations) · Compare every represented award target in the original 19 saves and six further examples.
 
 [Phone settings](research/index.html#phone-settings) · Compare active phone settings by character across 25 distinct files.

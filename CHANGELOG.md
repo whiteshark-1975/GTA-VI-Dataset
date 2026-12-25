@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Optional pocket items
+
+Matched catalogue quantities and individual pocket records for 45 items across both owners. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Unlock observations
 
 Ten additional rows appeared, 181 previously constant targets varied and 98 others showed additional values. The sample includes related checkpoints and modified saves.
