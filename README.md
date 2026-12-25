@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Schema records](research/index.html#schema-records) · [Schema item matches](research/index.html#schema-item-matches) · Typed inventory and saved unlock evidence
+
 [Activity aliases](research/index.html#activity-aliases) · [Result blocks](research/index.html#result-blocks) · [Exact overlaps](research/index.html#exact-overlaps) · [Guid links](research/index.html#guid-links) · Street racing result aliases
 
 [Weapon store links](research/index.html#weapon-store-links) · [Weapon missing item slot leads](research/index.html#weapon-missing-item-slot-leads) · Weapon locations and component evidence
