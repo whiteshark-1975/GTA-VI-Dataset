@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Vehicle performance maps from OpenSix
+
+The XML root CVehiclePerformanceMaps supplies 285 stock model records with ten parameters per model. The two retained files are VehiclePerformanceData_nonWater.meta and VehiclePerformanceData_water.meta. All 251 non-water IDs match the stock rating table. The 34 water IDs add performance data where that table has none. 275 IDs match the picker. Keep catalogue-only models separate.
+
 ## 2026-12-25 - Wardrobe budget eligibility
 
 Verified 4,529 of 4,635 clothing prices against their conditional rows. Existing price tables already contain all the required values.

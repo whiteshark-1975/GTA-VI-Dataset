@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 14266,
-    "sha256": "fa91fbd3ecedcfff297f7637ebc119253002ad755e04993e14fe623f6479b3a0"
+    "bytes": 14706,
+    "sha256": "00d09bafb00beb90fd3e6e1e0f4c89a427d32748aea7f8923253bf5633594491"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 8760,
-    "sha256": "1bbe3d198dec00d9ca84cda13b166ad3b832376e4376671ed9943c1d6ebe0bfc"
+    "bytes": 8987,
+    "sha256": "58eacd60b40dee0b1d61ba6def44dedf9456c2f2cbe1fd78c29f6277feb0dd37"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 25002,
-    "sha256": "418b60c30ca10628b35b2b76a5df7cdcd3d266779f060b58df8854812708550d"
+    "bytes": 25999,
+    "sha256": "fdab0b6b36ea1f24238b19f339a0b4b9a05a860db72ca51dccfef96c68005277"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4194,5 +4194,29 @@
   "research/repair-evidence.tsv": {
     "bytes": 447,
     "sha256": "72798c108f640875b6c5b3a21affa5eb8893476d75db00d790eb2909a865e5b0"
+  },
+  "research/plain-xml-sources.js": {
+    "bytes": 116106,
+    "sha256": "15969b10307087cd02d3822f694c0ad2ca68a0831eae97563c9de538477ba051"
+  },
+  "research/plain-xml-sources.tsv": {
+    "bytes": 109991,
+    "sha256": "cfe28b4e0f2eecc6c18b0c96ba6f8197873ece481ed947945788c8f5e2854857"
+  },
+  "research/decoded-sections.js": {
+    "bytes": 5266,
+    "sha256": "5b744b4ae8b031271dd5692ffa34976f1707bc2bed414b0d1b3d74725579b429"
+  },
+  "research/decoded-sections.tsv": {
+    "bytes": 4523,
+    "sha256": "44be0acc0bc516151096fea73394e997c5ee12b41710ec29bb67c0097fc75249"
+  },
+  "research/vehicle-performance.js": {
+    "bytes": 68660,
+    "sha256": "234c8aefbf9f9102c9670aa6942db6106f9f6526ec2a23f020bef6376495216f"
+  },
+  "research/vehicle-performance.tsv": {
+    "bytes": 58325,
+    "sha256": "cab55d057556ad2f751f5689b1dde1cf4d2b598f639b96b39d8b847c8d1df650"
   }
 }
