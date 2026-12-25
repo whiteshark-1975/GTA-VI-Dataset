@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Standout garage links
+
+Matched 233 model and preset pairs. Of 102 matching vehicle rows, one lacked a discovery entry. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Phone case evidence
 
 Matched 21 additional Lucia case designs to a single save. Jason’s extra designs remain catalogue-only.
