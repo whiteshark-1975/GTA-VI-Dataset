@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - World event unlock identities
+
+Applying the same UUID derivation to the 4,454 indexed records explains all 1,489 distinct members of UnlockedWorldEvents in 43 snapshots. There are 687 independently hashed internal names and 136 distinct entries with catalogue labels. Other records keep their type and stable identity. No duplicate members were observed. The smallest sample has 49 entries and the largest has 1,268. These counts are observations, not a limit or a progress total.
+
 ## 2026-12-25 - Verified activity identity bridge
 
 The first 64-bit lane of MurmurHash3 x64 128 over each little-endian UUID identifies all 125 ContentIds observed in the pool records of 43 saves. Only 109 were previously catalogued. Of 57 typed activity aliases, several share the same identifier. A direct text or integer search misses the derived relationship.
