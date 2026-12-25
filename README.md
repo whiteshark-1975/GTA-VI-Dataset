@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Phone settings](research/index.html#phone-settings) · Compare SIM settings and recent threads. [Message history](research/index.html#message-history) · Search the recorded text and status values.
+
 [Chapter 1 house](research/index.html#house-repairs) · Compare the three paint branches and repair markers. [Conditional prices](research/index.html#conditional-prices) · Search by item, modifier or condition.
 
 [Phone inventory](research/index.html#phone-items) · Compare physical ringtones, tints and backgrounds by owner.

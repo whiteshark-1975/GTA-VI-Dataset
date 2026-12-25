@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Saved messages and phone layouts
+
+Compared 129 SIM rows and 33,120 populated message records across 43 distinct files. English labels cover 2,383 IDs. The other 73 retain their identifiers. All 97 nonzero recent chats matched a unique thread in their own file.
+
 ## 2026-12-25 - House repairs and conditional prices
 
 Ten active tags compared across 14 checkpoints and the reference save. Matched 23,036 modifier links across 22,962 distinct items to unique base costs by tier and currency. All 74 dual links retain both IDs. No final charge or activation state is inferred.

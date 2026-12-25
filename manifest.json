@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 12855,
-    "sha256": "f073a15e56a7084fe1acf9c8b3133459f6e0461bc01570b1b8dc6b982bd7ee85"
+    "bytes": 13133,
+    "sha256": "9eef65dde5b3134088ae3fbc54b9e02065da096f0418135e9694e5ff9d3a827c"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 7864,
-    "sha256": "5fb645622261cc037c33a6337134b1a233ec75025a3e5bc8ea9dd106ca02aab0"
+    "bytes": 8064,
+    "sha256": "e965de1359b60031b0c60e4d34b633690dffcc4804b302bccdd7f21f56529eef"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 23257,
-    "sha256": "08caf6e3a19126e87b6ff5c262d9fda636bdd71af2f0a36ae90b965c83490abd"
+    "bytes": 23571,
+    "sha256": "65cc50fa06bb26c339fb7ae8b00cfff005fb57ff04382058f0c7691c9cf8cf4f"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3880,12 +3880,12 @@
     "sha256": "11873b71918328bc6c19d307c9dbac526bdcbd0d7b85f12fbc4219b027418add"
   },
   "research/phone-settings.js": {
-    "bytes": 1231,
-    "sha256": "6a0fad11f8ad427483f59d1b49298a4aab99937c428bf2291d558a1d9c763e76"
+    "bytes": 2846,
+    "sha256": "b84e1e0bbf8cdbd3dbaa31f4da439d14b723c9c28105f3d86048519d4bd38cc2"
   },
   "research/phone-settings.tsv": {
-    "bytes": 958,
-    "sha256": "412be648eb9ca67dca1209ffa3ee3610135fd6621b32d7a253f9978c716a2386"
+    "bytes": 2279,
+    "sha256": "b5c3fc44778e704d2277908c5f79acd2ed6b5e8a023a689389d6246efea8eb28"
   },
   "research/pocket-collection.js": {
     "bytes": 3490,
@@ -4146,5 +4146,13 @@
   "research/house-repairs.tsv": {
     "bytes": 698,
     "sha256": "b84277a0bd2a20dd1ab96fc920e6be84b740fb51a26ad1edbeffef10d5e9b8d0"
+  },
+  "research/message-history.js": {
+    "bytes": 321916,
+    "sha256": "639718c036b0d6e1b51656a08294000e54466e8c9190c096cddacf1c1c198a37"
+  },
+  "research/message-history.tsv": {
+    "bytes": 287499,
+    "sha256": "84d4dd6344c1462a5202532d113f4c5e2eb581e22371987c8c036809906748d7"
   }
 }
