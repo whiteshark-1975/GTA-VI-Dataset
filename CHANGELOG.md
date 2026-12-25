@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - World prop and watch pickup evidence
+
+The prop definitions match 535 saved models. Following GuidData.ClearIndex yields 682 world GUIDs with 724 model and position combinations. 25 GUIDs have multiple combinations. Never infer a unique template from one observation of those GUIDs.
+
 ## 2026-12-25 - Native shop colours and encoded clothing groups
 
 The shop swatch definitions match 5,636 existing editor items. 5,252 have a nontransparent primary value. Read packed colour from the low bytes in red, green, blue order. Red ff1b3dc2 yields #c23d1b and Blue Glossy ffcc9769 yields #6997cc. Never turn a transparent primary into a black chip. Textures and material tints can change the rendered result.

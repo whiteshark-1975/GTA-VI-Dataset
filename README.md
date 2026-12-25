@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Remaining family disposition](research/index.html#remaining-family-disposition) · [Typed family identity joins](research/index.html#typed-family-identity-joins) · [Persistence prop world points](research/index.html#persistence-prop-world-points) · [Persistence prop observations](research/index.html#persistence-prop-observations) · World prop and watch pickup evidence
+
 [Character kit material links](research/index.html#character-kit-material-links) · [Composite kit members](research/index.html#composite-kit-members) · [Item shop swatches](research/index.html#item-shop-swatches) · [Item shop texture keys](research/index.html#item-shop-texture-keys) · [Typed character kit states](research/index.html#typed-character-kit-states) · Native shop colours and encoded clothing groups
 
 [Persistent character identities](research/index.html#persistent-character-identities) · [Persistent character death observations](research/index.html#persistent-character-death-observations) · Persistent character death records

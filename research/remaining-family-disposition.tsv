@@ -1,0 +1,22 @@
+Priority	Source	Retained payloads	Parsed payloads	Records with named identity fields	Typed identity fields	Distinct typed identities	Editor inventory matches	Saved identity matches	Disposition	Parser limit
+High	packs/base/data/character_kits_streamed	1	1	51218	17	28790	5144	5984	Implemented data extraction: exact 1,927 existing clothing states corroborated, 4,605 material links, 25 additional compatible encoded garment groups. Composite-only, preserve unrelated outfit slots.	
+High	packs/base/data/kitped_definitions	1	1	33688	1	33516	0	2	Typed outfit-kit declarations provide character appearance reference. No direct writable owner/layout inferred from generic outfit names alone.	
+High	data/dynamic_art/shop_swatches	1	1	0	0	0	0	0	5,636 mapped editor IDs. 5,252 have a nontransparent primary swatch and 384 have no primary colour. Primary RGB corroborated by named red and blue examples.	
+High	data/decoration_presets	1	1	20953	4	8916	0	35	Rendering parameters associated with decoration names. Exact saved item identities require a separate inventory/slot relation, so no additional write control.	
+High	data/sticker_layout_presets	1	1	16884	3	15545	0	0	Sticker layout definitions provide UV location/size/translation. Saved sticker edit requires exact inventory-to-layout link; no new write control.	
+High	data/iteminteractions/iteminteractioninfo	1	1	10904	12	1884	0	2	Interaction animation and condition names. No direct pickup GUID relation established.	
+High	data/iteminteractions/iteminteractiontransitioninfo	1	1	24700	1	149	0	0	Runtime transitions and state labels. No direct saved interaction-state write layout established.	
+High	data/scenario/layouts/Gang	1	1	577	8	381	0	0	Typed scenario-point GUID and template component IDs are scenario definitions. Do not equate them to world pickup removal; observed direct scenario GUIDs did not match retained save values.	
+High	data/propcontainers/container_atm	1	1	239	8	47	0	1	Container layout, content and action definitions are runtime templates. No persistent container instance identity established.	
+Medium	data/metadata/pedskinappearance	1	1	7344	14	4963	0	0	Named skin overlays/iris appearance metadata; separate from wardrobe inventory. Existing saved appearance kit/state pairs still govern edits.	
+Medium	data/ai/persistentcharacters	1	1	3715	11	8327	0	437	Exact direct join to 18 saved character death membership records; all observed flags true, no revive records. Explicit membership editing can preserve unrelated records, story consequences unverified.	
+Medium	data/ai/pedschedulesets	1	1	545	4	472	0	5	Typed schedule set names exist; previous active player schedule pair selector remains independent. No new chapter-transition write layout.	
+Medium	data/ui/loose/map/data/blip_data	1	1	61	3	53	0	3	Map blip render/style definitions. Existing map location and activity evidence remain authoritative for writes.	
+Medium	data/ai/dropentitydata	1	1	730	5	14	0	2	Runtime drop/animation conditions; no demonstrated persistence or pickup-GUID mapping.	
+Low	data/metadata/progression/collectibles_story000	1	1	3207	29	1888	0	1605	Already decoded and integrated; lexical typed overlaps are cross-checks, no new record semantics established here.	
+Low	data/metadata/progression/stats_story000	1	1	103	5	14	0	3	Already decoded and integrated; typed matches are coverage corroboration rather than new controls.	
+Low	data/metadata/doornames	2	2	7292	3	7310	0	1	Door reference definitions. Existing direct save-GUID scan lacks durable evidence for editing door state.	
+Low	data/ai/propsets	1	1	2614	2	2178	0	535	Follow-up using ClearIndex found 682 world GUIDs and 13 stable watch locations. Prop family does not identify a wearable inventory item.	
+Low	data/dispatch	1	1	5413	18	290	0	7	Runtime dispatch conditions and templates. No newly established persistent field semantics.	
+Low	packs/base/data/modularsystem/decisiontree_pots	1	1	13226	28	12993	0	1	Runtime modular behavior definitions. No evidenced saved field relationship.	
+Low	packs/base/data/modularsystem/decisiontree_animationpots	1	1	124148	73	120250	0	6	Runtime animation definitions. No evidenced saved field relationship.	

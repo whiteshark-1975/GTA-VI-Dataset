@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 18575,
-    "sha256": "557a3337ac41861ace94cc23b53817a8e8ef92313af08045dd521e6248b9bad3"
+    "bytes": 18874,
+    "sha256": "76fe35fb6a7f8971238b1b0a2a3e0b5e82caf18500271483891a87ff560e74fd"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 11660,
-    "sha256": "2958d854c55020cdb1b21fffb2683bb3f99764aa9d03e5a61609d0404d6509a5"
+    "bytes": 12036,
+    "sha256": "70891f17fa964a9fe525c7258dc5480ebf82793523bffec08146e73c1cc5d26a"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 36420,
-    "sha256": "7e64f8628fcd35c0aa7e48ba577bc5fe1757646bcb3567596d63b57b662449a2"
+    "bytes": 37855,
+    "sha256": "df91a13e45224e8eae7afa318bd9ed6ac40efd78f47f6a1385bae72801ddd5ca"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4474,5 +4474,37 @@
   "research/typed-character-kit-states.tsv": {
     "bytes": 3952788,
     "sha256": "1a410a301bc24890bd2a54a4d6b4ce6ce80a6b43b9c690b6df07909b542b5d8d"
+  },
+  "research/remaining-family-disposition.js": {
+    "bytes": 4723,
+    "sha256": "a2d9ed9a531aec51008ca9783791f6b8f08c42d68f43c8eba7c867ac243da0f0"
+  },
+  "research/remaining-family-disposition.tsv": {
+    "bytes": 4156,
+    "sha256": "53670689d359fbf27a268eea76bc00e1eb9b59be82ef6074ed902cad5caba5f5"
+  },
+  "research/typed-family-identity-joins.js": {
+    "bytes": 1612421,
+    "sha256": "2b4203bfc630bda7f5d5f840dbf761d2e76df031d842623f58da8d3722e99fc6"
+  },
+  "research/typed-family-identity-joins.tsv": {
+    "bytes": 1413642,
+    "sha256": "bbd7a823da934bf8bf4c71ca1d94753bee0e06ab0de74195c5505d4e10c7970d"
+  },
+  "research/persistence-prop-world-points.js": {
+    "bytes": 91282,
+    "sha256": "1bf254213df4c8b611d18a42afc9abe4c8fd46a737addd9bfb123488a826a254"
+  },
+  "research/persistence-prop-world-points.tsv": {
+    "bytes": 78193,
+    "sha256": "a61efdf671a9fc39a810551b83099dd3c2903dcfbf3e3925fcba888d8a77298b"
+  },
+  "research/persistence-prop-observations.js": {
+    "bytes": 1165490,
+    "sha256": "dc085266acb082c6149f879f948bcd8e2415c8e147a71be5634275fcae788a46"
+  },
+  "research/persistence-prop-observations.tsv": {
+    "bytes": 1033091,
+    "sha256": "c58a4ccafc471b907e17a61a2d56fbd05069406b46171d44fdd0f20cedcc7578"
   }
 }
