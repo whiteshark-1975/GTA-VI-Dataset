@@ -16,7 +16,7 @@
 
 [Phone cases](research/index.html#phone-cases) · Compare 44 designs and the character-specific tags that identify their owners.
 
-[Tool inventory evidence](research/index.html#tool-slots) · Compare 24 tool definitions with physical inventory observations.
+[Tool inventory evidence](research/index.html#tool-slots) · Compare 24 tool definitions with 400 physical rows across 25 saves.
 
 [Social post captions](research/index.html#post-captions) · Look up the English caption ID for a social post.
 

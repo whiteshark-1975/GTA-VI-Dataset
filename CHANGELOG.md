@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Tool inventory coverage
+
+Expanded the same tool table to 25 saves. Both characters have examples for 23 of the 24 catalogue entries. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Phone settings
 
 Recorded 75 SIM rows as 12 combinations of app flags, ringtone and theme. The sample includes related checkpoints and modified saves.
