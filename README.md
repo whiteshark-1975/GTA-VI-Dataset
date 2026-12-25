@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Indexed IDs](research/index.html#indexed-ids) · Trace 32-bit and 64-bit references, including all 26 bank and airport board unlocks.
+
 [Vehicle part names](research/index.html#vehicle-part-names) · Look up eight exact part labels and their source offsets.
 
 [Hunting prices](research/index.html#hunting-prices) · Find the exact species record and sale value for each named hunting item.

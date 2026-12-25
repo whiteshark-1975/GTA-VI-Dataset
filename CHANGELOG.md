@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Indexed IDs
+
+Matched 18,988 nonzero references to 3,774 distinct ID pairs. Of these, 1,347 have matching lookups, 88 have only a 32-bit name and 2,339 have no name on either side.
+
 ## 2026-12-25 - Vehicle part names
 
 Added bumper_front and unknownmod to research lookup. Confirmed wing and suspension alongside four existing spellings. Preserved original hashmap entries.
