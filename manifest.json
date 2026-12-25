@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 15576,
-    "sha256": "21817f160201ce115673eadc8b82899c97259ecc07f04a44215f385c459024ad"
+    "bytes": 15990,
+    "sha256": "df9f7d3334ae9c7cfd81ec8d6db01907222cf6f99f39495f371479857716256c"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 9287,
-    "sha256": "70ddd42f986b3fa02b8fdde3243518e65201f22ce92ea916d31aaa4701cf065d"
+    "bytes": 9430,
+    "sha256": "900fe7432719ae2da288adbae95b8cc36361a2bd3eea080fc19c573fe1a3eb3a"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 27278,
-    "sha256": "8484761647c3aa6a8add4b442f29cd2db88ead33aa50110c07850306d3b09037"
+    "bytes": 27951,
+    "sha256": "bec84b5937fc9808a25cf4b6a048a7cff907e234c9010f1cfb202230b77089fa"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4250,5 +4250,21 @@
   "research/bag-observations.tsv": {
     "bytes": 2452,
     "sha256": "ada18327f1a54bdcf42e5f1c70cfd5132679fdd9ecef54ccee7b8a6a36adddd4"
+  },
+  "research/model-recipes.js": {
+    "bytes": 320663,
+    "sha256": "39d062ad94f7b40b0e1ffb717abc8184e60e6e3a433d613a3e77d83288dd7e21"
+  },
+  "research/model-recipes.tsv": {
+    "bytes": 275744,
+    "sha256": "174ecddb189f5ce46ee4ebb28a2b741e7bddc8869f2385c3adab4f276660c49a"
+  },
+  "research/recipe-parts.js": {
+    "bytes": 303532,
+    "sha256": "33f1197854449ee1dd4e3755bc781b9fbe038189c015db106acf32ad2da2efaa"
+  },
+  "research/recipe-parts.tsv": {
+    "bytes": 243193,
+    "sha256": "f92027e9016de94c5936df335cacf64786d5f44bba403a0ce55c494e731fe40d"
   }
 }

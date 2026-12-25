@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Vehicle style and part associations
+
+The 324 model groups in compressedRecipeTints.meta have 3,739 combinations and 1,762 distinct secondary names. Matching both the lowercase model ID and secondary name ID to the model and brand columns in the livery rules gives 2,009 rows across 90 models and 307 names. This is a new relationship between previously known names, not a discovery of new hashes.
+
 ## 2026-12-25 - OpenSix valuables and bag contexts
 
 OpenSix loot tables contain 1,962 entry references. Twelve additional valuables match type 5 entries and the Pocket slot dfb35a06 with a catalogue limit of ten. Eleven have labels. Keep the two Fuego Necklace IDs separate. The twelfth uses the generic description of special jewelry 011. None of the twelve appeared in the 43 snapshots. Inventory edits need in-game verification and do not imply a world pickup, mission change or a watch collection flag.

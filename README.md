@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Model recipes](research/index.html#model-recipes) · [Recipe parts](research/index.html#recipe-parts) · Vehicle style and part associations
+
 [Loot entries](research/index.html#loot-entries) · [Bag observations](research/index.html#bag-observations) · OpenSix valuables and bag contexts
 
 [Location lookups](research/index.html#location-lookups) · [Interior sites](research/index.html#interior-sites) · Named interior points from OpenSix
