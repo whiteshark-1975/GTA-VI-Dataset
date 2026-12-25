@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 16580,
-    "sha256": "60e4392aeda3b2a2275eeca9aa194ba6826ae70374e65f666e47a01bbcde43dd"
+    "bytes": 16941,
+    "sha256": "397ac2ccc6a0b031c75f2f3db6862c99147b693edfe669470b28dc4f5edcbf88"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 9957,
-    "sha256": "077eacd7e251a2f74331880ce32af52f32e9edfc70e8871abf2338c3cd20c8c8"
+    "bytes": 10265,
+    "sha256": "a20f6f84b0fc890d7aba67f4529934d85000d5e7350105bb41cd7dc6b3569875"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 30107,
-    "sha256": "1a538e5b1822c0d360339ff571315264ad54ed5008557b0c438eca6f04c7a917"
+    "bytes": 31395,
+    "sha256": "7ebdab42f2e7fef472f6db59420ebc81f3348754b0b24c08e001b6adf1e8a7a7"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4322,5 +4322,37 @@
   "research/weapon-recipe-preset-links.tsv": {
     "bytes": 192587,
     "sha256": "3829176672dd110b6d0e51f56c1121b60e97beddf95f5d501f5420a55df209ef"
+  },
+  "research/body-shape-options.js": {
+    "bytes": 96090,
+    "sha256": "b98f873abc914df84fde408e1b8975d44eb3a12204cac7c6549343308f57fc46"
+  },
+  "research/body-shape-options.tsv": {
+    "bytes": 80507,
+    "sha256": "9be41ef4421aaff6087c810867bfd3854ff92f70cbb160e3fa1c10caf083baae"
+  },
+  "research/body-shape-observations.js": {
+    "bytes": 15503,
+    "sha256": "2a56174403688b07c77f5296c926b289a08efca024b6bc79d988a8668bcf8350"
+  },
+  "research/body-shape-observations.tsv": {
+    "bytes": 12594,
+    "sha256": "bc5bbbd3938f588856e0594e6edfbed8f167deffc8d9916245b2b19da28dcb40"
+  },
+  "research/surface-maps.js": {
+    "bytes": 5096707,
+    "sha256": "a663d4fbf555f67b4f03265afff06f52b0c11e13b0f11f04ba547eb0c70a67c4"
+  },
+  "research/surface-maps.tsv": {
+    "bytes": 4496644,
+    "sha256": "49d0f745043dfe17288d44fc302fc5e67e5455254564a2702c13505219600850"
+  },
+  "research/surface-texture-references.js": {
+    "bytes": 8680187,
+    "sha256": "b0da6c96d986ab22d24389603cc5f9579c18c84f6e16a90053e69eef5ec2be83"
+  },
+  "research/surface-texture-references.tsv": {
+    "bytes": 7699968,
+    "sha256": "5386a53a67c79c126819795c3dd8031f6a7a0777f439c18c643df4097b78dcfc"
   }
 }

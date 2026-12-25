@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Player body shapes from kit settings
+
+The game defines 486 shape kits in 38 groups. This includes nine Jason RPG choices, eleven Lucia RPG choices and 466 generic entries in 36 groups. 432 of 438 IDs from the earlier external table match. Keep distinct choices with the same weight. Avoid interpreting the suffix on a kit name as a percentage.
+
 ## 2026-12-25 - Typed weapon specifications and part sets
 
 The retained OpenSix weaponinfo files contain 112 primary definitions and 168 specifications. The 96 recognized editor specifications are a subset. The primary type is 454c2e3b and the specification type is bc92474a. Field 43ab621f lists component references. Preset field 8be4f909 lists individual items. The direct specification field replaces proximity as evidence for matching references. Of 1,081 links, 268 agree with previous adjacent pairs and 813 extend the table. Six previously unresolved references remain unresolved.
