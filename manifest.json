@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 13343,
-    "sha256": "f16185582e50c2e260b4eb329d3d12e442d51dd9b2f1d3f3262462b86684d009"
+    "bytes": 13723,
+    "sha256": "215abfa11b073a90d2eab5dc08097f3aad5297c5ea1a2c62199bc8a2911109de"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 8169,
-    "sha256": "6d058edec62d80204edd5239572a0e75f68b73ab2ba3d6837ea40517266aab4e"
+    "bytes": 8322,
+    "sha256": "92acb3e244007d481799ab008da4b974cd881df3c6b29d0598a656cc0f71e432"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 23865,
-    "sha256": "332640d00551f2115fd9a22e5dd41ed87a9bc2f42c10a7825b531ae5ed229c6f"
+    "bytes": 24426,
+    "sha256": "e21a7eee784314c987e54ba558e7d11169d5827ebaad0b5cf8098982f6330206"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4162,5 +4162,21 @@
   "research/tutorial-records.tsv": {
     "bytes": 32799,
     "sha256": "08150a1de0906efba56202c11f0a2e85f30a959a53754efadc2c1f6d578f5b87"
+  },
+  "research/podcast-episodes.js": {
+    "bytes": 3321,
+    "sha256": "042f386472293d2294c922b58f444c44e1df5aead058361579c6550710304751"
+  },
+  "research/podcast-episodes.tsv": {
+    "bytes": 2490,
+    "sha256": "93642a4e356b4d05fe53c477ec3f29f31ef101392409190434cb60ff37105fa0"
+  },
+  "research/media-displays.js": {
+    "bytes": 1509,
+    "sha256": "d7ab9b9b7ad6a77d7a13faa3b2de2cca7114bd6d254ff340088846f13a4d8947"
+  },
+  "research/media-displays.tsv": {
+    "bytes": 1218,
+    "sha256": "008ada82a8a48d9fe4c55b3bbb4bdbeae7b615c7bc0b41598b90767ff55333a3"
   }
 }

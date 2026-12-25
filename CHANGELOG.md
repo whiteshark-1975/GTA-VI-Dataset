@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Podcast playback and saved displays
+
+The same 20 episode IDs appear in six series in each of 43 distinct readable snapshots. Normalize signed podcast and episode identifiers to unsigned 32-bit values for lookup only. The table aggregates 860 observations. Series names are mapped. Episode numbers describe order within the save, without a verified episode title.
+
 ## 2026-12-25 - Separate tutorial visibility and exhaustion
 
 Across 43 snapshots, all 257 nonzero tutorial IDs have names and 232 have English prompts. There are 95 distinct unlock IDs and 230 exhaustion IDs.

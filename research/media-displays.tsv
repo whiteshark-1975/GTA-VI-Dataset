@@ -1,0 +1,18 @@
+Entity	Channel ID	Channel label	Power on	Volume	Snapshots
+694f4062-12e1-288b-0000-0000bad249e6	63b37718	Weazel	False	-18.0	37
+694f4062-12e1-288b-0000-0000bad249e6	63b37718	Weazel	True	-18.0	6
+e6fc884c-b151-d201-0000-0000bad249e6	63b37718	Weazel	False	-24.0	1
+e6fc884c-b151-d201-0000-0000bad249e6	63b37718	Weazel	True	-6.0	1
+e6fc884c-b151-d201-0000-0000bad249e6	63b37718	Weazel	True	-12.0	1
+e6fc884c-b151-d201-0000-0000bad249e6	63b37718	Weazel	False	-6.0	8
+e6fc884c-b151-d201-0000-0000bad249e6	63b37718	Weazel	False	-12.0	16
+70d2cc56-6d9a-eae9-0000-000005e21d32	a915df65	Visit Leonida	True	-18.0	11
+70d2cc56-6d9a-eae9-0000-000005e21d32	a915df65	Visit Leonida	True	-12.0	16
+0929a1d5-fa94-b9d0-0000-000056e4beae	63b37718	Weazel	False	-18.0	9
+0929a1d5-fa94-b9d0-0000-000056e4beae	63b37718	Weazel	False	-12.0	2
+45fa4e6d-015f-9d3f-0000-0000fcbb65d0	63b37718	Weazel	True	-12.0	1
+45fa4e6d-015f-9d3f-0000-0000fcbb65d0	82667188	Megamundo	False	-12.0	1
+45fa4e6d-015f-9d3f-0000-0000fcbb65d0	e1938287	Y Hotel	True	-12.0	1
+45fa4e6d-015f-9d3f-0000-0000fcbb65d0	e1938287	Y Hotel	False	-12.0	8
+0b5c4a63-96df-0df2-0000-0000c20ba6fc	63b37718	Weazel	False	-12.0	2
+0b5c4a63-96df-0df2-0000-0000c20ba6fc	a915df65	Visit Leonida	False	-12.0	8
