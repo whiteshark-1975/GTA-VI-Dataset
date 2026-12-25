@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Phone settings
+
+Recorded 75 SIM rows as 12 combinations of app flags, ringtone and theme. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Top Fun payment records
 
 Added the 14 venue-specific payment pairs and separate numbered pair to the existing payment table. All 15 enable awards include the same Top Fun recipient. Only the numbered pair explicitly clears its opposite flag.

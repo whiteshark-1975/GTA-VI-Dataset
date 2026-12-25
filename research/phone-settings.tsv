@@ -1,0 +1,13 @@
+Phone	SIM ID	Apps mask	Set bits (zero-based)	Ringtone ID	Ringtone lookup	Theme ID	Distinct files
+Lucia	1786051b	0		1aac98d3	cellphone_ringtone_02	1	16
+Lucia	1786051b	3631	0, 1, 2, 3, 5, 9, 10, 11	1aac98d3	cellphone_ringtone_02	1	1
+Lucia	1786051b	3631	0, 1, 2, 3, 5, 9, 10, 11	1aac98d3	cellphone_ringtone_02	25	1
+Lucia	1786051b	7727	0, 1, 2, 3, 5, 9, 10, 11, 12	1aac98d3	cellphone_ringtone_02	1	6
+Lucia	1786051b	7791	0, 1, 2, 3, 5, 6, 9, 10, 11, 12	00000000	Zero ID	25	1
+Nate	26a2b782	0		1aac98d3	cellphone_ringtone_02	1	25
+Jason	87435872	0		1aac98d3	cellphone_ringtone_02	1	12
+Jason	87435872	512	9	1aac98d3	cellphone_ringtone_02	1	4
+Jason	87435872	3631	0, 1, 2, 3, 5, 9, 10, 11	1aac98d3	cellphone_ringtone_02	1	1
+Jason	87435872	3631	0, 1, 2, 3, 5, 9, 10, 11	1aac98d3	cellphone_ringtone_02	25	1
+Jason	87435872	7791	0, 1, 2, 3, 5, 6, 9, 10, 11, 12	00000000	Zero ID	25	1
+Jason	87435872	8111	0, 1, 2, 3, 5, 7, 8, 9, 10, 11, 12	21752790	cellphone_ringtone_10	1	6
