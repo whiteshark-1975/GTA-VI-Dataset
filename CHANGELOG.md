@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Tool inventory evidence
+
+Matched 15 of 24 tool definitions to actual inventory entries across 19 saves. Catalogue quantities are separate from observed row counts.
+
 ## 2026-12-25 - Social post captions
 
 Matched 1,954 post names to their English caption IDs using the _caption suffix. All 60 newly matched snippets include one unambiguous English result each.

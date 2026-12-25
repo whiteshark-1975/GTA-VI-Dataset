@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 8285,
-    "sha256": "8db10facf663d0497df46e1f9441d8b6e36e59fc92d21a47d64037be2b59e63f"
+    "bytes": 8466,
+    "sha256": "65e1196968ede83f7404dce466410680ec9fac3fd66b5f66eafdce347f7c45dc"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 5652,
-    "sha256": "2c89d99fb9a52f4df783de73d0883e9d161fb7d2df8b4043895b55c9075d1a19"
+    "bytes": 5780,
+    "sha256": "83ef61b5b69ff288590861a56d7198e82d9efcb7227d5ce85cfb193d00ae6892"
   },
   "VERSION": {
     "bytes": 6,
@@ -3596,8 +3596,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 18056,
-    "sha256": "71b190263b48fa77cb51453ab81735a8be109715b251f1e50b3a80ef96c54850"
+    "bytes": 18333,
+    "sha256": "ef3b52ba3fb4777e106bd6f6ffe601c8ef9e5e3ae2a1e682d3da70a155439895"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3946,6 +3946,14 @@
   "research/tattoo-designs.tsv": {
     "bytes": 73490,
     "sha256": "54d6e75a401112b81e70b3ce38fa62f618eef7766dd4cf6ca9e8ebd1f8421277"
+  },
+  "research/tool-slots.js": {
+    "bytes": 1624,
+    "sha256": "630c329405130b39a9b26886be080bf06447b5529fd930071897f72c245de867"
+  },
+  "research/tool-slots.tsv": {
+    "bytes": 1377,
+    "sha256": "d2a4aab74886eac97f773270b7fa57acf9db4b473ef7391b7886daad957c43bb"
   },
   "research/training-requirements.js": {
     "bytes": 2379,

@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Tool inventory evidence](research/index.html#tool-slots) · Compare 24 tool definitions with physical inventory observations.
+
 [Social post captions](research/index.html#post-captions) · Look up the English caption ID for a social post.
 
 [Indexed IDs](research/index.html#indexed-ids) · Trace 32-bit and 64-bit references, including all 26 bank and airport board unlocks.
