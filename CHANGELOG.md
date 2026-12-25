@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Direct vehicle construction and compatibility evidence
+
+The 1,941 0DRP payloads contain 367 unique specs and 3,879 explicit presets after matching both copies of every definition. All 184 prior standout constructions reproduce the same ordered parts after status and tracker exclusions. The engine stock child builder matches the wear and trunk tuples of all 184, including the 56 empty tuples.
+
 ## 2026-12-25 - Active content tags and typed references
 
 The 43 snapshots contain 10,265 active rows for 781 identifiers. Of those, 437 have a matching unambiguous lookup and the two metadata fields always equal zero. Six unnamed tags vary between snapshots. Preserve all unrecognized metadata. There are no duplicate tag IDs within an observed list.

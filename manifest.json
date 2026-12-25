@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 19227,
-    "sha256": "dc96bbd75433cb1dee188d38230d22abdcdc5b33bd3d95389b2ee52bcff3fb51"
+    "bytes": 19639,
+    "sha256": "484dd9a0f589288bd39440a8ec59f006abded1522b518cbdc70ab8bc4c6b6f35"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 12764,
-    "sha256": "7f9445c83eba148815f0eb437a7365fa9530cea1bebee2078949484ae79e8f8d"
+    "bytes": 14130,
+    "sha256": "437681aeabf6e72687b2c7a723dbc07ba328b41be7aacb69da4d383506ea90bf"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 40286,
-    "sha256": "4719a8b4c400a19cd28a36b236b85b81de7b17e8ee9ceed78a24fb1baeeece4d"
+    "bytes": 45820,
+    "sha256": "548fb37a5b19d96e70c74b2ea3646bf3e8ede3ae5bd2a30d4c99932ac253aeec"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4570,5 +4570,157 @@
   "research/english-exact-overlaps.tsv": {
     "bytes": 5857,
     "sha256": "638f6428b252bde13b9115b8b60cd26293945b4f7f5232671c68e26a3049f672"
+  },
+  "research/drp-payload-catalog.js": {
+    "bytes": 506109,
+    "sha256": "8c5dee9bafa36ae968186740421e12e2d4e49a6abf9f87cdddc84b28f16fbc5a"
+  },
+  "research/drp-payload-catalog.tsv": {
+    "bytes": 455578,
+    "sha256": "53a5e641b3e100dda2aae2471c0afe09b054f0123a03ff36a94431529f2a701c"
+  },
+  "research/drp-schema-fields.js": {
+    "bytes": 194420,
+    "sha256": "463671b4a4460ab29c463a903c298a8f40de12a3fe1105a74385700acbda09b0"
+  },
+  "research/drp-schema-fields.tsv": {
+    "bytes": 141977,
+    "sha256": "c5a36d1ec2f022bc5292bc29c6634b98856cc0bc069e029113e18af87bf80fa5"
+  },
+  "research/drp-type-census.js": {
+    "bytes": 9566,
+    "sha256": "90d93de97aa70d9ac1ea260e2a329e5ea2e8f5ba5edd2791f0fe58e15392201a"
+  },
+  "research/drp-type-census.tsv": {
+    "bytes": 6787,
+    "sha256": "285ee9885faeac88a4db1f24d24fe66381a7a7885209d6b888e98a555317b5d3"
+  },
+  "research/pmap-catalog.js": {
+    "bytes": 11592,
+    "sha256": "595ebb9552cfeb996782095013f9eca6c0832c3c560e60639f85062c94153cda"
+  },
+  "research/pmap-catalog.tsv": {
+    "bytes": 10473,
+    "sha256": "d3492466958e5f7f773a9382dbb5e840327962a879a696b80df370c0bc96741b"
+  },
+  "research/pmap-schema-fields.js": {
+    "bytes": 154950,
+    "sha256": "c2088f6ebfa74b6fc198b1e23ddf92910cc93cc1931cf2d9f5a1258608bd7e63"
+  },
+  "research/pmap-schema-fields.tsv": {
+    "bytes": 104245,
+    "sha256": "d8d9c20880d96fc3ef6ebd50c4bf1dcdcd47ad63e08bca7da6ec04f74546de6b"
+  },
+  "research/zero-prefix-catalog.js": {
+    "bytes": 296,
+    "sha256": "0be5efbf8220b70df4cc62add23ed03e57f24d04661dc11c64a310a8ba03ade6"
+  },
+  "research/zero-prefix-catalog.tsv": {
+    "bytes": 225,
+    "sha256": "df752d48bce65b3dbd66e34650dae52fccb9d26d5b883b6393f21cc8004eebd8"
+  },
+  "research/vehicle-spec-index.js": {
+    "bytes": 32806,
+    "sha256": "f2e50ada8a7eec4cb2f1f2ded6b82d52898a9d17ff101a84b1441ab287adec6d"
+  },
+  "research/vehicle-spec-index.tsv": {
+    "bytes": 26143,
+    "sha256": "bf0f4a71faf910497d59ba8dffe2a3cf8e31615cf64f5e94952511d7ac7edd90"
+  },
+  "research/vehicle-preset-index.js": {
+    "bytes": 563158,
+    "sha256": "055ce579300903c7fbd8dfd629468ef9cf47c1074b0ec45f6cb2e696a6e6420c"
+  },
+  "research/vehicle-preset-index.tsv": {
+    "bytes": 469999,
+    "sha256": "979f1c73b5c77d90769455605a3c422ae2134bcd7bc7f189345aef1c467a1a0a"
+  },
+  "research/vehicle-existing-construction-joins.js": {
+    "bytes": 13988,
+    "sha256": "68ef6b9a7ddd721610f2aab08d76228dc50c6ee876259b7a9b575cc1f13ae746"
+  },
+  "research/vehicle-existing-construction-joins.tsv": {
+    "bytes": 10989,
+    "sha256": "2bc8af03f669408b859d46f37f5b6b43a907fab0694cdf832c9367340908b36f"
+  },
+  "research/zasd-layouts.js": {
+    "bytes": 2614,
+    "sha256": "f7161a0a6fa29ba1bfdc180c9ab82bb5c287fb6dc9466cfeef2fb55c28caf147"
+  },
+  "research/zasd-layouts.tsv": {
+    "bytes": 1623,
+    "sha256": "c4be80affc99f08a38a09c668e15605672161c989da014544d2e62f1ba50862b"
+  },
+  "research/zasd-models.js": {
+    "bytes": 20996,
+    "sha256": "16b658dff7d09be1f57efbfa3bcc799dbfce9489b7ef54ce10a2e2b6af75a585"
+  },
+  "research/zasd-models.tsv": {
+    "bytes": 15693,
+    "sha256": "8b6fd35ad5507866d250138325b909db20055b985fe28686466507a6258be920"
+  },
+  "research/preset-coverage.js": {
+    "bytes": 398480,
+    "sha256": "f3c876d24174fb42b75bf562c1ece0d5f3437319b9edd523502886150c4a0e67"
+  },
+  "research/preset-coverage.tsv": {
+    "bytes": 344121,
+    "sha256": "df28b6325bdffb3cebe38d65f42dbb07435655d6d65bce85d43a2215730b4b3c"
+  },
+  "research/drp-summary.js": {
+    "bytes": 419,
+    "sha256": "0bb14c94516adc5009041352beb14d915765a48d68cc7d229af84fc84fe4d5f6"
+  },
+  "research/drp-summary.tsv": {
+    "bytes": 272,
+    "sha256": "576ea2c548e303f88f215baf5a8ea3a609933afea40f8ad2dae14ceebf163963"
+  },
+  "research/drp-mod-identity-resolution.js": {
+    "bytes": 6741252,
+    "sha256": "0346ec9133a18adfb5148c62502ff68a141e2ca84633429fa70f6099959b8a7e"
+  },
+  "research/drp-mod-identity-resolution.tsv": {
+    "bytes": 5635293,
+    "sha256": "0d1d9c8cdc5a3f12b14e09ac83aca1123e83ba0672ade157927aacdce6a9b48f"
+  },
+  "research/drp-model-set-reference-reconciliation.js": {
+    "bytes": 87436,
+    "sha256": "d15d3c0588a63a1d4223a18570269422296add609a1c80af3acb389d4c2d6a59"
+  },
+  "research/drp-model-set-reference-reconciliation.tsv": {
+    "bytes": 73925,
+    "sha256": "9c09938293d6a179493cfc54a7c409cf1cecc17575f22d5829c3511a27ef35b2"
+  },
+  "research/drp-recipe-index.js": {
+    "bytes": 511785,
+    "sha256": "c5970c05e6a3469ea2b8ebb7680579d12d9fa99d07f1bf24ee69e1c3ecccbe36"
+  },
+  "research/drp-recipe-index.tsv": {
+    "bytes": 397506,
+    "sha256": "c01ffcfea99be4277f4465a1854cd63ac72cba47f8b3dbeab4911487988455dd"
+  },
+  "research/drp-catalog-vehiclemod-identity.js": {
+    "bytes": 2277423,
+    "sha256": "c3860d0b2b03a99d62003c3fb65080201e243f01c41053905c383288042276d0"
+  },
+  "research/drp-catalog-vehiclemod-identity.tsv": {
+    "bytes": 2108712,
+    "sha256": "3319b6d57044783b814ac0834832445a65a36ae4444eaf881fa1e2a531710f28"
+  },
+  "research/drp-comet-saved-parts-summary.js": {
+    "bytes": 419,
+    "sha256": "2b34048cb67fdc11b8659817a7e3b0e64f6b75dd133c4fe007884c9ad4a6b82b"
+  },
+  "research/drp-comet-saved-parts-summary.tsv": {
+    "bytes": 302,
+    "sha256": "da8f0548a7be0dbe4028fb0e24bb16569db5dbf239ee885b40e719933a417d99"
+  },
+  "research/drp-spec-mod-compatibility.js": {
+    "bytes": 39370628,
+    "sha256": "b3cf3c3a129b8cb4bf40e84db6ed84a18d9878cc0ff056f85e0ab99f9dece7cc"
+  },
+  "research/drp-spec-mod-compatibility.tsv": {
+    "bytes": 38330407,
+    "sha256": "9dcbe4e6ae56ac58a39a8f33d734b9336ae8f81123604e539c2f176c1b23ae19"
   }
 }

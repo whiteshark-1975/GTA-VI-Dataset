@@ -1,0 +1,60 @@
+Digest	Bytes	Known labels	Root	Blocks	Schemas	Chunks	String samples
+336c5053b34d81cbd80d8c95a182f5bd9fadfef37e22a2db3701adc356c5356d	25476	84ccb2c46afca3e2.zmt | data/physics/vehicles/deformation/transgressor	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+f237fdfbc70b5f58693814a6ce2be6e3823c2ef65a8edea34ebd57710d172209	35988	b5f24a4f8da19bf1.zmt | data/physics/vehicles/deformation/burrito	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+1b2548423cc76640db3a9e59d41d96b230899691b7c6c7cd6d109e5d896dde51	27940	d86bd01d3238d12d.zmt | data/physics/vehicles/deformation/futo	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+8f681c7c13b9a56eeb65723a079a79d55ac6a3a2f257c29f85ef588ab74f70d1	35188	a3017670ed88796d.zmt | data/physics/vehicles/deformation/greta	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+3cb9d835d56e957e34dc9a4551605d0434da78286b2e10c8cd89f794c59a79a2	35268	1c7f995af81815a6.zmt | data/physics/vehicles/deformation/akane	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+9bde0c63a4b1d6c15c913d6117e9b65d0d8a0a8ccb3b470012c6bdf5983aee9c	36596	941386c231b0e0a1.zmt | data/physics/vehicles/deformation/patriot	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+6b198481dda0e7c483b083076500698e15285294f70c8a0fd9524173db72cf06	1408	fb828dfc360161c5.zmt	a340c2f7	3	10	PSIN PMAP PSCH PSIG STNS CHKS	
+a814a98d9dd6e14356d0d163c79946b2f8d217575ddfdc1324bba5c3b4ccf8a1	484	6319427922c23720.zmt | data/tune/stealthtuning	a89b70f0	3	2	PSIN PMAP PSCH PSIG STDN STNS CHKS	
+a8da5de01ea9afa349c8a446f372ef9c5cb69e825fc8c1c43b0a7d8487d04b99	25124	0aeec5fc30328399.zmt | data/physics/vehicles/deformation/caracara4x4	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+825b925987016bbb662b127bebf79a365796fa9b6c68034f98d3a4e5a55af555	24996	5b1f2010eeafa10f.zmt | data/physics/vehicles/deformation/emperor	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	Chassis
+410d38d8ee393f88969d809b4fc47a3f90e46ca1667c5579fde403904a8ff2db	356	a2a681679d32be22.zmt | data/tune/protectedareamanager	a89b70f0	3	2	PSIN PMAP PSCH PSIG STNS CHKS	
+e5677fdbfd5aa8d69cb4b7e7632a649cb3ac431e661bc91e819b2ffc3ea3304f	2780	3268a4aa23a0b76d.zmt | data/audio/3341839480	edaf33b4	5	10	PSIN PMAP PSCH PSIG STNS CHKS	RE_SC_AMAA
+80d9a78ccf43e541276310de449cf036ac42390d08ef2e1b8de1b2ac4d44a216	26852	cf5d00ec8dad97ad.zmt | data/physics/vehicles/deformation/montagne	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+d2a2ef503da77487a9589a176b23b9305ae65ad2e0caa4411f1b7b185158e41e	1704	5c119cb4cf4a6567.zmt | data/tune/localmovement	a89b70f0	4	11	PSIN PMAP PSCH PSIG STNS CHKS	
+d2bc8f415055a7e34814c4d72c910bda0dba6acc03e17f754a8c83ee445b8c08	35876	132eb3eca65bcd5e.zmt | data/physics/vehicles/deformation/tempesta	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+f9b0bdc0257595cf6e58a8b8eaf0b156a5bf58ef1846647b7b635600c7e1eb1c	22596	d35600b8aa3c029b.zmt | data/physics/vehicles/deformation/lowline	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+30af884e18f32dd24f0b768da25098552b629bca292c908333aded4bbf8ae57c	11100	00f275be04b6188a.zmt | data/pedrenderingsettings	5967c06f	6	12	PSIN PMAP PSCH PSIG STNS CHKS	
+6f60d9038c1d91afe932fb1f43f6c29c6e3ed98800dd610201d389726323fb31	33252	b1be09f3823962f0.zmt | data/physics/vehicles/deformation/benson	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+447cf92f081f6df26e54b8590c466f9cbec50677830ac69273f14c52a1a65828	216	29b14274d8b89dfb.zmt | data/tune/reactionanalysis	a89b70f0	2	1	PSIN PMAP PSCH PSIG STNS CHKS	
+918482ed7c5dd383f869a110e910c5de837b193dc8fd3a0870f9908a0ef814ad	3388	3cd606a748e50795.zmt | data/audio/3543303292	edaf33b4	5	10	PSIN PMAP PSCH PSIG STNS CHKS	RE_SC_ALAA
+eb109fd614cb4f3281979c694c4646d76019abadae2549bbbb97895ab1a6177f	38084	d9674c33271008d5.zmt | data/physics/vehicles/deformation/penumbra	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+bfe0067a43342efb7ceb61c181e197b08e7b58cf8125676adf1524f2958d9661	54948	3ab54c7010cd825e.zmt | data/physics/vehicles/deformation/raiden	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+d0452f0ca854e89b127ab8eaba15a6f74c6bfddaee89b05fc16f5604ae45a44a	21060	898f582618ce7fe5.zmt | data/physics/vehicles/deformation/squire60	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+1229c39fe910781f8868f58a888bc2a271c1aeba7db4f54a97a06fb825627703	37668	a45054ccb2aa5f18.zmt | data/physics/vehicles/deformation/bus2	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+d425ca81730741b5b7c7e5b43a213745bed0fdb814689fe50dcad098925a938d	39560	1f97a2dc9c90ece2.zmt | data/physics/vehicles/deformation/elegy	542aafdf	7	21	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+0cb4bfbbec09b5b8a72beae25cc319a6b9f5ace25ed058a05d44578bf5cfe955	41956	729cbd0fd0224d98.zmt | data/physics/vehicles/deformation/shuttle	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+45621d32095b5495a43698b97f0911c20fb340edf228a483b01dd70cba327832	10764	data/audio/3062346784 | e0792b8f689a6e97.zmt	edaf33b4	5	10	PSIN PMAP PSCH PSIG STNS CHKS	RE_SC_AHAA
+f59ebb0a6cc966776966010c869ab15bd6b31113d943a9aad40d9052e3c2e313	28004	70469951857c10fa.zmt | data/physics/vehicles/deformation/coquette	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+8263adca136c13b6849be5ed6a7510fea30b8ac465808d9d5acb661756a9acbe	39976	323cf433637317ba.zmt | data/physics/vehicles/deformation/bison1800	542aafdf	7	21	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+38e8dffa73a169fae1af5e9caa3d43adbe5e5e026be7adef5b44b537368e7d80	35732	5bf7c50d5ed1c9e2.zmt | data/physics/vehicles/deformation/grouse	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+6ae81c55ded381f1037d132b59d0f41d882198b23b1487ea2c8f4b878f00a8f0	412	351d68097c622f22.zmt | data/ui/loose/map/controllers/waypointcontroller	825f5394	2	1	PSIN PMAP PSCH PSIG STNS CHKS	
+da3b39e8b52ece9a0a9c89864ea814c9cd76e9e63a9951d8c95dde57244ccdff	9896	08546e20abefaf4f.zmt | data/tune/covergenerationtuning	a89b70f0	5	4	PSIN PMAP PSCH PSIG STDN STNS CHKS	
+f63eb8362c33887f1e918b3bda02555dd9ba04724d49f61d4ddf34e9ce9b96b9	33284	287fc9ff842e9516.zmt | data/physics/vehicles/deformation/lasso	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+a4832c4db0f5853c7f310e297e596802fbb307cf0efb4c5e62b3e1b0a4d6c258	34132	c2b278d62e59622e.zmt | data/physics/vehicles/deformation/speedo	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+3e52ae87ef5e2216d45daca712fefacf7f224c87d0f4f6309f8bf89a584c231a	240940	2a3d371182dc7991.zmt | data/ai/weaponcover	74420071	19	41	PSIN PMAP PSCH PSIG STNS CHKS	
+bb036b55abcb8cd560e329d2b9c819eacb04beeda3fded4a3fe7f0767191682e	41828	293b376506df1650.zmt | data/physics/vehicles/deformation/stanier	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+a49d2b96979454efcfb5376532fecf470b907f6f0394962703ea9248907750a6	5556	983a76b3c59649be.zmt | data/pedskinlayerpresets	52d88df9	4	7	PSIN PMAP PSCH PSIG STNS CHKS	
+f7dea4100b43031b150a8fe4bfb15ead84201556fd80829b20f74c97b99ed239	43428	85f807782f7082bd.zmt | data/physics/vehicles/deformation/schafter4	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+aaee949834c58fd7c3bf6394162598a2542a7f7000c6ecad4f010d32741ea20c	34452	76b8aad4633a396c.zmt | data/physics/vehicles/deformation/sadler	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+d2c21ba2de0318d6453b969b98cc1bf73dd521a97080f408da9b2d36b8759243	7100	29afc74d7e82b607.zmt | data/audio/771255056	edaf33b4	5	10	PSIN PMAP PSCH PSIG STNS CHKS	RE_DB_ERAA
+710e21b6fdd6939ad4da5f2697bf6fd8958c981bebbd66806eab3a8f01e7c982	111168	data/effects/animpostfx	9900404e	2	35	PSIN PMAP PSCH PSIG STDN STNS CHKS	
+2b52c092a3b38db8d4e25c644478f6fbbc1407c1937976358217e947bce10b87	11416	data/effects/lightemitterinfo	29038a89	3	4	PSIN PMAP PSCH PSIG STNS CHKS	
+05b868299f0e317fa04d792326ba8f32a52d1c252487a9802b76bb131edfe64e	35588	252ec8854c9f11fe.zmt | data/physics/vehicles/deformation/woodland	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+195e6307c824bb7baf1c6ad429da3da81868df9e9db34277422f4b3c404c1887	49892	0f64630c952dbdff.zmt | data/physics/vehicles/deformation/ambulance	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+6ca82f2066425fdac951589d1f8472762dbe1a89e7e2be4469487a5d381dcdcd	39604	setup2.xml	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+49676040b9772df2540421186b9f501a6cc9a481bc0ebfc273aa1cbc0ddc3859	4832	104377271fdfdeb0.zmt | data/metadata/ambientscannereventsearches	91291654	2	3	PSIN PMAP PSCH PSIG STFN STNS CHKS	
+e792df3ff3efcf6e5f0348d810b82aa48eb6ad8e1183ef570a23a3e7c25e4fb4	31860	3a950c62e5d73d8c.zmt | data/physics/vehicles/deformation/reclaimertow	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+a925c59608d2354242549d97aac528b0f86fcbace6be1f1a71cc223b357405a9	5852	c13009e27c066d80.zmt | data/audio/1000506980	edaf33b4	5	10	PSIN PMAP PSCH PSIG STNS CHKS	RE_DB_ESAA
+b87c9cfcb5fa73006bce0701374bcd2743b464f46aa5766f55973475f9cda54c	32932	da9c1e14e60ce5b5.zmt | data/physics/vehicles/deformation/df8	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+517a48911c105dd3ccca0adeafbf7644d9ddc841334d94eb488cfa2b2e34dcab	468	a53f3f1c62c1ee6f.zmt | data/ui/loose/map/controllers/mapcameracontroller	df6ecf0a	3	3	PSIN PMAP PSCH PSIG STNS CHKS	
+5ee7234123c6a00880b939e4e148ee5d18599bc461d6046dc574a6dda24e50b9	43780	content.xml	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+a2571435de869274b1f722ebb207e757a3db4eaacb3db2065b2832c54722b4b1	39688	7cba56148d905922.zmt | data/physics/vehicles/deformation/ganado	542aafdf	7	21	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+70bd04baed180f940e1c371c2d609cb6c9318c071af62ef861f66b5b2be3f60c	47428	234b41b1c509f61e.zmt | data/physics/vehicles/deformation/polmontagne	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+eb33b1de93aa2089713cfb09566bf2d0b135f002b09238781a9b559bebbd0892	668	0ca34c6ccc907641.zmt | data/tune/peditemspeedmodifierhelper	a89b70f0	3	2	PSIN PMAP PSCH PSIG STNS CHKS	
+0a96e7b3e153df8650ec9579ecc846736cb54d64f855c8895a4141336660181b	28052	data/physics/vehicles/deformation/chino | eb269e61d551f274.zmt	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+3ccc7d858fe423ef4a7cf92bdeb7b42af7ac9d9b6f8a3544cb280c57f5eb0a77	26388	59fe62085c8fe8a1.zmt | data/physics/vehicles/deformation/bison900	542aafdf	6	20	PSIN PMAP PSCH PSIG STNS CHKS	chassis
+b8ef588bd71dfb920e69a16fef8c6af5dcc652987f79f0167e510f4cf07976bd	248	769b9806d57b35af.zmt	307d3601	2	1	PSIN PMAP PSCH PSIG STNS CHKS	
+38a983eab19f17a38e5b21d483a0a74f6cccbabffb13da41d157f3848566ff54	462852	0bf6a3c8a15c4eaa.zmt	1cf7041e	180	224	PSIN PMAP PSCH PSIG STDN STNS CHKS	
+d90759f09331b7a4a880e0d5e814665725d1195ec551058470ffc4ae035617a6	1292	d00252f812607322.zmt	29e32f00	3	3	PSIN PMAP PSCH PSIG STNS CHKS	
