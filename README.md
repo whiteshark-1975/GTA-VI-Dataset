@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Loot entries](research/index.html#loot-entries) · [Bag observations](research/index.html#bag-observations) · OpenSix valuables and bag contexts
+
 [Location lookups](research/index.html#location-lookups) · [Interior sites](research/index.html#interior-sites) · Named interior points from OpenSix
 
 [Plain xml sources](research/index.html#plain-xml-sources) · [Decoded sections](research/index.html#decoded-sections) · [Vehicle performance](research/index.html#vehicle-performance) · Vehicle performance maps from OpenSix

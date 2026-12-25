@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - OpenSix valuables and bag contexts
+
+OpenSix loot tables contain 1,962 entry references. Twelve additional valuables match type 5 entries and the Pocket slot dfb35a06 with a catalogue limit of ten. Eleven have labels. Keep the two Fuego Necklace IDs separate. The twelfth uses the generic description of special jewelry 011. None of the twelve appeared in the 43 snapshots. Inventory edits need in-game verification and do not imply a world pickup, mission change or a watch collection flag.
+
 ## 2026-12-25 - Named interior points from OpenSix
 
 LocationNameLookups.meta contains 5,073 entries including 2,280 interior points. Grouping by label ID and exact XYZ gives 1,653 sites, 1,137 with English labels. A display name does not uniquely identify a site. Multiple points may be above each other. Preserve height and the entity references for research.
