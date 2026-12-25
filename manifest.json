@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 12355,
-    "sha256": "9ee665b46ecedb06826e539f33a30ec78210e2d81721de9705a76c6536d949dc"
+    "bytes": 12543,
+    "sha256": "dd7920cd6295a325948da54d8957120f855f3a457900ed01987d24b0b25d0931"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 7536,
-    "sha256": "be732c76528a7075b170d70c7d9e5ba1c26812b4d9428c6e0be567f4ba1ed433"
+    "bytes": 7651,
+    "sha256": "063689f65250a74b55109e2bbe3fd414ecac096a52fc9330c792740fba564d1c"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 22338,
-    "sha256": "af822a689658246a047263b6c097aa9da4dc433d0528ad8dcc4e6c62616e61fb"
+    "bytes": 22616,
+    "sha256": "ce150dae8cce05e8ea92c49c68a9f634d12387b7fba09ec0dace5e75eff4a5d9"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3870,6 +3870,14 @@
   "research/phone-cases.tsv": {
     "bytes": 4462,
     "sha256": "95adf68b892348fab5d6f366c83c977a3691165f51e3dc899e54a1badee7dc7a"
+  },
+  "research/phone-items.js": {
+    "bytes": 953,
+    "sha256": "8616a5f8fb0b308b754c708da62849771c780460eb0b042ebc2502b8b8eb413d"
+  },
+  "research/phone-items.tsv": {
+    "bytes": 754,
+    "sha256": "11873b71918328bc6c19d307c9dbac526bdcbd0d7b85f12fbc4219b027418add"
   },
   "research/phone-settings.js": {
     "bytes": 1231,

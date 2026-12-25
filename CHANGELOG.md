@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Phone inventory
+
+Matched nine character-specific inventory entries to their actual phone containers and slots. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Standout garage links
 
 Matched 233 model and preset pairs. Of 102 matching vehicle rows, one lacked a discovery entry. The sample includes related checkpoints and modified saves.

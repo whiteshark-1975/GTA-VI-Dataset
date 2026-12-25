@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Phone inventory](research/index.html#phone-items) · Compare physical ringtones, tints and backgrounds by owner.
+
 [Standout garage links](research/index.html#standout-links) · Match a saved garage preset to its separate compendium record.
 
 [Safehouse stock](research/index.html#safehouse-stock) · Compare food, drinks and supplies at the safehouse separately from pocket quantities.
