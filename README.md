@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Weapon store links](research/index.html#weapon-store-links) · [Weapon missing item slot leads](research/index.html#weapon-missing-item-slot-leads) · Weapon locations and component evidence
+
 [Garment shop links](research/index.html#garment-shop-links) · [Tree sources](research/index.html#tree-sources) · [Tree attributes](research/index.html#tree-attributes) · Wardrobe shop references
 
 [Base modset links](research/index.html#base-modset-links) · [Base modset options](research/index.html#base-modset-options) · [Direct spec options](research/index.html#direct-spec-options) · [Preset parts](research/index.html#preset-parts) · Base-spec option and dependency checks

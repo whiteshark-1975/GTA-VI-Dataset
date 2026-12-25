@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 20635,
-    "sha256": "f2f8fe85698ac8c0dfdf216bbdc1c52cc9b8c8bb6916b3f5d99ab47788d40346"
+    "bytes": 20951,
+    "sha256": "98f23f1088989fe6c7aedaeb03b9235fd3d1095961fea3910340d3cfeb2f117e"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 14616,
-    "sha256": "08d94252d363d8f8d478b25f3666e77fcdcaf19b43dad1d735708123be3b9f5e"
+    "bytes": 14809,
+    "sha256": "e0718dd61f4a4324d503a194b8a139e538e1408257380219c555bb584e33aafe"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 47854,
-    "sha256": "5f9905d918b68ea8713e4bb2842bf5cae111caeccf857b10db8bdefc60f9e40d"
+    "bytes": 48075,
+    "sha256": "01b48b568f9690ea32bfbf107f6341a6862642fd3ba982181bbe2dd66b13af22"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4412,12 +4412,12 @@
     "sha256": "16218b21211000d154b07094e7dcfad93df80696a43fc8fa4c607732d21214ff"
   },
   "research/weapon-missing-item-slot-leads.js": {
-    "bytes": 14529,
-    "sha256": "cb3b7078fcce3f60ce78a561aed0a39d636c60805f0193153a8da8be600f93a1"
+    "bytes": 16727,
+    "sha256": "c2cf1687fd5f6007570096e5455a59c49a53649b43bcdb913ad982ec2d117a57"
   },
   "research/weapon-missing-item-slot-leads.tsv": {
-    "bytes": 13202,
-    "sha256": "8c8baf29f226709762650142f5cf656b96069be47e915830993c58ad900faa30"
+    "bytes": 14940,
+    "sha256": "da43d1a29360ee81effaa463267658a4d33d08dd756d44dce7cd7d043391730e"
   },
   "research/persistent-character-identities.js": {
     "bytes": 815226,
@@ -4778,5 +4778,13 @@
   "research/tree-attributes.tsv": {
     "bytes": 4154501,
     "sha256": "89eea2f383253a17ac5c0d6c17f28305c1451956fcb3073e8e8e8d2d3fdfe470"
+  },
+  "research/weapon-store-links.js": {
+    "bytes": 3703,
+    "sha256": "0cf32e7c8ecffb63e31f5007dbd476e094b610119f517104e97f0aefa4c87e3d"
+  },
+  "research/weapon-store-links.tsv": {
+    "bytes": 3168,
+    "sha256": "6fa4508ce1e7380d15065e49ce64ff9fefadaa0b226cb33041e92f051305a688"
   }
 }

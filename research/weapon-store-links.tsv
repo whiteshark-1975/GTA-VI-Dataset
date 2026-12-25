@@ -1,0 +1,31 @@
+Source	Shop ID	Shop label	Node	Attribute	Item ID	Item lookup
+ammunation_ss_72_sg11352	7ec4ae6c	Phil's Ammu-Nation	40	weapon	298d4e30	weaponspec_autorifle_carbine_default
+ammunation_ss_72_sg11352	7ec4ae6c	Phil's Ammu-Nation	75	weapon	63900e61	weaponspec_revolver_magnum_default
+ammunation_tw3_05_sg11428	4109508e	Biff's Gun Supply	29	weapon	b0942fb7	weaponspec_revolver_civilian_default
+SHOOTINGRANGE_ID_24_SG79967	0736d435	Griffin Range	21	weapon	3b209582	weaponspec_smg_tactical_default
+ammunation_id_23d_sg10968	80ebe430	Black Eagle	45	weapon	5875b5dc	weaponspec_pistol_polymer_default
+ammunation_id_23d_sg10968	80ebe430	Black Eagle	49	weapon	2e40179c	weaponspec_shotgun_semiauto_default
+ammunation_tw4_30_sg11459	d52a9861	Woodhatch	51	weapon	6ee185ac	weaponspec_shotgun_double_default
+ammunation_nm_05_sg11111	823b1209	Iron & Oak	59	weapon	42a2194a	weaponspec_smg_combatpdw_default
+ammunation_nm_05_sg11111	823b1209	Iron & Oak	65	weapon	40c2bfb8	weaponspec_revolver_compact_default
+ammunation_ss_41_sg10648	89686deb	Vice City Firearms	34	weapon	817f229b	weaponspec_smg_machine_default
+ammunation_id_17_sg10954	5b8fd07c	Jackson Firearms	28	weapon	5ea6e528	weaponspec_smg_heavy_default
+ammunation_ds_11_sg10908	2c75f550	Tequesta Guns	25	weapon	241c85a2	weaponspec_smg_micro_default
+ammunation_fh_shl_04_sg94268	0127ed00	R. Willis Jr. Supplies	33	weapon	3db03763	weaponspec_sniper_hunter_default
+910303987dbe0b7c.zmt	82cde6f4	Big Shots	26	weapon	362c337e	weaponspec_pistol_military_default
+910303987dbe0b7c.zmt	82cde6f4	Big Shots	47	weapon	63701876	weaponspec_pistol_service_default
+ammunation_tw10_09b_sg8947	2623b466	Gellhorn Outfitters	35	weapon	3a7f4de1	weaponspec_shotgun_sbs_default
+ammunation_tr_abi_02_sg94028	70bc3bf3	Barrage Gun Supply	35	weapon	e685e32f	weaponspec_tacrifle_carbine_default
+ammunation_tw10_04b_sg8692	5cc43e9c	Pawn & Gun	9	weapon	73c0e6bd	weaponspec_shotgun_pumpaction_short
+ammunation_ma_mar_05_sg12775	5074f47c	Richardson Hunting	20	weapon	77080f3e	weaponspec_tacrifle_hunting_default
+ammunation_ss_21_sg11297	9c4d66a2	Martez Empeños	24	weapon	01b42dd9	weaponspec_autorifle_assault_short
+ammunation_lo_spl_06_sg13081	c55e8891	Tactical Outlet Guns	22	weapon	f238661c	weaponspec_shotgun_pumpaction_default
+ammunation_tw2_15_sg11410	82cde6f4	Big Shots	24	weapon	362c337e	weaponspec_pistol_military_default
+ammunation_tw2_15_sg11410	82cde6f4	Big Shots	45	weapon	63701876	weaponspec_pistol_service_default
+ammunation_dn_09_sg10839	55be5204	Quickscope	40	weapon	9fcad864	weaponspec_pistol_tactical_default
+ammunation_tw7_19_sg11490	712ee41c	Guns Aplenty!	17	weapon	13a8dc79	weaponspec_sniper_country_default
+ammunation_sn_45_sg11284	83348374	Vice City Gun & Pawn	10	weapon	a4c51aae	weaponspec_shotgun_combat_default
+SHOOTINGRANGE_LO_SHC_01_SG8789	cba70f0a	Rodgers Ranch	21	weapon	5dd5e66d	weaponspec_autorifle_assault_default
+ammunation_ky_34_sg11004	427fb3d8	Chuck's Tackle & Shot	37	weapon	a0f6d6a7	weaponspec_pistol_civilian_default
+ammunation_sb_15_sg11176	3f7dac1b	Prestige Firearms	29	weapon	1cdd313e	weaponspec_autorifle_bullpup_default
+ammunation_sn_15_sg11245	c2ed4340	Zenon's Pawn Shop	14	weapon	f6a49c8c	weaponspec_shotgun_sbs_short

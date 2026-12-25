@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Weapon locations and component evidence
+
+30 item nodes reference 28 actual gun specifications across 24 named shop labels. These associations appear with scene position records. They do not prove that the weapon is for sale, fitted or unlocked. The other 85 weapon references are state identifiers.
+
 ## 2026-12-25 - Wardrobe shop references
 
 69 item nodes reference 63 distinct garments at nine named shops. Require a unique clothing shop label in the document and an exact catalogue ID. Forty references use the item attribute and 29 use attribute 45194460. They describe location associations only. Two additional garment state IDs and five tattoo state IDs are separate from shop items. Ownership is determined by the inventory of the loaded save.
