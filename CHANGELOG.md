@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Story and activity identifiers
+
+A 24-byte entry starts with a 16-byte little-endian identifier followed by the four-byte ID and type. The main table identifies 4,412 entries across 26 repeated types. Adjacent runs contribute 42 more including 28 real estate entries. All 4,454 identifiers are distinct. 341 match other retained resources, including all 293 noninteractive events. One apparent aftermath ID (440d2da0) belongs to a run of eight-byte pairs and was excluded. The 1,739 indexed pairs are separate.
+
 ## 2026-12-25 - Typed inventory and saved unlock evidence
 
 The 4,076 LSCH documents contain 2,837,534 parsed structure records. Of 3,801,737 hash fields compared with inventory and saved unlock IDs, 20,702 occurrences matched. Grouping by document, structure, field and ID yields 12,600 relationships for 8,258 distinct IDs across 183 documents. This scan overlaps the earlier four-family comparison.

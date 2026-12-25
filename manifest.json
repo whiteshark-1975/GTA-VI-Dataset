@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 21713,
-    "sha256": "7a64278c271084aee6861206d845e9a6f9d394f72beaa307b13da901c1eb366e"
+    "bytes": 22240,
+    "sha256": "3124800650a297e8e795d3dafd27bf274fb3d0b0bb835a30b8aba7423ee4fc01"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 15222,
-    "sha256": "eb416b00d76e0bfbaffac98343002c68ce0e6d8d13511a6d4bfb58f8ce9c8596"
+    "bytes": 15620,
+    "sha256": "eeff4de8d7299b454ef2dfd577a5107f29503980e99179a44922dc944bbb14f7"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 49815,
-    "sha256": "4b718c20b1aa69e78a32c17e53188ba3afeb0939ed11cc8ccd927d6c14d50946"
+    "bytes": 51523,
+    "sha256": "62dfb5a33212a9a9b1762c4034dcda607bbfe03a4e721ddc5c260a9d46bd88b1"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4834,5 +4834,53 @@
   "research/schema-item-matches.tsv": {
     "bytes": 1873804,
     "sha256": "c4edb79d1fde48861e843562ad90cd4d6a735a6e24e0b5dd8ea6c966dc164f6e"
+  },
+  "research/other-payload-structure.js": {
+    "bytes": 6873,
+    "sha256": "d093afef1a5b0de52ab16867e011cf2a3ad04d7288aa2bfc3744b535f4f68e24"
+  },
+  "research/other-payload-structure.tsv": {
+    "bytes": 6498,
+    "sha256": "c70f828fd1290de8ba300f602c7304c54a8d5f7259393a8a1b06e50e704b7d3b"
+  },
+  "research/datb-type-index.js": {
+    "bytes": 995826,
+    "sha256": "afc5602c97c46fe2672da42661171105fce557a2960064c9608ba7a7b4d3b22b"
+  },
+  "research/datb-type-index.tsv": {
+    "bytes": 848139,
+    "sha256": "c21406c68ed2fc37c588aed551356350543e27b82e22253ce03c1ef767911a4d"
+  },
+  "research/datb-supplement.js": {
+    "bytes": 2590,
+    "sha256": "a3e4089f05629b4be925b5288f56d4ac089eaad1776219b0062e261c39d4378a"
+  },
+  "research/datb-supplement.tsv": {
+    "bytes": 2035,
+    "sha256": "044e5a7ff56b82b343c0d6702e5995295e06bee72af071be5c0be730e1cdcf35"
+  },
+  "research/datb-identities.js": {
+    "bytes": 501474,
+    "sha256": "721082c4d2e4fbc6c5f9afd160c986a23773d34086f42dca3261bc8e14de50dd"
+  },
+  "research/datb-identities.tsv": {
+    "bytes": 421245,
+    "sha256": "3743ba56d85c3d5c6a6f10d3a9863c93a61c1d74ee57295b1b2233b370c6afae"
+  },
+  "research/datb-stat-links.js": {
+    "bytes": 98225,
+    "sha256": "4a695fd27ac0d6f39f59ea0f480cec23cd9ae52e5cff7502cf1671dd8687725f"
+  },
+  "research/datb-stat-links.tsv": {
+    "bytes": 79098,
+    "sha256": "815ba9e330c92c56055d2d57d003babc555c00f4db2b53fa2d22ad19704d8ba4"
+  },
+  "research/heist-tree-links.js": {
+    "bytes": 21532,
+    "sha256": "d5b4956d0649d096ba482fb8db6db1dc593258e0e843d80720f84d9d8e84c833"
+  },
+  "research/heist-tree-links.tsv": {
+    "bytes": 16169,
+    "sha256": "a875f25717823dc7567eb1f5c86bb1453b31d25cab444f3273ff5fb3730de84e"
   }
 }

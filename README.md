@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Other payload structure](research/index.html#other-payload-structure) · [Datb type index](research/index.html#datb-type-index) · [Datb supplement](research/index.html#datb-supplement) · [Datb identities](research/index.html#datb-identities) · [Datb stat links](research/index.html#datb-stat-links) · [Heist tree links](research/index.html#heist-tree-links) · Story and activity identifiers
+
 [Schema records](research/index.html#schema-records) · [Schema item matches](research/index.html#schema-item-matches) · Typed inventory and saved unlock evidence
 
 [Activity aliases](research/index.html#activity-aliases) · [Result blocks](research/index.html#result-blocks) · [Exact overlaps](research/index.html#exact-overlaps) · [Guid links](research/index.html#guid-links) · Street racing result aliases
