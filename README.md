@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Chapter 1 house](research/index.html#house-repairs) · Compare the three paint branches and repair markers. [Conditional prices](research/index.html#conditional-prices) · Search by item, modifier or condition.
+
 [Phone inventory](research/index.html#phone-items) · Compare physical ringtones, tints and backgrounds by owner.
 
 [Standout garage links](research/index.html#standout-links) · Match a saved garage preset to its separate compendium record.

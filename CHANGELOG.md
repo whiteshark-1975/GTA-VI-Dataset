@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - House repairs and conditional prices
+
+Ten active tags compared across 14 checkpoints and the reference save. Matched 23,036 modifier links across 22,962 distinct items to unique base costs by tier and currency. All 74 dual links retain both IDs. No final charge or activation state is inferred.
+
 ## 2026-12-25 - Phone inventory
 
 Matched nine character-specific inventory entries to their actual phone containers and slots. The sample includes related checkpoints and modified saves.
