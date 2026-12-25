@@ -1,11 +1,85 @@
-Award ID	Target ID	Target lookup	All enabled and history on both	All off and neither history	Saves compared
-20a45dca	1d285cdb	property_ocean_beach_garage	4	15	19
-40ac0e57	d11302f8	property_salton_garage	4	15	19
-7e6fb4fa	4e3a9baf	fee_charge_vehicle_register_001	4	15	19
-7e6fb4fa	c5148b35	unlock_pay_and_spray_vehicle_registration	4	15	19
-83234ee2	1d2920c4	property_washington_beach_garage	4	15	19
-99b30669	62fe48a5	vehiclemod_phoenix_livery_classicbonetbird_redgold	3	16	19
-9c91777a	4b6dc92f	property_ambrosia_garage_tw3_22	4	15	19
-a2e37de1	9e77f306	fee_charge_remove_tracker_001	4	15	19
-a54e82b7	74113c00	fee_charge_remove_tracker_advanced_001	3	16	19
-f267257b	3ce76600	property_starlet_garage	4	15	19
+Award ID	Target ID	Target lookup	Display label	History recorded for	Enabled bytes	Matching enabled saves	Off and no history	Saves compared	Awards referencing this target	Tattoo offered to
+04465cee	ae51f438	garment_s01_shoessneakers_fr1_050_014	DWNPLY x Eris High Tops	Lucia	15	4	15	19	1	
+06a89dac	bedcd90f	cosmetic_s01_tattoo_personal_ch5_001_001	The Hand of Luck	Both	14	3	16	19	1	Jason
+0ddb0f1a	9f890bf4	cosmetic_s01_tattoo_award_racing_011_001_01	Boone Speedway	Lucia	14	3	16	19	1	Jason
+0ddb0f1a	abbb2458	cosmetic_s01_tattoo_award_racing_011_001_00	Boone Speedway	Lucia	14	3	16	19	1	Lucia
+1c25caaf	3499e239	garment_s01_shoessneakers_mr1_050_013	DWNPLY x Eris High Tops	Jason	15	4	15	19	3	
+20a45dca	1d285cdb	property_ocean_beach_garage	Garage	Both	15	4	15	19	2	
+234cb9fd	5b2cbd63	cosmetic_s01_tattoo_award_racing_001_001_01	Nagasaki SFB 1000	Lucia	14	3	16	19	1	Jason
+234cb9fd	68fbd901	cosmetic_s01_tattoo_award_racing_001_001_00	Nagasaki SFB 1000	Lucia	14	3	16	19	1	Lucia
+2602d422	0fe089e9	cosmetic_s01_tattoo_award_collectible_010_001_01	Mind Maze	Lucia	14	3	16	19	1	Jason
+2602d422	e7efba04	cosmetic_s01_tattoo_award_collectible_010_001_00	Mind Maze	Lucia	14	3	16	19	1	Lucia
+28729bae	5b2ab04d	cosmetic_s01_tattoo_award_shoot_002_001_00	Rodgers Ranch	Lucia	14	3	16	19	1	Lucia
+28729bae	6ae0cfb9	cosmetic_s01_tattoo_award_shoot_002_001_01	Rodgers Ranch	Lucia	14	3	16	19	1	Jason
+29aec1fe	9a02c28a	unlock_signature_hair		Jason	15	4	15	19	1	
+29aec1fe	cce8414e	groom_s01_hairbuzzcut_mr1_000_straight_l01_000	Induction Cut	Jason	14, 15	4	15	19	2	
+3c1aeb99	06efa773	cosmetic_s01_tattoo_award_racing_010_001_01	Heavy Hitter	Lucia	14	3	16	19	1	Jason
+3c1aeb99	312ffbf3	cosmetic_s01_tattoo_award_racing_010_001_00	Heavy Hitter	Lucia	14	3	16	19	1	Lucia
+40ac0e57	d11302f8	property_salton_garage	7th Avenue Garage	Both	15	4	15	19	2	
+435e7c01	095f2de5	cosmetic_s01_tattoo_personal_ch4_001_001_01	Against All Odds	Jason	14, 15	4	15	19	1	Jason
+435e7c01	2b8f7245	cosmetic_s01_tattoo_personal_ch4_001_001_00	Against All Odds	Jason	14, 15	4	15	19	1	Lucia
+46915c3a	421fea33	cosmetic_s01_tattoo_personal_ch1_003_001	Fly High, Flamingo 6	Both	14, 15	4	15	19	1	Jason
+4ec890f4	3a811293	cosmetic_s01_tattoo_award_racing_004_001_00	Dirty Mud Ride	Jason	14	3	16	19	1	Lucia
+4ec890f4	69a2f0d6	cosmetic_s01_tattoo_award_racing_004_001_01	Dirty Mud Ride	Jason	14	3	16	19	1	Jason
+599d0b74	a5acb241	cosmetic_s01_tattoo_personal_ch3_002_001_00	Martha & Lyle	Jason	14, 15	4	15	19	1	Lucia
+599d0b74	dfab263d	cosmetic_s01_tattoo_personal_ch3_002_001_01	Martha & Lyle	Jason	14, 15	4	15	19	1	Jason
+608c347b	4da591ec	cosmetic_s01_tattoo_award_racing_007_001_00	No Limits Biker	Jason	14	3	16	19	1	Lucia
+608c347b	77ec6679	cosmetic_s01_tattoo_award_racing_007_001_01	No Limits Biker	Jason	14	3	16	19	1	Jason
+61ed12f1	24d1f165	cosmetic_s01_tattoo_personal_ch1_001_001	Manhunt	Both	14, 15	4	15	19	1	Jason
+632356a0	6ad448ae	cosmetic_s01_tattoo_personal_ch5_007_001_01	Orca	Both	14	3	16	19	1	Jason
+632356a0	792e6562	cosmetic_s01_tattoo_personal_ch5_007_001_00	Orca	Both	14	3	16	19	1	Lucia
+678080df	2937fa56	cosmetic_s01_tattoo_personal_ch2_003_001_01	In This Life	Both	14	4	15	19	1	Jason
+678080df	bbf59fd3	cosmetic_s01_tattoo_personal_ch2_003_001_00	And The Next	Both	14	4	15	19	1	Lucia
+713ab18c	c4fc08bf	cosmetic_s01_tattoo_personal_ch1_002_001	Tommy	Both	14, 15	4	15	19	1	Jason
+7833883f	44ad5a70	cosmetic_s01_tattoo_award_collectible_025_001	The High Priestess Tarot	Jason	14	3	16	19	1	Lucia
+7833883f	d443bae2	cosmetic_s01_tattoo_award_collectible_001_001	The Tower Tarot	Jason	14	3	16	19	1	Jason
+7ce5322a	14013af3	cosmetic_s01_tattoo_award_coh_003_001	Exploder	Both	14	3	16	19	1	Jason
+7ce5322a	3967f6ca	cosmetic_s01_tattoo_award_coh_001_001	Demoness	Both	14	3	16	19	1	Jason
+7ce5322a	4403b1d5	cosmetic_s01_tattoo_award_coh_006_001	Demoness	Both	14	3	16	19	1	Lucia
+7ce5322a	7e57313a	cosmetic_s01_tattoo_award_coh_004_001	Circles of Hell Demon Boss	Both	14	3	16	19	1	Jason
+7ce5322a	c30edd03	cosmetic_s01_tattoo_award_coh_009_001	Circles of Hell Demon Boss	Both	14	3	16	19	1	Lucia
+7ce5322a	c96e3df0	cosmetic_s01_tattoo_award_coh_002_001	Demon Knight	Both	14	3	16	19	1	Jason
+7ce5322a	e8519fec	cosmetic_s01_tattoo_award_coh_008_001	Exploder	Both	14	3	16	19	1	Lucia
+7ce5322a	f82b5bf7	cosmetic_s01_tattoo_award_coh_007_001	Demon Knight	Both	14	3	16	19	1	Lucia
+7d650c8c	1fef3cbd	weaponspec_launched_rpg_default	Hauners H-AT	Both	14	3	16	19	3	
+7d650c8c	96a68870	ammo_launched_rpg	RPG Ammo	Both	14	3	16	19	3	
+7d650c8c	ba673de7	weaponkit_launched_rpg_001		Both	14	3	16	19	3	
+7e6fb4fa	4e3a9baf	fee_charge_vehicle_register_001		Both	15	4	15	19	2	
+7e6fb4fa	c5148b35	unlock_pay_and_spray_vehicle_registration		Both	15	4	15	19	2	
+80c531f3	f3187c1c	cosmetic_s01_tattoo_personal_mom_002_001	Mami	Lucia	14	3	16	19	1	Lucia
+83234ee2	1d2920c4	property_washington_beach_garage	Bonita Court Garage	Both	15	4	15	19	2	
+87be02e2	216ded8c	cosmetic_s01_tattoo_award_racing_003_001_01	The Race Begins	Jason	14	3	16	19	1	Jason
+87be02e2	651074d4	cosmetic_s01_tattoo_award_racing_003_001_00	The Race Begins	Jason	14	3	16	19	1	Lucia
+91cc18db	6a2b793f	cosmetic_s01_tattoo_personal_ch4_003_001	Fight Like a Girl	Both	14	3	16	19	1	Lucia
+96b8df4f	229a0ef7	cosmetic_s01_tattoo_personal_ch2_002_001	Target This	Both	14, 15	4	15	19	1	Jason
+99012745	7a742763	cosmetic_s01_tattoo_personal_ch4_002_001	Brothers	Both	14	3	16	19	1	Jason
+99b30669	62fe48a5	vehiclemod_phoenix_livery_classicbonetbird_redgold	Phoenix Reborn	Both	15	3	16	19	1	
+9b4e46f5	7e562568	cosmetic_s01_tattoo_personal_ch5_004_001_01	Hold Fast	Both	14	3	16	19	1	Jason
+9b4e46f5	8468e81d	cosmetic_s01_tattoo_personal_ch5_003_001_01	Cuts Like a Knife	Both	14	3	16	19	1	Jason
+9b4e46f5	984d8fe6	cosmetic_s01_tattoo_personal_ch5_003_001_00	Imperfect Match	Both	14	3	16	19	1	Lucia
+9b4e46f5	9b415f3e	cosmetic_s01_tattoo_personal_ch5_004_001_00	Hold Steady	Both	14	3	16	19	1	Lucia
+9c91777a	4b6dc92f	property_ambrosia_garage_tw3_22	Store n' Bolt	Both	15	4	15	19	1	
+a2e37de1	9e77f306	fee_charge_remove_tracker_001	Remove Standard Tracker	Both	15	4	15	19	2	
+a3d83582	ae3555cf	groom_s01_hairbob_fr1_006_wavy_l06_000	Cecilia Chop	Lucia	14, 15	4	15	19	2	
+a445afa2	d9fa7d43	cosmetic_s01_tattoo_award_mkultra_002_001	Brainwashed	Lucia	14	3	16	19	1	Lucia
+a445afa2	fc49f8a5	cosmetic_s01_tattoo_award_mkultra_001_001	Brainwashed	Lucia	14	3	16	19	1	Jason
+a4f27bc2	5f9a46c5	cosmetic_s01_tattoo_personal_ch2_001_001	Tomás	Both	14, 15	4	15	19	1	Lucia
+a54e82b7	74113c00	fee_charge_remove_tracker_advanced_001	Remove Advanced Tracker	Both	15	3	16	19	1	
+a910e27a	ea218cf3	cosmetic_s01_tattoo_personal_ch5_002_001	Liquor is Quicker	Both	14	3	16	19	1	Lucia
+b84b4abf	0274b368	cosmetic_s01_tattoo_award_shoot_003_001_01	Griffin Range Master	Both	14	3	16	19	1	Jason
+b84b4abf	f80a9e94	cosmetic_s01_tattoo_award_shoot_003_001_00	Griffin Range Master	Both	14	3	16	19	1	Lucia
+bfa30fa2	66cce573	cosmetic_s01_tattoo_personal_ch5_006_001	Lucia	Both	14	3	16	19	1	Jason
+c6746711	0b405a7c	cosmetic_s01_tattoo_award_shoot_001_001_01	Griffin Range Adept	Both	14	3	16	19	1	Jason
+c6746711	1d4dfe97	cosmetic_s01_tattoo_award_shoot_001_001_00	Griffin Range Adept	Both	14	3	16	19	1	Lucia
+c67ce532	102e3dbe	cosmetic_s01_tattoo_personal_ch3_001_001_01	Flyin' Brian	Lucia	14, 15	4	15	19	1	Jason
+c67ce532	dddd591d	cosmetic_s01_tattoo_personal_ch3_001_001_00	Flyin' Brian	Lucia	14, 15	4	15	19	1	Lucia
+ce1aac91	abf688fb	cosmetic_s01_tattoo_personal_ch5_005_001	J	Both	14	3	16	19	1	Lucia
+d076144d	addbd1ab	cosmetic_s01_tattoo_award_racing_002_001_01	No Prep Stunts	Jason	14	3	16	19	1	Jason
+d076144d	bee973c6	cosmetic_s01_tattoo_award_racing_002_001_00	No Prep Stunts	Jason	14	3	16	19	1	Lucia
+f267257b	3ce76600	property_starlet_garage	Mitchel Auto Center	Both	15	4	15	19	1	
+f50cdd7a	85e73362	cosmetic_s01_tattoo_award_racing_005_001_01	Progen Emerus	Jason	14	3	16	19	1	Jason
+f50cdd7a	94b1d0f7	cosmetic_s01_tattoo_award_racing_005_001_00	Progen Emerus	Jason	14	3	16	19	1	Lucia
+fc7943bc	677c9aaf	cosmetic_s01_tattoo_award_shoot_004_001_01	Rodgers Ranger	Lucia	14	3	16	19	1	Jason
+fc7943bc	e9a61f04	cosmetic_s01_tattoo_award_shoot_004_001_00	Rodgers Ranger	Lucia	14	3	16	19	1	Lucia
+febaf0d6	9ee734db	cosmetic_s01_tattoo_award_racing_006_001_01	Bravado Buffalo	Lucia	14	3	16	19	1	Jason
+febaf0d6	aca8d05e	cosmetic_s01_tattoo_award_racing_006_001_00	Bravado Buffalo	Lucia	14	3	16	19	1	Lucia

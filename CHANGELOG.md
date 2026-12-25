@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Award history by character
+
+Expanded the nine shared awards to 49 by comparing the three availability bits separately from the low bit and matching each character independently. Twelve histories occurred for Lucia only, ten for Jason only and 27 for both. Related and modified saves are included.
+
 ## 2026-12-25 - Paired awards
 
 Matched nine unlock awards with exactly one record per character when enabled and none when disabled. The sample includes related checkpoints and modified saves.
