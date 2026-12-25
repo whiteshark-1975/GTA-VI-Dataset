@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 19639,
-    "sha256": "484dd9a0f589288bd39440a8ec59f006abded1522b518cbdc70ab8bc4c6b6f35"
+    "bytes": 20183,
+    "sha256": "2bf0af5dda860d44d1b10c96ade75cd4740ad71c507e4aba529f670d6f1cfbc3"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 14130,
-    "sha256": "437681aeabf6e72687b2c7a723dbc07ba328b41be7aacb69da4d383506ea90bf"
+    "bytes": 14416,
+    "sha256": "2a4eae79fd32924454fdc7648268f687cf853e2f9adda68c18a04153169c1745"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 45820,
-    "sha256": "548fb37a5b19d96e70c74b2ea3646bf3e8ede3ae5bd2a30d4c99932ac253aeec"
+    "bytes": 47042,
+    "sha256": "dc6ea0a702b1af4046c31738438a0eb66835feb08372582acd6e866cf2098aad"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4722,5 +4722,37 @@
   "research/drp-spec-mod-compatibility.tsv": {
     "bytes": 38330407,
     "sha256": "9dcbe4e6ae56ac58a39a8f33d734b9336ae8f81123604e539c2f176c1b23ae19"
+  },
+  "research/base-modset-links.js": {
+    "bytes": 476928,
+    "sha256": "ff6ce047090381db0568146c8aa993684767af9f49c63a87f8dcb8254c76bec2"
+  },
+  "research/base-modset-links.tsv": {
+    "bytes": 473151,
+    "sha256": "7ec70f5f86be9f0f7226c2f9f6d39b81a2e1a817cb7a558feb78c072d76253aa"
+  },
+  "research/base-modset-options.js": {
+    "bytes": 34081,
+    "sha256": "49aed1396c9143216ea1a906ebf9aebdf0020215b5b8f1a01d4ede709978f01c"
+  },
+  "research/base-modset-options.tsv": {
+    "bytes": 29614,
+    "sha256": "1442059fb70998870ef882a11ded50a9ccbe8b95ac452e1148680c3166e5cd90"
+  },
+  "research/direct-spec-options.js": {
+    "bytes": 11547,
+    "sha256": "ab2f6c7fa357e4eb25d9bdc62f59fb5e1f6152042a53ff3dde0f221847aa2b1f"
+  },
+  "research/direct-spec-options.tsv": {
+    "bytes": 9408,
+    "sha256": "2a9693b813b97ba2c3704069ae5be80e3ec24301907c0e1b9cb2e3bc6a7b5819"
+  },
+  "research/preset-parts.js": {
+    "bytes": 4496199,
+    "sha256": "2f0b3a62fdfc72a31b519707c21506afb60eb48f65fdca55b84e20689ec135b7"
+  },
+  "research/preset-parts.tsv": {
+    "bytes": 4457360,
+    "sha256": "1b7e1e1afaf8d157d4dd3db51c498c91aa4168221ef6a365833b35cfabcce6d3"
   }
 }

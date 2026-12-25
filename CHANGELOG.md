@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Base-spec option and dependency checks
+
+The consolidated spec table contains 478,315 relationships. There are 51,787 additional verified slot relationships from directly linked modsets on 266 base models, covering 368 distinct mods. These require the same mod in every applicable variant, one unconditional enabled path, an exact slot with existing editor support and a catalogue-confirmed engine item. Preserve separate spec-level conditions. The 48,899 stitching relationships describe 237 colours reused on multiple models.
+
 ## 2026-12-25 - Direct vehicle construction and compatibility evidence
 
 The 1,941 0DRP payloads contain 367 unique specs and 3,879 explicit presets after matching both copies of every definition. All 184 prior standout constructions reproduce the same ordered parts after status and tracker exclusions. The engine stock child builder matches the wear and trunk tuples of all 184, including the 56 empty tuples.
