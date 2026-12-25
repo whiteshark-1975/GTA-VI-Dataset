@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Savings interest](research/index.html#savings-interest) · Trace each savings threshold to the interest award and its specific modifier.
+
 [Phone cases](research/index.html#phone-cases) · Compare 44 designs and the character-specific tags that identify their owners.
 
 [Tool inventory evidence](research/index.html#tool-slots) · Compare 24 tool definitions with physical inventory observations.

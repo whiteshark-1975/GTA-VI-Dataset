@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Savings interest
+
+Linked the six balance conditions for the savings interest award to their modifiers. The seventh modifier has no balance range.
+
 ## 2026-12-25 - Phone cases
 
 Matched 44 case definitions to the phone case slot. Both defaults occur in saves. The other 42 are catalogue entries with base prices.
