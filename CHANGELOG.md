@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Social post captions
+
+Matched 1,954 post names to their English caption IDs using the _caption suffix. All 60 newly matched snippets include one unambiguous English result each.
+
 ## 2026-12-25 - Indexed IDs
 
 Matched 18,988 nonzero references to 3,774 distinct ID pairs. Of these, 1,347 have matching lookups, 88 have only a 32-bit name and 2,339 have no name on either side.
