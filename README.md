@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Availability evidence](research/index.html#availability-evidence) · Compare 585 award targets across 19 snapshots, including 208 clothing and accessory flags.
+
 [Paired awards](research/index.html#paired-awards) · Compare saved availability and character-specific award records across 19 saves.
 
 [Savings interest](research/index.html#savings-interest) · Trace each savings threshold to the interest award and its specific modifier.

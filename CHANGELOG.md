@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Availability evidence
+
+Cross-referenced all 585 varying targets of three-bit availability rules against 19 snapshots. The sample includes related checkpoints and modified saves. Values describe individual flags, not proof of purchase or story access.
+
 ## 2026-12-25 - Award history by character
 
 Expanded the nine shared awards to 49 by comparing the three availability bits separately from the low bit and matching each character independently. Twelve histories occurred for Lucia only, ten for Jason only and 27 for both. Related and modified saves are included.

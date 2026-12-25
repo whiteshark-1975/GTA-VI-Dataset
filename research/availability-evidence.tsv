@@ -1,0 +1,586 @@
+Item ID	Family	Display label	Item lookup	Clothing wearer	Availability award IDs	Observed byte and count	No unique row	Early save	999%
+57bd498f	ammo	Grenade Launcher Ammo	ammo_launched_grenade		08f523cb, 42f8e4be, 97cfc919, ce1670ce, fb6b7132	0 x 15, 14 x 4	0	0	14
+96a68870	ammo	RPG Ammo	ammo_launched_rpg		08f523cb, 7d650c8c, fb6b7132	0 x 16, 14 x 3	0	0	14
+e3c07ceb	character	Bathrobe	character_player_outfit_robes_001		63eeb1cd, 80c046da, 893aa6cd, a7328fcc	0 x 15, 14 x 3, 15 x 1	0	0	14
+014e455e	cosmetic	Yellowfin Tuna	cosmetic_s01_tattoo_award_fishing_003_001_01		ea4a77f9	0 x 16, 14 x 3	0	0	14
+0274b368	cosmetic	Griffin Range Master	cosmetic_s01_tattoo_award_shoot_003_001_01		b84b4abf	0 x 16, 14 x 3	0	0	14
+034eba97	cosmetic	Orange-Purple Neon Cat Eye	cosmetic_mpr_gen_facefull_00036		de72fd90, fb6b7132	0 x 16, 15 x 3	0	0	15
+0366c929	cosmetic	Mandala Portrait	cosmetic_s01_tattoo_award_gym_002_001		3e99469f	0 x 15, 14 x 3, 15 x 1	0	0	14
+06efa773	cosmetic	Heavy Hitter	cosmetic_s01_tattoo_award_racing_010_001_01		3c1aeb99	0 x 16, 14 x 3	0	0	14
+095f2de5	cosmetic	Against All Odds	cosmetic_s01_tattoo_personal_ch4_001_001_01		435e7c01	0 x 15, 14 x 3, 15 x 1	0	0	14
+09e8ad42	cosmetic	Evolution Sculpture	cosmetic_s01_tattoo_award_gym_001_001		3e99469f	0 x 15, 14 x 3, 15 x 1	0	0	14
+0b405a7c	cosmetic	Griffin Range Adept	cosmetic_s01_tattoo_award_shoot_001_001_01		c6746711	0 x 16, 14 x 3	0	0	14
+0de8325e	cosmetic	Fairyland Forest Gnome	cosmetic_s01_tattoo_award_collectible_014_001		7d7f11be	0 x 16, 14 x 3	0	0	14
+0fe089e9	cosmetic	Mind Maze	cosmetic_s01_tattoo_award_collectible_010_001_01		2602d422	0 x 16, 14 x 3	0	0	14
+102e3dbe	cosmetic	Flyin' Brian	cosmetic_s01_tattoo_personal_ch3_001_001_01		c67ce532	0 x 15, 14 x 3, 15 x 1	0	0	14
+10dd7bdb	cosmetic	Seductive Mermaid	cosmetic_s01_tattoo_award_collectible_006_001		afcff777	0 x 16, 14 x 3	0	0	14
+125e4a37	cosmetic	Significant Other	cosmetic_s01_tattoo_award_partner_001_001		ee44cddc, fb6b7132	0 x 16, 14 x 3	0	0	14
+137f69c0	cosmetic	Yellowfin Tuna	cosmetic_s01_tattoo_award_fishing_003_001_00		ea4a77f9	0 x 16, 14 x 3	0	0	14
+14013af3	cosmetic	Exploder	cosmetic_s01_tattoo_award_coh_003_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+1d4dfe97	cosmetic	Griffin Range Adept	cosmetic_s01_tattoo_award_shoot_001_001_00		c6746711	0 x 16, 14 x 3	0	0	14
+216ded8c	cosmetic	The Race Begins	cosmetic_s01_tattoo_award_racing_003_001_01		87be02e2	0 x 16, 14 x 3	0	0	14
+229a0ef7	cosmetic	Target This	cosmetic_s01_tattoo_personal_ch2_002_001		96b8df4f	0 x 15, 14 x 3, 15 x 1	0	0	14
+23a9fb35	cosmetic	Diamond Adorned Pink Cat Eye	cosmetic_mpr_gen_facefull_00030		e8bd1224, fb6b7132	0 x 16, 15 x 3	0	0	15
+24d1f165	cosmetic	Manhunt	cosmetic_s01_tattoo_personal_ch1_001_001		61ed12f1	0 x 15, 14 x 3, 15 x 1	0	0	14
+2937fa56	cosmetic	In This Life	cosmetic_s01_tattoo_personal_ch2_003_001_01		678080df	0 x 15, 14 x 4	0	0	14
+2a2657a0	cosmetic	Mahi Mahi	cosmetic_s01_tattoo_award_fishing_004_001_00		9f1e61a2	0 x 16, 14 x 3	0	0	14
+2b721dd4	cosmetic	Beached Cargo	cosmetic_s01_tattoo_award_collectible_017_001_01		451020dd	0 x 16, 14 x 3	0	0	14
+2b8f7245	cosmetic	Against All Odds	cosmetic_s01_tattoo_personal_ch4_001_001_00		435e7c01	0 x 15, 14 x 3, 15 x 1	0	0	14
+2d1479a3	cosmetic	Significant Other	cosmetic_s01_tattoo_award_partner_002_001		ee44cddc, fb6b7132	0 x 16, 14 x 3	0	0	14
+2de69034	cosmetic	Fishing Hooks	cosmetic_s01_tattoo_award_fishing_001_001		2b4879ec	0 x 16, 14 x 3	0	0	14
+312ffbf3	cosmetic	Heavy Hitter	cosmetic_s01_tattoo_award_racing_010_001_00		3c1aeb99	0 x 16, 14 x 3	0	0	14
+3967f6ca	cosmetic	Demoness	cosmetic_s01_tattoo_award_coh_001_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+3a811293	cosmetic	Dirty Mud Ride	cosmetic_s01_tattoo_award_racing_004_001_00		4ec890f4	0 x 16, 14 x 3	0	0	14
+3d0f4686	cosmetic	Women From Venus	cosmetic_s01_tattoo_award_collectible_020_001		ea6a6b57	0 x 16, 14 x 3	0	0	14
+3ec75579	cosmetic	Glide or Die Hovercraft	cosmetic_s01_tattoo_award_collectible_011_001_00		2590e2c3	0 x 16, 14 x 3	0	0	14
+421fea33	cosmetic	Fly High, Flamingo 6	cosmetic_s01_tattoo_personal_ch1_003_001		46915c3a	0 x 15, 14 x 3, 15 x 1	0	0	14
+4403b1d5	cosmetic	Demoness	cosmetic_s01_tattoo_award_coh_006_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+44ad5a70	cosmetic	The High Priestess Tarot	cosmetic_s01_tattoo_award_collectible_025_001		7833883f	0 x 16, 14 x 3	0	0	14
+4971d02c	cosmetic	Tarpon	cosmetic_s01_tattoo_award_fishing_005_001_00		94db4d1c	0 x 16, 14 x 3	0	0	14
+4da591ec	cosmetic	No Limits Biker	cosmetic_s01_tattoo_award_racing_007_001_00		608c347b	0 x 16, 14 x 3	0	0	14
+4f94b655	cosmetic	Backyard Wrestler Belt	cosmetic_s01_tattoo_award_collectible_012_001		9020b6c5	0 x 16, 14 x 3	0	0	14
+555b89ff	cosmetic	Humanatee	cosmetic_s01_tattoo_award_collectible_026_001		afcff777	0 x 16, 14 x 3	0	0	14
+575131f5	cosmetic	Mahi Mahi	cosmetic_s01_tattoo_award_fishing_004_001_01		9f1e61a2	0 x 16, 14 x 3	0	0	14
+5b2ab04d	cosmetic	Rodgers Ranch	cosmetic_s01_tattoo_award_shoot_002_001_00		28729bae	0 x 16, 14 x 3	0	0	14
+5b2cbd63	cosmetic	Nagasaki SFB 1000	cosmetic_s01_tattoo_award_racing_001_001_01		234cb9fd	0 x 16, 14 x 3	0	0	14
+5f9a46c5	cosmetic	Tomás	cosmetic_s01_tattoo_personal_ch2_001_001		a4f27bc2	0 x 15, 14 x 3, 15 x 1	0	0	14
+63d05de5	cosmetic	Vice City Narcos	cosmetic_s01_tattoo_award_bball_003_001_00		839406b4	0 x 16, 14 x 3	0	0	14
+64e9ce3f	cosmetic	Vice City Monster Sculpture	cosmetic_s01_tattoo_award_collectible_002_001_00		e6e16599	0 x 16, 14 x 3	0	0	14
+651074d4	cosmetic	The Race Begins	cosmetic_s01_tattoo_award_racing_003_001_00		87be02e2	0 x 16, 14 x 3	0	0	14
+66cce573	cosmetic	Lucia	cosmetic_s01_tattoo_personal_ch5_006_001		bfa30fa2	0 x 16, 14 x 3	0	0	14
+677c9aaf	cosmetic	Rodgers Ranger	cosmetic_s01_tattoo_award_shoot_004_001_01		fc7943bc	0 x 16, 14 x 3	0	0	14
+68fbd901	cosmetic	Nagasaki SFB 1000	cosmetic_s01_tattoo_award_racing_001_001_00		234cb9fd	0 x 16, 14 x 3	0	0	14
+69a2f0d6	cosmetic	Dirty Mud Ride	cosmetic_s01_tattoo_award_racing_004_001_01		4ec890f4	0 x 16, 14 x 3	0	0	14
+6a2b793f	cosmetic	Fight Like a Girl	cosmetic_s01_tattoo_personal_ch4_003_001		91cc18db	0 x 16, 14 x 3	0	0	14
+6ad448ae	cosmetic	Orca	cosmetic_s01_tattoo_personal_ch5_007_001_01		632356a0	0 x 16, 14 x 3	0	0	14
+6ae0cfb9	cosmetic	Rodgers Ranch	cosmetic_s01_tattoo_award_shoot_002_001_01		28729bae	0 x 16, 14 x 3	0	0	14
+6b2b262a	cosmetic	Gothic Garnet	cosmetic_mpr_gen_facefull_00125		b22124ed, fb6b7132	0 x 16, 15 x 3	0	0	15
+6b9e2714	cosmetic	Pop Star	cosmetic_mpr_gen_facefull_00127		ab1116f9, fb6b7132	0 x 16, 15 x 3	0	0	15
+747a2e80	cosmetic		cosmetic_mpr_gen_facefull_00177		ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
+77ec6679	cosmetic	No Limits Biker	cosmetic_s01_tattoo_award_racing_007_001_01		608c347b	0 x 16, 14 x 3	0	0	14
+792e6562	cosmetic	Orca	cosmetic_s01_tattoo_personal_ch5_007_001_00		632356a0	0 x 16, 14 x 3	0	0	14
+7a742763	cosmetic	Brothers	cosmetic_s01_tattoo_personal_ch4_002_001		99012745	0 x 16, 14 x 3	0	0	14
+7c3bcebb	cosmetic	Zombie Deer	cosmetic_s01_tattoo_award_collectible_003_001_01		9a66cca5	0 x 16, 14 x 3	0	0	14
+7da64b20	cosmetic	Tiger Eyes	cosmetic_mpr_gen_facefull_00126		b8ceb274, fb6b7132	0 x 16, 15 x 3	0	0	15
+7e562568	cosmetic	Hold Fast	cosmetic_s01_tattoo_personal_ch5_004_001_01		9b4e46f5	0 x 16, 14 x 3	0	0	14
+7e57313a	cosmetic	Circles of Hell Demon Boss	cosmetic_s01_tattoo_award_coh_004_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+7f7d4848	cosmetic	Wandering Cowgirl	cosmetic_s01_tattoo_award_collectible_023_001		36b18420	0 x 16, 14 x 3	0	0	14
+83faae71	cosmetic	Home Street Home	cosmetic_s01_tattoo_award_collectible_007_001_01		bbb50f11	0 x 16, 14 x 3	0	0	14
+8468e81d	cosmetic	Cuts Like a Knife	cosmetic_s01_tattoo_personal_ch5_003_001_01		9b4e46f5	0 x 16, 14 x 3	0	0	14
+85e73362	cosmetic	Progen Emerus	cosmetic_s01_tattoo_award_racing_005_001_01		f50cdd7a	0 x 16, 14 x 3	0	0	14
+8b696d16	cosmetic	Zombie Deer	cosmetic_s01_tattoo_award_collectible_003_001_00		9a66cca5	0 x 16, 14 x 3	0	0	14
+8da6a7f3	cosmetic	Wandering Cowboy	cosmetic_s01_tattoo_award_collectible_016_001		36b18420	0 x 16, 14 x 3	0	0	14
+90075cfa	cosmetic	Los Santos Panic	cosmetic_s01_tattoo_award_bball_002_001_01		839406b4	0 x 16, 14 x 3	0	0	14
+914a067e	cosmetic	Circles of Hell Skull	cosmetic_s01_tattoo_award_coh_005_001		c3569e84	0 x 16, 14 x 3	0	0	14
+94b1d0f7	cosmetic	Progen Emerus	cosmetic_s01_tattoo_award_racing_005_001_00		f50cdd7a	0 x 16, 14 x 3	0	0	14
+97aff64e	cosmetic	Beached Cargo	cosmetic_s01_tattoo_award_collectible_017_001_00		451020dd	0 x 16, 14 x 3	0	0	14
+984d8fe6	cosmetic	Imperfect Match	cosmetic_s01_tattoo_personal_ch5_003_001_00		9b4e46f5	0 x 16, 14 x 3	0	0	14
+986ac71d	cosmetic	Vice City Narcos	cosmetic_s01_tattoo_award_bball_003_001_01		839406b4	0 x 16, 14 x 3	0	0	14
+98ca1281	cosmetic	Barracuda	cosmetic_s01_tattoo_award_fishing_002_001_01		c2582815	0 x 16, 14 x 3	0	0	14
+9b415f3e	cosmetic	Hold Steady	cosmetic_s01_tattoo_personal_ch5_004_001_00		9b4e46f5	0 x 16, 14 x 3	0	0	14
+9c22c26c	cosmetic	Men From Mars	cosmetic_s01_tattoo_award_collectible_013_001		ea6a6b57	0 x 16, 14 x 3	0	0	14
+9c3008dc	cosmetic	Luchadora	cosmetic_s01_tattoo_award_collectible_019_001		9020b6c5	0 x 16, 14 x 3	0	0	14
+9ee734db	cosmetic	Bravado Buffalo	cosmetic_s01_tattoo_award_racing_006_001_01		febaf0d6	0 x 16, 14 x 3	0	0	14
+9f890bf4	cosmetic	Boone Speedway	cosmetic_s01_tattoo_award_racing_011_001_01		0ddb0f1a	0 x 16, 14 x 3	0	0	14
+a0e11195	cosmetic	Sunset Blush	cosmetic_mpr_gen_facefull_00124		cc60596b, fb6b7132	0 x 16, 15 x 3	0	0	15
+a57bcf66	cosmetic	Vice City Monster Sculpture	cosmetic_s01_tattoo_award_collectible_002_001_01		e6e16599	0 x 16, 14 x 3	0	0	14
+a5acb241	cosmetic	Martha & Lyle	cosmetic_s01_tattoo_personal_ch3_002_001_00		599d0b74	0 x 15, 14 x 3, 15 x 1	0	0	14
+ab53b5d7	cosmetic	Pool Shark	cosmetic_s01_tattoo_award_pool_001_001_01		e8da3080	0 x 16, 14 x 3	0	0	14
+abbb2458	cosmetic	Boone Speedway	cosmetic_s01_tattoo_award_racing_011_001_00		0ddb0f1a	0 x 16, 14 x 3	0	0	14
+abf688fb	cosmetic	J	cosmetic_s01_tattoo_personal_ch5_005_001		ce1aac91	0 x 16, 14 x 3	0	0	14
+aca8d05e	cosmetic	Bravado Buffalo	cosmetic_s01_tattoo_award_racing_006_001_00		febaf0d6	0 x 16, 14 x 3	0	0	14
+ad25f996	cosmetic	Candy Fish	cosmetic_s01_tattoo_award_fishing_006_001_00		fcf19d3f	0 x 16, 14 x 3	0	0	14
+addbd1ab	cosmetic	No Prep Stunts	cosmetic_s01_tattoo_award_racing_002_001_01		d076144d	0 x 16, 14 x 3	0	0	14
+b15da55d	cosmetic	Circles of Hell Skull	cosmetic_s01_tattoo_award_coh_010_001		c3569e84	0 x 16, 14 x 3	0	0	14
+b43b1d65	cosmetic	The Freedom Raft	cosmetic_s01_tattoo_award_collectible_008_001_00		8db9b233	0 x 16, 14 x 3	0	0	14
+b7134f13	cosmetic	Barracuda	cosmetic_s01_tattoo_award_fishing_002_001_00		c2582815	0 x 16, 14 x 3	0	0	14
+b9105150	cosmetic	Pool Shark	cosmetic_s01_tattoo_award_pool_001_001_00		e8da3080	0 x 16, 14 x 3	0	0	14
+bbf59fd3	cosmetic	And The Next	cosmetic_s01_tattoo_personal_ch2_003_001_00		678080df	0 x 15, 14 x 4	0	0	14
+bedcd90f	cosmetic	The Hand of Luck	cosmetic_s01_tattoo_personal_ch5_001_001		06a89dac	0 x 16, 14 x 3	0	0	14
+bee973c6	cosmetic	No Prep Stunts	cosmetic_s01_tattoo_award_racing_002_001_00		d076144d	0 x 16, 14 x 3	0	0	14
+bf2b17c7	cosmetic	Tee'd Off Dino	cosmetic_s01_tattoo_award_collectible_009_001_00		a412dee5	0 x 16, 14 x 3	0	0	14
+c0e7ad57	cosmetic	Graffiti Point	cosmetic_s01_tattoo_award_collectible_027_001		41e61ba1	0 x 16, 14 x 3	0	0	14
+c1393f5d	cosmetic	Los Santos Panic	cosmetic_s01_tattoo_award_bball_002_001_00		839406b4	0 x 16, 14 x 3	0	0	14
+c2c3ba76	cosmetic	The Freedom Raft	cosmetic_s01_tattoo_award_collectible_008_001_01		8db9b233	0 x 16, 14 x 3	0	0	14
+c30edd03	cosmetic	Circles of Hell Demon Boss	cosmetic_s01_tattoo_award_coh_009_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+c45dd88e	cosmetic	Smoky Blue	cosmetic_mpr_gen_facefull_00122		04e54a74, fb6b7132	0 x 16, 15 x 3	0	0	15
+c4fc08bf	cosmetic	Tommy	cosmetic_s01_tattoo_personal_ch1_002_001		713ab18c	0 x 15, 14 x 3, 15 x 1	0	0	14
+c96e3df0	cosmetic	Demon Knight	cosmetic_s01_tattoo_award_coh_002_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+ce36d9c4	cosmetic	Tarpon	cosmetic_s01_tattoo_award_fishing_005_001_01		94db4d1c	0 x 16, 14 x 3	0	0	14
+cf4cfa33	cosmetic	One Life, One Love	cosmetic_s01_tattoo_award_collectible_022_001		b2547b68	0 x 16, 14 x 3	0	0	14
+d443bae2	cosmetic	The Tower Tarot	cosmetic_s01_tattoo_award_collectible_001_001		7833883f	0 x 16, 14 x 3	0	0	14
+d4444e29	cosmetic	The Bridge to Enlightenment	cosmetic_s01_tattoo_award_collectible_004_001_01		883b284e	0 x 16, 14 x 3	0	0	14
+d558e750	cosmetic	Fishing Slogans	cosmetic_s01_tattoo_award_fishing_007_001		2b4879ec	0 x 16, 14 x 3	0	0	14
+d60e4b04	cosmetic	Fairyland Forest Gnome	cosmetic_s01_tattoo_award_collectible_021_001		7d7f11be	0 x 16, 14 x 3	0	0	14
+d7286217	cosmetic		cosmetic_mpr_gen_facefull_00037		1727eef9, fb6b7132	0 x 16, 15 x 3	0	0	15
+d74b5511	cosmetic	Home Street Home	cosmetic_s01_tattoo_award_collectible_007_001_00		bbb50f11	0 x 16, 14 x 3	0	0	14
+d9eb8871	cosmetic	San Andreas Knights	cosmetic_s01_tattoo_award_bball_001_001_01		839406b4	0 x 16, 14 x 3	0	0	14
+d9fa7d43	cosmetic	Brainwashed	cosmetic_s01_tattoo_award_mkultra_002_001		a445afa2	0 x 16, 14 x 3	0	0	14
+da90546a	cosmetic	Candy Fish	cosmetic_s01_tattoo_award_fishing_006_001_01		fcf19d3f	0 x 16, 14 x 3	0	0	14
+dcc5a958	cosmetic	Even Death Can't Part Us	cosmetic_s01_tattoo_award_collectible_015_001		b2547b68	0 x 16, 14 x 3	0	0	14
+dddd591d	cosmetic	Flyin' Brian	cosmetic_s01_tattoo_personal_ch3_001_001_00		c67ce532	0 x 15, 14 x 3, 15 x 1	0	0	14
+de8a62b5	cosmetic	The Bridge to Enlightenment	cosmetic_s01_tattoo_award_collectible_004_001_00		883b284e	0 x 16, 14 x 3	0	0	14
+dfab263d	cosmetic	Martha & Lyle	cosmetic_s01_tattoo_personal_ch3_002_001_01		599d0b74	0 x 15, 14 x 3, 15 x 1	0	0	14
+e7efba04	cosmetic	Mind Maze	cosmetic_s01_tattoo_award_collectible_010_001_00		2602d422	0 x 16, 14 x 3	0	0	14
+e8519fec	cosmetic	Exploder	cosmetic_s01_tattoo_award_coh_008_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+e9a61f04	cosmetic	Rodgers Ranger	cosmetic_s01_tattoo_award_shoot_004_001_00		fc7943bc	0 x 16, 14 x 3	0	0	14
+ea218cf3	cosmetic	Liquor is Quicker	cosmetic_s01_tattoo_personal_ch5_002_001		a910e27a	0 x 16, 14 x 3	0	0	14
+ec322cfe	cosmetic	San Andreas Knights	cosmetic_s01_tattoo_award_bball_001_001_00		839406b4	0 x 16, 14 x 3	0	0	14
+f3187c1c	cosmetic	Mami	cosmetic_s01_tattoo_personal_mom_002_001		80c531f3	0 x 16, 14 x 3	0	0	14
+f4fb41e2	cosmetic	Glide or Die Hovercraft	cosmetic_s01_tattoo_award_collectible_011_001_01		2590e2c3	0 x 16, 14 x 3	0	0	14
+f80a9e94	cosmetic	Griffin Range Master	cosmetic_s01_tattoo_award_shoot_003_001_00		b84b4abf	0 x 16, 14 x 3	0	0	14
+f82b5bf7	cosmetic	Demon Knight	cosmetic_s01_tattoo_award_coh_007_001		7ce5322a	0 x 16, 14 x 3	0	0	14
+f95b8c2f	cosmetic	Tee'd Off Dino	cosmetic_s01_tattoo_award_collectible_009_001_01		a412dee5	0 x 16, 14 x 3	0	0	14
+fc49f8a5	cosmetic	Brainwashed	cosmetic_s01_tattoo_award_mkultra_001_001		a445afa2	0 x 16, 14 x 3	0	0	14
+fe87a162	cosmetic	Graffiti Point	cosmetic_s01_tattoo_award_collectible_005_001		41e61ba1	0 x 16, 14 x 3	0	0	14
+1acf881b	costume		costume_s01_huntingoutfit_f_01		547e18eb, ae18321f	0 x 16, 14 x 3	0	0	14
+3b247520	costume		costume_s01_bonus_day1_wardrobe_fr1_000		ef8feb56	0 x 15, 14 x 4	0	0	14
+c43151db	costume		costume_s01_huntingoutfit_m_01		547e18eb, ae18321f	0 x 16, 14 x 3	0	0	14
+d0a3e2e9	costume		costume_s01_bonus_day1_wardrobe_mr1_000		ef8feb56	0 x 15, 14 x 4	0	0	14
+4e3a9baf	fee		fee_charge_vehicle_register_001		7e6fb4fa, fb6b7132	0 x 15, 15 x 4	0	0	15
+74113c00	fee	Remove Advanced Tracker	fee_charge_remove_tracker_advanced_001		a54e82b7	0 x 16, 15 x 3	0	0	15
+9e77f306	fee	Remove Standard Tracker	fee_charge_remove_tracker_001		a2e37de1, fb6b7132	0 x 15, 15 x 4	0	0	15
+f8639559	garage		garage_container_salton_garage_ss33		7b074d46	0 x 16, 15 x 3	0	0	15
+00663c84	garment	Plain Sports Socks	garment_s01_sockssports_mr1_000_003	Jason	a7328fcc, fec8fc8c	0 x 15, 15 x 4	0	0	15
+02329f04	garment	Taco Bomb Cap	garment_s01_hatcapcasual_fr1_001_044	Lucia	8409ab96	0 x 16, 15 x 3	0	0	15
+03800c02	garment	Taco Bomb Cap	garment_s01_hatcapcasual_mr1_001_037	Jason	8409ab96	0 x 16, 15 x 3	0	0	15
+052bb0d0	garment	Full Grill Set	garment_s01_teethaccsgrills_mr1_001_004	Jason	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+063f7dd9	garment	Santo Capra Training Leggings	garment_s01_basebottomssports_fr1_001_007	Lucia	63eeb1cd	0 x 16, 15 x 3	0	0	15
+07ade72b	garment	Lightweight Hiking Boots	garment_s01_bootstactical_fr1_000_004	Lucia	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+080c9f97	garment	Dipped Waistband Leggings	garment_s01_pantsleggings_fr1_008_007	Lucia	80c046da, ef23ccc6	0 x 15, 15 x 4	0	0	15
+09e213de	garment	Aimtru Boonie Hat	garment_s01_hatbucket_fr1_003_001	Lucia	102074e7	0 x 16, 15 x 3	0	0	15
+0a233319	garment	Eris Origins Classic Sneakers	garment_s01_shoessneakers_mr1_000_005	Jason	be93eaa5, e599afff, fec8fc8c	0 x 15, 15 x 4	0	0	15
+0af746cd	garment	Mr Enigma x Peewees T-Shirt	garment_s01_tshirtcrewneck_mr1_012_012	Jason	970db615	0 x 16, 15 x 3	0	0	15
+0c6e1c09	garment	Peep Hole Halter Mini Dress	garment_s01_dresscocktail_fr1_005_009	Lucia	f4079b34	0 x 15, 14 x 4	0	0	14
+0ca46b36	garment	Baseball Cap	garment_s01_hatcapcasual_mr1_009_010	Jason	fec8fc8c	0 x 15, 15 x 4	0	0	15
+0ce0dd79	garment	Hollow Earth Cap	garment_s01_hatcapcasual_fr1_008_029	Lucia	073dc44f	0 x 16, 15 x 3	0	0	15
+0db60faf	garment	Pajama T-Shirt	garment_s01_tshirtcrewneck_fr1_035_024	Lucia	27313864	0 x 16, 15 x 3	0	0	15
+0e8a9c30	garment	Wraparound Shades	garment_s01_shadeswrap_fr1_006_008	Lucia	7f9af92d	0 x 15, 14 x 3, 15 x 1	0	0	14
+0f7232ca	garment	Cone Castle T-Shirt	garment_s01_tshirtcrop_fr1_010_057	Lucia	8402ca19, bcfe81f6	0 x 16, 15 x 3	0	0	15
+0f864f0d	garment	Crowex Ambassador	garment_s01_watchcrowex_fr1_000_003	Lucia	818935d8	0 x 16, 14 x 3	0	0	14
+11802d37	garment	Cherry Popper T-Shirt	garment_s01_tshirtcrewneck_mr1_024_038	Jason	1857013d, f291ed1c	0 x 16, 15 x 3	0	0	15
+147077f4	garment	Crowex Octane 'Elite'	garment_s01_watchcrowex_fr1_002_001	Lucia	1d8ceddd	0 x 15, 14 x 3, 15 x 1	0	0	14
+14a3ed98	garment	Full Grill Set	garment_s01_teethaccsgrills_fr1_001_002	Lucia	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+18451689	garment	Cushioned Mesh Runners	garment_s01_shoessneakers_fr1_004_009	Lucia	e487ec6f	0 x 15, 15 x 4	0	0	15
+1ccf08bd	garment	Crowex Octane 'Midas'	garment_s01_watchcrowex_fr1_002_003	Lucia	bd8fa058	0 x 15, 14 x 3, 15 x 1	0	0	14
+1d5192cc	garment	Geometric Drop Earrings	garment_s01_piercingsdrop_fr1_000_002	Lucia	e6cc7f75	0 x 15, 14 x 3, 15 x 1	0	0	14
+1dbc24ac	garment	Crowex Submerge	garment_s01_watchcrowex_fr1_001_001	Lucia	76449f4b	0 x 16, 14 x 3	0	0	14
+1faa9401	garment	Novak Laurent Haute Grandeur	garment_s01_watchcasual_fr1_001_001	Lucia	a88ffda5	0 x 16, 14 x 3	0	0	14
+20616232	garment	Mr Enigma x Peewees T-Shirt	garment_s01_tshirtcrewneck_fr1_031_001	Lucia	970db615	0 x 16, 15 x 3	0	0	15
+23509bd2	garment	Lightweight Windbreaker	garment_s01_jackettrack_fr1_008_005	Lucia	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+2520b057	garment	Circles of Hell Top	garment_s01_tshirtraglan_fr1_000_008	Lucia	2b3d8e90	0 x 16, 15 x 3	0	0	15
+26c6dbd7	garment	Hawaiian Shirt	garment_s01_shirtcrop_fr1_009_010	Lucia	84cf1198	0 x 16, 15 x 3	0	0	15
+278b48a0	garment	Hunting Cargos	garment_s01_pantscargo_mr1_000_004	Jason	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+27daf62e	garment	Full Grill Set	garment_s01_teethaccsgrills_mr1_001_002	Jason	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+28179fec	garment	Lightweight Hiking Boots	garment_s01_bootstactical_mr1_000_004	Jason	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+295fd6ea	garment	Creepy Woman Mask	garment_s01_masksnovelty_fr1_027_001	Lucia	49afe62e	0 x 16, 15 x 3	0	0	15
+29c7452c	garment	Cellerica Training Shorts	garment_s01_basebottomssports_fr1_001_001	Lucia	e487ec6f	0 x 15, 15 x 4	0	0	15
+2c012721	garment	Crowex Octane 'Plutus'	garment_s01_watchcrowex_fr1_002_002	Lucia	bb5d9bf4	0 x 16, 14 x 3	0	0	14
+2c653a69	garment	SN Ring-Linked Bikini	garment_s01_brabikini_fr1_004_004	Lucia	ef23ccc6	0 x 15, 15 x 4	0	0	15
+2cdfa0d6	garment	Donnie's Cap	garment_s01_hatcapcasual_fr1_008_032	Lucia	722c750d	0 x 16, 15 x 3	0	0	15
+2d4cf867	garment	Novak Laurent Argonaut	garment_s01_watchnovak_fr1_000_001	Lucia	72d89237	0 x 16, 14 x 3	0	0	14
+2d949f89	garment	Full Grill Set	garment_s01_teethaccsgrills_fr1_001_005	Lucia	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+2dabd563	garment	Novak Laurent Haute Grandeur	garment_s01_watchcasual_mr1_001_008	Jason	db66e352	0 x 16, 14 x 3	0	0	14
+2eb38ac2	garment	Mr Enigma x Peewees Cap	garment_s01_hatcapcasual_mr1_006_003	Jason	970db615	0 x 16, 15 x 3	0	0	15
+2ee206ee	garment	Vice City FM T-Shirt	garment_s01_tshirtcrewneck_mr1_012_008	Jason	ef8feb56	0 x 15, 15 x 4	0	0	15
+30860462	garment	Double Bar Aviators	garment_s01_shadesaviators_mr1_001_001	Jason	7f0c64ba	0 x 15, 14 x 3, 15 x 1	0	0	14
+324745ad	garment	Basic Sweatshirt	garment_s01_sweatshirtcrewneck_fr1_004_036	Lucia	bed58e94, ef23ccc6	0 x 15, 15 x 4	0	0	15
+3421f55b	garment	Cargo Mini Skirt	garment_s01_skirttube_fr1_003_002	Lucia	001414a1, 80c046da	0 x 15, 15 x 4	0	0	15
+3499e239	garment	DWNPLY x Eris High Tops	garment_s01_shoessneakers_mr1_050_013	Jason	1c25caaf	0 x 15, 15 x 4	0	0	15
+35072046	garment	Killtelligence Tank Top	garment_s01_tanktopcasual_fr1_000_055	Lucia	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+36bd56fe	garment	Dodos Rising Cap	garment_s01_hatcapcasual_fr1_006_024	Lucia	7c938919	0 x 16, 15 x 3	0	0	15
+36f8c249	garment	Underwire Clasped Bikini Top	garment_s01_brabikini_fr1_019_004	Lucia	80c046da	0 x 15, 15 x 4	0	0	15
+37af1225	garment	Clive's Bucket Hat	garment_s01_hatbucket_fr1_005_006	Lucia	a733390d	0 x 16, 14 x 3	0	0	14
+38ab0f03	garment	Island Dreams Tank	garment_s01_tanktopcasual_fr1_032_008	Lucia	196dac1b, ce49248b	0 x 15, 15 x 4	0	0	15
+3a8aaeef	garment	Loose Linen Pants	garment_s01_pantsdress_mr1_015_003	Jason	ef8feb56	0 x 15, 15 x 4	0	0	15
+3b3c8e1c	garment	SC Octagonal Shades	garment_s01_shadeswrap_fr1_011_014	Lucia	63eeb1cd	0 x 16, 14 x 3	0	0	14
+3b8a6098	garment	Pollo Diablo Cap	garment_s01_hatcapcasual_fr1_006_023	Lucia	75bd0efd	0 x 16, 15 x 3	0	0	15
+3bd7493f	garment	Santo Capra Swimsuit	garment_s01_swimsuitsport_fr1_004_019	Lucia	63eeb1cd	0 x 16, 15 x 3	0	0	15
+3c90732c	garment	Novak Laurent Haute Grandeur	garment_s01_watchcasual_mr1_001_009	Jason	ad520729	0 x 16, 14 x 3	0	0	14
+3ca00518	garment	Crowex Octane 'Bobby Ambrose'	garment_s01_watchcrowex_mr1_002_001	Jason	857581f0	0 x 16, 14 x 3	0	0	14
+3df2b50d	garment	Classic Joggers	garment_s01_pantstrack_mr1_003_001	Jason	fec8fc8c	0 x 15, 15 x 4	0	0	15
+3e2ab6ef	garment	Square Shades	garment_s01_specssquare_mr1_007_001	Jason	fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+3fc7a60f	garment	Full Grill Set	garment_s01_teethaccsgrills_mr1_001_001	Jason	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+4314ca46	garment	Novak Laurent Argonaut	garment_s01_watchnovak_mr1_000_001	Jason	2a508128	0 x 16, 14 x 3	0	0	14
+45347fa0	garment	Circles of Hell Top	garment_s01_tshirtraglan_mr1_000_003	Jason	2b3d8e90	0 x 16, 15 x 3	0	0	15
+4615bc13	garment	3 Hole Ski Mask	garment_s01_wrapbalaclava_mr1_001_006	Jason	eb823f35	0 x 16, 15 x 3	0	0	15
+46279caf	garment	Island Dreams Tank	garment_s01_tanktopcasual_mr1_001_042	Jason	196dac1b, ce49248b, fb6b7132	0 x 15, 15 x 4	0	0	15
+4684c1cd	garment	LC Cycles Cap	garment_s01_hatcapcasual_fr1_007_021	Lucia	550ed815	0 x 16, 15 x 3	0	0	15
+4746ac23	garment	Surgical Mask	garment_s01_maskssurgical_fr1_000_001	Lucia	5e951550	0 x 16, 15 x 3	0	0	15
+484bb7db	garment	B&G Ark Royal Ashore	garment_s01_watchblancgiroux_mr1_000_001	Jason	1e5b305b	0 x 16, 14 x 3	0	0	14
+492b56b6	garment	Partial Grill Set	garment_s01_teethaccsgrills_fr1_001_003	Lucia	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+4a5c93b6	garment	B&G Ark Royal Ashore	garment_s01_watchblancgiroux_fr1_000_001	Lucia	2cb1cd08	0 x 15, 14 x 3, 15 x 1	0	0	14
+4acc38ee	garment	Donnie's Aviators	garment_s01_shadesaviators_mr1_001_002	Jason	5ced9711	0 x 15, 14 x 3, 15 x 1	0	0	14
+4ce70e1d	garment	Baller 68 Jersey	garment_s01_tanktopsports_mr1_001_027	Jason	914ea229	0 x 16, 15 x 3	0	0	15
+4d2da000	garment	Santo Capra Low Tops	garment_s01_shoessneakers_mr1_018_002	Jason	8c3b9260	0 x 15, 15 x 4	0	0	15
+4eec03ed	garment	Killtelligence Provisions Top	garment_s01_tshirtraglan_fr1_000_004	Lucia	aa6adc5f, b4130f56	0 x 16, 15 x 3	0	0	15
+4f1fd997	garment	Slim Fit Jeans	garment_s01_pantsjeans_mr1_014_004	Jason	8c3b9260	0 x 15, 15 x 4	0	0	15
+4f4a1246	garment	Large Hoop Earrings	garment_s01_piercingshoop_fr1_001_004_822	Lucia	80c046da, bed58e94, ce939332, db48ac9c	0 x 15, 14 x 3, 15 x 1	0	0	14
+4fe62ba4	garment	Crowex Octane 'Orca'	garment_s01_watchcrowex_mr1_002_002	Jason	3fe3248d	0 x 15, 14 x 3, 15 x 1	0	0	14
+5071bd4a	garment	Tactical Cargos	garment_s01_pantstactical_fr1_001_006	Lucia	bed58e94	0 x 16, 15 x 3	0	0	15
+54ddb8be	garment	Hawaiian Shirt	garment_s01_shirtcuban_mr1_002_017	Jason	bbf87fea	0 x 16, 15 x 3	0	0	15
+5555e524	garment	Long Sleeve Shrug	garment_s01_jacketcardigan_fr1_006_001	Lucia	e9a6243b	0 x 15, 15 x 4	0	0	15
+57091078	garment	Ankle Strap Stilettos	garment_s01_shoescourts_fr1_015_009	Lucia	ef8feb56	0 x 15, 15 x 4	0	0	15
+572496a3	garment	Combat Boots	garment_s01_bootscombat_fr1_001_002	Lucia	bed58e94	0 x 16, 15 x 3	0	0	15
+58cce181	garment	Luchador Mask	garment_s01_wrapbalaclava_mr1_001_005	Jason	2cc1868e	0 x 16, 15 x 3	0	0	15
+59296f7a	garment	Raul's Sunglasses	garment_s01_shadescateye_mr1_001_010	Jason	caa30de3	0 x 16, 15 x 3	0	0	15
+5bee36d9	garment	B&G Ark Royal Ashore	garment_s01_watchblancgiroux_fr1_000_002	Lucia	578222ac	0 x 16, 14 x 3	0	0	14
+5c1fa708	garment	Thick Strap Tank	garment_s01_tanktopcasual_fr1_028_001	Lucia	ce939332, db48ac9c	0 x 15, 14 x 4	0	0	14
+5dda37fc	garment	String Thong Bikini Bottoms	garment_s01_undiesthong_fr1_005_005	Lucia	80c046da	0 x 15, 15 x 4	0	0	15
+5eb877b8	garment	Scared Shit Coveralls	garment_s01_fullbodyboilersuit_fr1_000_001	Lucia	b91c79c2	0 x 16, 15 x 3	0	0	15
+614ead3c	garment	Hunting Cap	garment_s01_hatcapcasual_fr1_006_016	Lucia	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+617aea39	garment	B&G Ark Royal Ashore	garment_s01_watchblancgiroux_mr1_000_002	Jason	6492c4e5	0 x 16, 14 x 3	0	0	14
+62d2e13b	garment	Slim Fit Tank	garment_s01_tanktopcasual_fr1_027_001	Lucia	e9a6243b, f6445be2	0 x 15, 14 x 3, 15 x 1	0	0	14
+635f2675	garment	Eris Swim Shorts	garment_s01_shortsswim_mr1_004_017	Jason	fec8fc8c	0 x 15, 15 x 4	0	0	15
+6452d4d5	garment	Scared Shit Coveralls	garment_s01_fullbodyboilersuit_mr1_000_001	Jason	b91c79c2	0 x 16, 14 x 3	0	0	14
+64d617b9	garment	Hard-On Briefs	garment_s01_undiesswimming_mr1_000_003	Jason	c6a299e7	0 x 16, 15 x 3	0	0	15
+6539db49	garment	Interlocking Chain Bracelet	garment_s01_braceletchain_fr1_004_001_822	Lucia	bed58e94, ce939332, db48ac9c	0 x 15, 14 x 3, 15 x 1	0	0	14
+66593843	garment	Patriot Beer Racing Jacket	garment_s01_jackettrack_mr1_008_009	Jason	d6eb9b3b	0 x 16, 15 x 3	0	0	15
+66a91a56	garment	Cowboy Hat	garment_s01_hatcowboy_fr1_001_001	Lucia	dbdf7a22	0 x 16, 15 x 3	0	0	15
+6970846a	garment	Backless Halterneck Mini Dress	garment_s01_dressmini_fr1_020_005	Lucia	ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
+6ab504ea	garment	Drawstring Pants	garment_s01_pantscargo_fr1_022_003	Lucia	21d9b4cd	0 x 15, 15 x 4	0	0	15
+6e2a9db7	garment	'L' Baseball Cap	garment_s01_hatcapcasual_fr1_008_001	Lucia	e397f3fc, f42a9e29	0 x 16, 15 x 3	0	0	15
+6f88a32d	garment	Novak Laurent Argonaut	garment_s01_watchnovak_mr1_000_003	Jason	5fdfecba	0 x 15, 14 x 3, 15 x 1	0	0	14
+71a6b15a	garment	Private Security Briefs	garment_s01_undiesswimming_mr1_000_002	Jason	9a1740c5	0 x 16, 15 x 3	0	0	15
+72879f57	garment	Long Sleeve Shrug	garment_s01_jacketcardigan_fr1_006_005	Lucia	e9a6243b	0 x 15, 15 x 4	0	0	15
+771890c7	garment	Delights Cap	garment_s01_hatcapcasual_fr1_009_004	Lucia	0067d469	0 x 16, 15 x 3	0	0	15
+77e9ffd6	garment	Hunting Cap	garment_s01_hatcapcasual_mr1_006_027	Jason	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+78e5ea26	garment	Santo Capra Cushioned Runners	garment_s01_shoessneakers_mr1_004_002	Jason	a7328fcc	0 x 16, 15 x 3	0	0	15
+7b0f8c4a	garment	B&G Ark Royal Ashore Chrono	garment_s01_watchblancgiroux_fr1_001_001	Lucia	f514ddcf	0 x 16, 14 x 3	0	0	14
+7df8abe8	garment	Crowex Ambassador	garment_s01_watchcrowex_fr1_000_001	Lucia	66487f53	0 x 15, 14 x 3, 15 x 1	0	0	14
+80646787	garment	SC Wide Visor Shades	garment_s01_shadeswrap_mr1_002_006	Jason	a7328fcc	0 x 16, 14 x 3	0	0	14
+8211522f	garment	Meat Shield Briefs	garment_s01_undiesswimming_mr1_000_001	Jason	d08cadb3	0 x 16, 15 x 3	0	0	15
+83a43efd	garment	Navigators	garment_s01_shadesrectangle_mr1_000_007	Jason	893aa6cd	0 x 15, 14 x 3, 15 x 1	0	0	14
+83c4954b	garment	Stanley Engines Cap	garment_s01_hatcapcasual_mr1_006_041	Jason	40d0a864	0 x 16, 15 x 3	0	0	15
+85c10cd2	garment	Santo Capra Sports Bra	garment_s01_brasports_fr1_000_013	Lucia	63eeb1cd	0 x 16, 15 x 3	0	0	15
+86094201	garment	Long Sleeve Top	garment_s01_tshirtcrewneck_fr1_000_005	Lucia	bed58e94	0 x 16, 15 x 3	0	0	15
+88da602e	garment	Senator Mask	garment_s01_masksnovelty_mr1_063_001	Jason	09baee25	0 x 16, 15 x 3	0	0	15
+89072839	garment	B&G Ark Royal Ashore Chrono	garment_s01_watchblancgiroux_fr1_001_002	Lucia	67afc30b	0 x 16, 14 x 3	0	0	14
+8a534493	garment	Cellerica Crop Top	garment_s01_tanktopcropped_fr1_011_005	Lucia	e487ec6f	0 x 15, 15 x 4	0	0	15
+8c5f3bb3	garment	Half Respirator	garment_s01_maskstactical_fr1_004_001	Lucia	864e39b2	0 x 16, 15 x 3	0	0	15
+8d2fbcf5	garment	Cellerica Cap	garment_s01_hatcapcasual_fr1_009_003	Lucia	7466bcb6	0 x 15, 15 x 4	0	0	15
+8ee389ac	garment	Andres' Hat	garment_s01_hatfedora_mr1_005_001	Jason	5e0ec363	0 x 16, 15 x 3	0	0	15
+8f74e088	garment	Cone Castle T-Shirt	garment_s01_tshirtcrewneck_mr1_012_150	Jason	8402ca19, bcfe81f6	0 x 16, 15 x 3	0	0	15
+8ffbf352	garment	Glossy Red Stars	garment_s01_fingernailsnatural_fr1_001_015	Lucia	ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
+915e4334	garment	Raul's Sunglasses	garment_s01_shadescateye_fr1_001_001	Lucia	caa30de3	0 x 16, 15 x 3	0	0	15
+920a31d6	garment	Gellhorn Raceway Cap	garment_s01_hatcapcasual_mr1_006_040	Jason	1183ecba	0 x 16, 15 x 3	0	0	15
+9232927d	garment	Takio Digital Sports Watch	garment_s01_watchsports_mr1_000_001_004	Jason	fec8fc8c	0 x 15, 15 x 4	0	0	15
+9287928c	garment	B&G Ark Royal Quantum	garment_s01_watchblancgiroux_mr1_002_002	Jason	3b607261	0 x 15, 14 x 3, 15 x 1	0	0	14
+94d10f9b	garment	Santo Capra Cushioned Runners	garment_s01_shoessneakers_fr1_004_002	Lucia	63eeb1cd	0 x 16, 15 x 3	0	0	15
+94dc8fc6	garment	Seersucker Lounge Shorts	garment_s01_shortscasual_fr1_000_021	Lucia	80c046da	0 x 15, 15 x 4	0	0	15
+967d4685	garment	Cuban Shirt	garment_s01_shirtcrop_fr1_001_451_001	Lucia	21d9b4cd	0 x 15, 15 x 4	0	0	15
+96bcbc6a	garment	Crowex Submerge 'Ratface'	garment_s01_watchcrowex_mr1_001_001	Jason	91d75670	0 x 16, 14 x 3	0	0	14
+96ca337c	garment	Caricature Mask	garment_s01_masksnovelty_mr1_027_001	Jason	b7733db9	0 x 16, 15 x 3	0	0	15
+98d147cd	garment	B&G Ark Royal Ashore Chrono	garment_s01_watchblancgiroux_fr1_001_003	Lucia	9a01a7ae	0 x 16, 14 x 3	0	0	14
+99834301	garment	Cuffed Sweatpants	garment_s01_pantstrack_fr1_008_006	Lucia	ef23ccc6	0 x 15, 15 x 4	0	0	15
+9bc0c44f	garment	Pollo Diablo Cap	garment_s01_hatcapcasual_mr1_006_034	Jason	75bd0efd	0 x 16, 15 x 3	0	0	15
+9c4880c9	garment	Woven Leather Slip-Ons	garment_s01_shoescanvas_mr1_001_001	Jason	ef8feb56	0 x 15, 15 x 4	0	0	15
+9d37f3ef	garment	Hunting Cargos	garment_s01_pantscargo_fr1_000_001	Lucia	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+9e1c09ea	garment	She's My Swolemate T-Shirt	garment_s01_tshirtcrewneck_mr1_035_071	Jason	fdf176b2	0 x 16, 15 x 3	0	0	15
+9e2f7319	garment	Thick Strap Sandals	garment_s01_shoesflipflops_mr1_006_008	Jason	279992d0	0 x 15, 15 x 4	0	0	15
+9e2ff786	garment	Tactical Cargos	garment_s01_pantstactical_mr1_001_005	Jason	be93eaa5	0 x 16, 15 x 3	0	0	15
+9ebee37b	garment	He's My Swolemate T-Shirt	garment_s01_tshirtcrewneck_fr1_031_044	Lucia	fdf176b2	0 x 16, 15 x 3	0	0	15
+a01e4c13	garment	Crowex Octane 'Kaleidoscope'	garment_s01_watchcrowex_mr1_002_003	Jason	bff132a3	0 x 16, 14 x 3	0	0	14
+a0cd7be2	garment	Long Sleeve Shrug	garment_s01_jacketcardigan_fr1_006_004	Lucia	e9a6243b	0 x 15, 15 x 4	0	0	15
+a1306755	garment	Dodos Rising Bandana	garment_s01_wrapbandana_mr1_000_010	Jason	3367a6a3	0 x 16, 15 x 3	0	0	15
+a3fa5c09	garment	Dodos Rising Crop Top	garment_s01_tshirtcrop_fr1_003_010	Lucia	79dba546	0 x 16, 15 x 3	0	0	15
+a5897208	garment	Surgical Mask	garment_s01_maskssurgical_mr1_000_001	Jason	5e951550	0 x 16, 15 x 3	0	0	15
+a66d06e4	garment	Hiking Boots	garment_s01_bootshiking_mr1_000_001	Jason	be93eaa5	0 x 16, 15 x 3	0	0	15
+a71f3e5d	garment	Aimtru Boonie Hat	garment_s01_hatbucket_mr1_003_001	Jason	102074e7	0 x 16, 15 x 3	0	0	15
+a7c2bd02	garment	B&G Ark Royal Quantum	garment_s01_watchblancgiroux_mr1_002_001	Jason	408e74c1	0 x 16, 14 x 3	0	0	14
+a90cdd65	garment	Vice City Narcos Shorts	garment_s01_shortssports_mr1_010_016	Jason	914ea229	0 x 16, 15 x 3	0	0	15
+aa0360d4	garment	Dodos Rising Cap	garment_s01_hatcapcasual_mr1_006_035	Jason	7c938919	0 x 16, 15 x 3	0	0	15
+aac15cf0	garment	Donnie's Cap	garment_s01_hatcapcasual_mr1_008_037	Jason	722c750d	0 x 16, 15 x 3	0	0	15
+ac0c448a	garment	Single Breasted Blazer	garment_s01_jacketsuit_mr1_000_005	Jason	ef8feb56	0 x 15, 15 x 4	0	0	15
+ad01c06a	garment	Full Grill Set	garment_s01_teethaccsgrills_mr1_002_001	Jason	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+ae080664	garment	Killtelligence T-Shirt	garment_s01_basetopssports_mr1_006_005	Jason	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+ae51f438	garment	DWNPLY x Eris High Tops	garment_s01_shoessneakers_fr1_050_014	Lucia	04465cee	0 x 15, 15 x 4	0	0	15
+aec558f3	garment	Thick Retro Shades	garment_s01_shadessquare_mr1_020_001	Jason	ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
+af70107c	garment	Guardia Neck Gaiter	garment_s01_wrapneckgaiter_mr1_000_003	Jason	118676d9	0 x 16, 15 x 3	0	0	15
+b0319c82	garment	Novak Laurent Alcázar	garment_s01_watchdress_fr1_030_003	Lucia	3c882597	0 x 16, 14 x 3	0	0	14
+b29f0bb8	garment	Partial Grill Set	garment_s01_teethaccsgrills_mr1_001_003	Jason	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+b49856c4	garment	Seersucker & Lace Strip Cami	garment_s01_tanktopcasual_fr1_034_003	Lucia	80c046da	0 x 15, 15 x 4	0	0	15
+b5eedcd7	garment	Eris Sports Tank	garment_s01_tanktopsports_mr1_001_019	Jason	fec8fc8c	0 x 15, 15 x 4	0	0	15
+b825f7b9	garment	Didier Sachs Cap	garment_s01_hatcapcasual_mr1_008_038	Jason	7f0c64ba	0 x 15, 15 x 4	0	0	15
+bac05cc2	garment	Mr Enigma x Peewees Cap	garment_s01_hatcapcasual_fr1_006_002	Lucia	970db615	0 x 16, 15 x 3	0	0	15
+bb240803	garment	Hawaiian Shirt	garment_s01_shirtcrop_fr1_009_008	Lucia	bbf87fea	0 x 16, 15 x 3	0	0	15
+bd1cca53	garment	Side & Plunge Cutout Swimsuit	garment_s01_swimsuithalter_fr1_005_001	Lucia	80c046da	0 x 15, 15 x 4	0	0	15
+be95d25e	garment	Patriot Beer Racing Jacket	garment_s01_jackettrack_fr1_008_008	Lucia	d6eb9b3b	0 x 16, 15 x 3	0	0	15
+c1ad6678	garment	Santo Capra Halter Bra Top	garment_s01_tanktopcropped_fr1_017_007	Lucia	63eeb1cd	0 x 16, 15 x 3	0	0	15
+c1bec798	garment	Novak Laurent Argonaut	garment_s01_watchnovak_mr1_000_002	Jason	851a36ba	0 x 16, 14 x 3	0	0	14
+c28b7e26	garment	Eris x VC Narcos High Tops	garment_s01_shoessneakers_mr1_050_017	Jason	914ea229	0 x 16, 15 x 3	0	0	15
+c3a087dc	garment	Boxing Glove Pendant	garment_s01_necklacependant_fr1_064_001_001	Lucia	ce939332, db48ac9c	0 x 15, 14 x 4	0	0	14
+c4b12183	garment	Crowex Ambassador 'Sprunk'	garment_s01_watchcrowex_mr1_000_001	Jason	a4857bcc	0 x 16, 14 x 3	0	0	14
+c609ab01	garment	Classic Swim Shorts	garment_s01_shortsswim_mr1_003_012	Jason	fec8fc8c	0 x 15, 15 x 4	0	0	15
+c80f00cb	garment	Torque Bangle	garment_s01_braceletbangle_fr1_003_003	Lucia	e6cc7f75	0 x 15, 14 x 3, 15 x 1	0	0	14
+cbad5ee9	garment	Hawaiian Shirt	garment_s01_shirtcuban_mr1_000_002	Jason	84cf1198	0 x 16, 15 x 3	0	0	15
+cc433bbf	garment	Lézard Bucket Hat	garment_s01_hatbucket_fr1_005_002	Lucia	984ac839	0 x 16, 15 x 3	0	0	15
+ce38ac7f	garment	Cropped Denim Jacket	garment_s01_jacketdenim_fr1_007_007	Lucia	ef23ccc6	0 x 15, 14 x 1, 15 x 3	0	0	15
+ce54d6f0	garment	Long Sleeve Shrug	garment_s01_jacketcardigan_fr1_006_003	Lucia	e9a6243b	0 x 15, 15 x 4	0	0	15
+ce6f9214	garment	Killtelligence Provisions Top	garment_s01_tshirtraglan_mr1_000_002	Jason	aa6adc5f, b4130f56	0 x 16, 15 x 3	0	0	15
+d05adc09	garment	B&G Ark Royal Quantum	garment_s01_watchblancgiroux_fr1_002_001	Lucia	888d04c5	0 x 16, 14 x 3	0	0	14
+d17e3a94	garment	Vice City Narcos High Tops	garment_s01_shoessneakers_fr1_050_019	Lucia	914ea229	0 x 16, 15 x 3	0	0	15
+d1f29af7	garment	Vice City Narcos Shorts	garment_s01_shortssports_fr1_004_008	Lucia	914ea229	0 x 16, 15 x 3	0	0	15
+d20b0d97	garment	Stanley Engines Cap	garment_s01_hatcapcasual_fr1_006_026	Lucia	40d0a864	0 x 16, 15 x 3	0	0	15
+d683c528	garment	Crowex Ambassador	garment_s01_watchcrowex_mr1_000_002	Jason	0fbec4bd	0 x 16, 14 x 3	0	0	14
+d9bfe381	garment	Crowex Ambassador	garment_s01_watchcrowex_fr1_000_004	Lucia	6faa921b	0 x 16, 14 x 3	0	0	14
+dc742269	garment	Gellhorn Raceway Cap	garment_s01_hatcapcasual_fr1_006_025	Lucia	1183ecba	0 x 16, 15 x 3	0	0	15
+dd6fa972	garment	Clive's Bucket Hat	garment_s01_hatbucket_mr1_005_009	Jason	a733390d	0 x 16, 15 x 3	0	0	15
+ddaa75d6	garment	B&G Ark Royal Ashore	garment_s01_watchblancgiroux_mr1_001_001	Jason	0e4f9044	0 x 16, 14 x 3	0	0	14
+de00e343	garment	B&G Ark Royal Ashore	garment_s01_watchblancgiroux_mr1_000_003	Jason	10bb1d17	0 x 15, 14 x 3, 15 x 1	0	0	14
+e04d3aa7	garment	Novak Laurent Haute Grandeur	garment_s01_watchcasual_mr1_001_007	Jason	bc37a4f4	0 x 16, 14 x 3	0	0	14
+e1efadac	garment	Cherry Popper T-Shirt	garment_s01_tshirtcrewneck_fr1_033_055	Lucia	1857013d, f291ed1c	0 x 16, 15 x 3	0	0	15
+e267091f	garment	Full Grill Set	garment_s01_teethaccsgrills_fr1_001_001	Lucia	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+e40e1545	garment	Dodos Rising Bandana	garment_s01_wrapbandana_fr1_000_017	Lucia	3367a6a3	0 x 16, 15 x 3	0	0	15
+e7097c92	garment	SN Tied Thong Bikini Bottoms	garment_s01_undiesswimming_fr1_024_009	Lucia	ef23ccc6	0 x 15, 15 x 4	0	0	15
+e801bee6	garment	Bucket Hat	garment_s01_hatbucket_mr1_005_003	Jason	279992d0	0 x 15, 15 x 4	0	0	15
+e92be115	garment	Baller 68 Jersey	garment_s01_tanktopsports_fr1_001_012	Lucia	914ea229	0 x 16, 15 x 3	0	0	15
+e9b982d4	garment	Donnie's Aviators	garment_s01_shadesaviators_fr1_001_001	Lucia	5ced9711	0 x 15, 15 x 4	0	0	15
+eaa4e0a6	garment	Wide Visor Shades	garment_s01_shadeswrap_fr1_002_001	Lucia	b933800d	0 x 16, 15 x 3	0	0	15
+eb09bc87	garment	Pajama Shorts	garment_s01_shortscasual_fr1_000_020	Lucia	27313864	0 x 16, 15 x 3	0	0	15
+ed843525	garment	'J' Baseball Cap	garment_s01_hatcapcasual_mr1_008_004	Jason	862f37e9, f42a9e29	0 x 16, 15 x 3	0	0	15
+edd918f6	garment	Santo Capra Track Shorts	garment_s01_shortstrack_mr1_006_011	Jason	a7328fcc	0 x 16, 15 x 3	0	0	15
+ee4f4831	garment	Lightweight Windbreaker	garment_s01_jackettrack_mr1_008_005	Jason	547e18eb, ae18321f	0 x 16, 15 x 3	0	0	15
+f2b5a15b	garment	LC Cycles Cap	garment_s01_hatcapcasual_mr1_007_021	Jason	550ed815	0 x 16, 15 x 3	0	0	15
+f33aaac6	garment	Full Grill Set	garment_s01_teethaccsgrills_fr1_001_004	Lucia	ef23ccc6, fec8fc8c	0 x 15, 14 x 3, 15 x 1	0	0	14
+f3922468	garment	Santo Capra Swim Shorts	garment_s01_shortstrack_mr1_006_012	Jason	a7328fcc	0 x 16, 15 x 3	0	0	15
+f81cf70e	garment	Santo Capra Sports T-Shirt	garment_s01_tshirtcrewneck_mr1_019_004	Jason	a7328fcc	0 x 16, 15 x 3	0	0	15
+f927f34a	garment	Henley T-Shirt	garment_s01_tshirthenley_mr1_000_005	Jason	ef8feb56	0 x 15, 15 x 4	0	0	15
+fa813907	garment	Dodos Rising T-Shirt	garment_s01_tshirtcrewneck_mr1_012_174	Jason	79dba546	0 x 16, 15 x 3	0	0	15
+fe46ac8e	garment	Crowex Ambassador 'Breakfast'	garment_s01_watchcrowex_fr1_000_002	Lucia	548cdbdc	0 x 16, 14 x 3	0	0	14
+ff5e50aa	garment	Delights Cap	garment_s01_hatcapcasual_mr1_009_013	Jason	0067d469	0 x 16, 15 x 3	0	0	15
+1d057a54	garmentset		garmentset_sh_ch3_wardrobe_fr1_001		ef23ccc6	0 x 15, 15 x 4	0	0	15
+30d31103	groom	Platinum Undercut Mullet	groom_s01_hairmullet_mr1_002_straight_l07_001		d6654164, fb6b7132	0 x 16, 15 x 3	0	0	15
+317da28b	groom	Rose Buzz Cut	groom_s01_hairbuzzcut_mr1_001_straight_l02_044		73427b24	0 x 16, 15 x 3	0	0	15
+4c4ecae2	groom	Layered Flow	groom_s01_hairflow_mr1_027_wavy_l05_000		ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
+55ea8b7b	groom	Red Braided Cornrows Top Knot	groom_s01_haircornrows_mr1_012_braided_l04_001		2e71717b, fb6b7132	0 x 16, 15 x 3	0	0	15
+5ff9f58b	groom	Green & Red Shards Buzz Cut	groom_s01_hairbuzzcut_mr1_001_straight_l02_034		0079958c, fb6b7132	0 x 16, 15 x 3	0	0	15
+61adddbe	groom	Rose High Twin Buns	groom_s01_hairbun_fr1_009_wavy_l08_001		e2bd5b76, fb6b7132	0 x 16, 15 x 3	0	0	15
+684bd597	groom	Blonde-Brown Side Part Curtains	groom_s01_haircurtains_mr1_002_straight_l04_001		d1bb3810, fb6b7132	0 x 16, 15 x 3	0	0	15
+69d7cbbd	groom	Black Ear Web Buzz Cut	groom_s01_hairbuzzcut_fr1_006_straight_l02_005		936d3cd3, fb6b7132	0 x 16, 15 x 3	0	0	15
+6a8a0aab	groom	Rainbow Leopard Buzz Cut	groom_s01_hairbuzzcut_mr1_001_straight_l02_035		598447a8, fb6b7132	0 x 16, 15 x 3	0	0	15
+89a8d826	groom	Voluminous Curly Lob	groom_s01_hairafro_fr1_019_curly_l06_000		ef8feb56	0 x 15, 14 x 4	0	0	14
+8b49eecc	groom	Light Blonde Wavy Spikes	groom_s01_hairflow_mr1_017_wavy_l03_001		2594dfc2, fb6b7132	0 x 16, 15 x 3	0	0	15
+acbf2958	groom	Pixie Cut	groom_s01_hairpixie_fr1_001_straight_l03_001		98eac7ce, fb6b7132	0 x 16, 15 x 3	0	0	15
+ae3555cf	groom	Cecilia Chop	groom_s01_hairbob_fr1_006_wavy_l06_000		a3d83582, fb6b7132	0 x 15, 14 x 1, 15 x 3	0	0	15
+bd5de29f	groom	Spiky Bun & Framing	groom_s01_hairtopknot_fr1_004_straight_l05_000		d5e041c0, fb6b7132	0 x 16, 15 x 3	0	0	15
+cce8414e	groom	Induction Cut	groom_s01_hairbuzzcut_mr1_000_straight_l01_000		29aec1fe	0 x 15, 14 x 3, 15 x 1	0	0	14
+cdb118a2	groom		groom_s01_hairlob_fr1_037_straight_l06_001		6b066c06, fb6b7132	0 x 16, 15 x 3	0	0	15
+254bc70b	groomset	High Bun & MyMy Clip	groomset_s01_hairtopknot_fr1_001_straight_l07_000_004		873c2475	0 x 16, 15 x 3	0	0	15
+27cb6724	groomset	Floral Bun & Wavy Framing	groomset_s01_hairbun_fr1_008_wavy_l07_000_001		a63d6273, fb6b7132	0 x 16, 15 x 3	0	0	15
+4f7220bc	groomset	Mutton Chops	groomset_s01_face_mr1_042		3ce98d0b, fb6b7132	0 x 16, 15 x 3	0	0	15
+699ad875	groomset	Lumberjack	groomset_s01_face_mr1_032		c5509ddb, fb6b7132	0 x 16, 15 x 3	0	0	15
+7da27d1c	groomset	Square Goatee	groomset_s01_face_mr1_041		d025b2fb, fb6b7132	0 x 16, 15 x 3	0	0	15
+8bf319bd	groomset	Hipster Mustache	groomset_s01_face_mr1_044		5ed8d0e9, fb6b7132	0 x 16, 15 x 3	0	0	15
+9c1fba16	groomset	Van Dyke	groomset_s01_face_mr1_043		e6a1e07d, fb6b7132	0 x 16, 15 x 3	0	0	15
+ca300f9a	groomset	Cowboy Horseshoe Mustache	groomset_s01_face_mr1_024		c1f816a0	0 x 16, 15 x 3	0	0	15
+03a8c82a	property	Del Rio Boulevard Garage	property_laperle_garage_sn_16		d8a0b3e4	0 x 15, 15 x 4	0	0	15
+1d285cdb	property	Garage	property_ocean_beach_garage		20a45dca, d8a0b3e4	0 x 15, 15 x 4	0	0	15
+1d2920c4	property	Bonita Court Garage	property_washington_beach_garage		83234ee2, d8a0b3e4	0 x 15, 15 x 4	0	0	15
+242f09fb	property		property_salton_garage_ss33		7b074d46	0 x 16, 15 x 3	0	0	15
+25797657	property	Atlantic Court Garage	property_oceanbeach_garage_sb_03		d674543c, d8a0b3e4	0 x 15, 15 x 4	0	0	15
+398a64a7	property		property_stash_bighouse_01		b46f2f67	0 x 15, 1 x 3, 15 x 1	0	0	1
+3bb3ec12	property	Garage	property_bigpine_garage_ma_mar05_bkr_1		d8a0b3e4	0 x 15, 15 x 4	0	0	15
+3ce76600	property	Mitchel Auto Center	property_starlet_garage		f267257b	0 x 15, 15 x 4	0	0	15
+4035403b	property	Vela Rota Drive Garage	property_capri_garage_tw4_26		08460a07, d8a0b3e4	0 x 15, 15 x 4	0	0	15
+4b6dc92f	property	Store n' Bolt	property_ambrosia_garage_tw3_22		9c91777a	0 x 15, 15 x 4	0	0	15
+54b80379	property	McClane Garage	property_hamlet_garage_tw2_15		f6ddebf4	0 x 16, 15 x 3	0	0	15
+5f5294a6	property	Scuttlebutt Drive Garage	property_key_lento_garage_ky_37		1c785ee2	0 x 16, 15 x 3	0	0	15
+6a1e2fa5	property	Southside Storage	property_salton_garage_ss50		d8a0b3e4	0 x 15, 15 x 4	0	0	15
+7223969a	property	Wyatt Motors	property_ambrosia_garage_tw3_24		d8a0b3e4	0 x 15, 15 x 4	0	0	15
+72254fb4	property	Thompson Court Garage	property_ocean_beach_garage_int_lok_4		b6a273e0	0 x 15, 15 x 4	0	0	15
+82398b06	property	Shore Court Garage	property_ocean_beach_garage_sb_05		9d9482eb	0 x 15, 15 x 4	0	0	15
+846ae545	property	Garage	property_belville_garage_lo_spl_07		3deebc65, d8a0b3e4	0 x 15, 15 x 4	0	0	15
+ba1ca319	property	Domestic Timbers Garage	property_balsero_garage_id_16		2f147126, 5e48b0aa, d8a0b3e4	0 x 15, 15 x 4	0	0	15
+bb1c2bf6	property	NE 15th Street Garage	property_stockyard_garage		b8197af2	0 x 16, 14 x 3	0	0	14
+d11302f8	property	7th Avenue Garage	property_salton_garage		40ac0e57, d8a0b3e4	0 x 15, 15 x 4	0	0	15
+8642d967	tool	Dye Pack Jammer	tool_dyepack_jammer		ce885c01	0 x 15, 15 x 4	0	0	15
+9a02c28a	unlock		unlock_signature_hair		29aec1fe	0 x 15, 15 x 4	0	0	15
+c5148b35	unlock		unlock_pay_and_spray_vehicle_registration		7e6fb4fa, fb6b7132	0 x 15, 15 x 4	0	0	15
+ca39875f	unlock		unlock_flow_story000_story_complete		08f523cb	0 x 16, 15 x 3	0	0	15
+e0a9593a	unlock		unlock_flow_story000_kenton_treasure_charter		b1610384	0 x 15, 15 x 4	0	0	15
+014a16f1	vehiclemod	Cyan	vehiclemod_cmn_lightmod_neonlights_front_cyan		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+01588dbd	vehiclemod	Live Fast, Drive Faster!	vehiclemod_carbonrs_livery_excon_constructpuzzle		778ae5ef	9 x 18, 15 x 1	0	9	15
+04a698bf	vehiclemod	Green	vehiclemod_cmn_lightmod_neonlights_front_green		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+05d2715a	vehiclemod	Paradisal Keys	vehiclemod_yougaxl_livery_keylento_unique_001		1cecde3a	9 x 16, 15 x 3	0	9	15
+0656b16a	vehiclemod	Blue	vehiclemod_cmn_lightmod_neonlights_back_blue		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+08c254e5	vehiclemod	Marker Pen	vehiclemod_cmm_livery_abstract_swiggles_002		becf1f61	9 x 16, 15 x 3	0	9	15
+0df55686	vehiclemod	Red	vehiclemod_cmn_lightmod_neonlights_back_red		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+11f9f537	vehiclemod	Brand Collection 3	vehiclemod_cmn_stickers_windscreen_r_jdm_list_1x2_03		57bb9063	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+1357bca8	vehiclemod	Camo Blood	vehiclemod_cmm_livery_camo_6color_002		fbbf184a	13 x 16, 15 x 3	0	13	15
+17d02126	vehiclemod	Tune In, Drop Out	vehiclemod_rancher_livery_excon_psychedelic		adfdd260	9 x 16, 15 x 3	0	9	15
+197e072a	vehiclemod	Zenshin Logo	vehiclemod_cmn_stickers_windscreen_r_tuner_zenshin_2x1_01		5412d75d	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+1a07a6e1	vehiclemod	Devildirt	vehiclemod_cmn_stickers_windscreen_offroad_devildirt_l_01		9d17f9d3	9 x 15, 13 x 1, 15 x 3	0	9	15
+1d860200	vehiclemod	Fractured	vehiclemod_cmm_livery_camo_fracture_001		95a01417	13 x 18, 15 x 1	0	13	15
+21d08936	vehiclemod	Mint	vehiclemod_cmn_lightmod_neonlights_back_mint		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+27f47ba7	vehiclemod	Infernal	vehiclemod_avarus_livery_customs1_002		08ce5008	9 x 16, 15 x 3	0	9	15
+28c03920	vehiclemod	Bergkante	vehiclemod_cmn_stickers_windscreen_r_offroad_bergkante_2x1_01		f81ca14b	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+2e5cbb26	vehiclemod	Tagged Bike	vehiclemod_carbonrs_livery_excon_hangingtree		8709bb8e	9 x 16, 15 x 3	0	9	15
+36f4b1b2	vehiclemod	Spooked Out	vehiclemod_parkland_excon_halloweenhouse_livery		3d95ee11	9 x 16, 15 x 3	0	9	15
+3c01fc05	vehiclemod	Dirt Track	vehiclemod_cmm_livery_offroad_tread_003		8369e845	13 x 18, 15 x 1	0	13	15
+42b7407e	vehiclemod	Purple	vehiclemod_cmn_lightmod_neonlights_front_purple		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+48c11098	vehiclemod	Treasured Hustler	vehiclemod_hustler_livery_excon_fumigationtent_02		d677ea92	9 x 16, 15 x 3	0	9	15
+491594e7	vehiclemod	Green	vehiclemod_cmn_lightmod_neonlights_back_green		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+492c8380	vehiclemod	Thrillbilly Patriot	vehiclemod_cmn_stickers_windscreen_r_pu_thrillbilly_flag_01		70283a22	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+4e1fe40b	vehiclemod	Gold	vehiclemod_cmn_lightmod_neonlights_front_gold		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+524e3f96	vehiclemod	Gellhorn International Raceway	vehiclemod_lplate_motorbike_sp_gellhornracing_01		18690fd7	13 x 16, 15 x 3	0	13	15
+57df0168	vehiclemod	Blue	vehiclemod_cmn_lightmod_neonlights_front_blue		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+58cb417a	vehiclemod	White	vehiclemod_cmn_lightmod_neonlights_front_white		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+59d0f97f	vehiclemod	Hot Pink	vehiclemod_cmn_lightmod_neonlights_front_pink		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+5c4b4037	vehiclemod	Fantasy Mistress	vehiclemod_yougaxl_brand_sexyladyexcon1_clean		bc5fdc24	9 x 16, 15 x 3	0	9	15
+5fd19d8e	vehiclemod	Berserker Rush Blue	vehiclemod_sanchez_livery_berzerker1_001		1230f6e2	13 x 16, 15 x 3	0	13	15
+620d14e8	vehiclemod	Gellhorn Rally X Sunstrip	vehiclemod_cmn_stickers_sunstrip_rallycross		e36802a4	13 x 16, 15 x 3	0	13	15
+62fe48a5	vehiclemod	Phoenix Reborn	vehiclemod_phoenix_livery_classicbonetbird_redgold		99b30669	0 x 16, 15 x 3	0	0	15
+645305ce	vehiclemod	Death Metal	vehiclemod_yougaxl_livery_deathmetal_001		a1963c5a	9 x 18, 15 x 1	0	9	15
+6652b187	vehiclemod	Coal Roll	vehiclemod_cmn_exhaust_vfx_coal_roll		35feea20	13 x 17, 14 x 2	0	13	14
+6955cc0c	vehiclemod	Thrillbilly Camo	vehiclemod_cmn_stickers_windscreen_r_pu_thrillbilly_camo_01		70283a22	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+72b922bc	vehiclemod	Blingin'	vehiclemod_cmm_livery_dollabling_002		f883ae88	9 x 16, 15 x 3	0	9	15
+72e8e620	vehiclemod	Gellhorn International Raceway	vehiclemod_front_rear_lplate_sp_gellhornracing_01		cc913ab8	13 x 16, 14 x 2, 15 x 1	0	13	14
+7488c6fc	vehiclemod	Berserker Rush Green	vehiclemod_sanchez_livery_berzerker1_002		1230f6e2	13 x 16, 15 x 3	0	13	15
+76f3d24b	vehiclemod	White	vehiclemod_cmn_lightmod_neonlights_back_white		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+85845214	vehiclemod	Purple	vehiclemod_cmn_lightmod_neonlights_back_purple		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+88dc07a7	vehiclemod	Psychedelia	vehiclemod_youga2_livery_excon_hippy_abandoned_van		8d9d0bbb	9 x 16, 15 x 3	0	9	15
+8bd29649	vehiclemod	Artist Ahol 'Geographies of Trash'	vehiclemod_blista2_livery_unique_ahol		366746c3	9 x 16, 15 x 3	0	9	15
+912bea08	vehiclemod	Police Issue Steelie Rims	vehiclemod_rim_offroad_006		57fa2a1b	9 x 15, 13 x 1, 15 x 3	0	9	15
+936332f8	vehiclemod	Orange	vehiclemod_cmn_lightmod_neonlights_front_orange		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+954f4555	vehiclemod	Orange	vehiclemod_cmn_lightmod_neonlights_back_orange		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+9d8a2e73	vehiclemod	TORQ Driftmeister Rims	vehiclemod_rim_street_003		5efbf00f	9 x 15, 13 x 1, 15 x 3	0	9	15
+aa6b979b	vehiclemod	Hawx Mud Tires	vehiclemod_tyre_preset_car_mud_hawx_001		bfd72090	9 x 15, 13 x 1, 15 x 3	0	9	15
+ac463720	vehiclemod	Mudwasser	vehiclemod_cmn_stickers_windscreen_offroad_mudwasser_l_01		54e455fe	9 x 15, 13 x 1, 15 x 3	0	9	15
+ad79cc74	vehiclemod	Red	vehiclemod_cmn_lightmod_neonlights_front_red		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+adbd45ed	vehiclemod	MyWays Fanatic	vehiclemod_manchez_livery_excon_bridgejump_01		3be95131	9 x 18, 15 x 1	0	9	15
+b384b3f9	vehiclemod	Rugged Snowflake Off-Road Rims	vehiclemod_rim_offroad_043		d3ebee69	9 x 15, 13 x 1, 15 x 3	0	9	15
+b688940e	vehiclemod	Hot Pink	vehiclemod_cmn_lightmod_neonlights_back_pink		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+b7d2ed87	vehiclemod	Artist 1010	vehiclemod_cheetah2_livery_excon_puzzle_001		19bb1884	9 x 16, 15 x 3	0	9	15
+b99ff5e0	vehiclemod	Cyan	vehiclemod_cmn_lightmod_neonlights_back_cyan		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+ba7353ea	vehiclemod	NEDS	vehiclemod_cmn_stickers_windscreen_r_tuner_neds_2x1_01		778d962f	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+bc236ab7	vehiclemod	Star Spangled	vehiclemod_cmm_livery_muscle_flag2_001		eedc329d	13 x 16, 15 x 3	0	13	15
+bca615d0	vehiclemod	Rimbalzo Race Tires	vehiclemod_tyre_preset_car_race_rimbalzo_001		48769e91	13 x 16, 15 x 3	0	13	15
+c07d2ca4	vehiclemod	Gellhorn Rally X	vehiclemod_cmn_stickers_windscreen_f_race_rallycross_8x1_01		e36802a4	13 x 16, 15 x 3	0	13	15
+c41af4b6	vehiclemod	Atomic Off-Road Tires	vehiclemod_tyre_preset_offroad_extreme_atomic_001		1ade1bf3	9 x 15, 13 x 1, 15 x 3	0	9	15
+c4e8af8f	vehiclemod	Yellow	vehiclemod_cmn_lightmod_neonlights_front_yellow		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+ca6b1a16	vehiclemod	Pixel Overdose	vehiclemod_elegy_excon_constructionsite_puzzle_livery1_clean		452a52ea	9 x 16, 15 x 3	0	9	15
+cbb3299d	vehiclemod	Red LEDs	vehiclemod_cmn_lightmod_c_headlights_ind_h_l_red		f6e86521	13 x 17, 14 x 2	0	13	14
+d085b395	vehiclemod	Forgbilt Spoke Race Rims	vehiclemod_rim_race_029		22d29813	13 x 16, 15 x 3	0	13	15
+d5321f35	vehiclemod	Thrillbilly Monochrome	vehiclemod_cmn_stickers_windscreen_r_pu_thrillbilly_logo_02		70283a22	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+d8b03e72	vehiclemod	Copperheads Racer	vehiclemod_gauntlet4_copperheadsmascot1_clean		8bdc5da7	9 x 16, 15 x 3	0	9	15
+e292c5e3	vehiclemod	Venturas BLVD Pro Racer	vehiclemod_elegy_livery_lyr2_vbfighter002		258a4c7e	0 x 15, 15 x 4	0	0	15
+e4c78d56	vehiclemod	Gold	vehiclemod_cmn_lightmod_neonlights_back_gold		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+ecb0aaa5	vehiclemod	Brand Collection 4	vehiclemod_cmn_stickers_windscreen_r_jdm_list_1x2_04		438d5327	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+f043d880	vehiclemod	All-Stars	vehiclemod_deviant_livery_unique_capri_001		6e4c4649	9 x 18, 15 x 1	0	9	15
+f106bb58	vehiclemod	Mint	vehiclemod_cmn_lightmod_neonlights_front_mint		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+f17101b3	vehiclemod	Show Off The Road	vehiclemod_cmn_stickers_windscreen_offroad_showoffroad_l_01		636d7d73	9 x 15, 13 x 1, 15 x 3	0	9	15
+f8a90741	vehiclemod	Painted	vehiclemod_vitello_livery_excon_tacky_house		4f863b37	9 x 16, 15 x 3	0	9	15
+f9da6b9d	vehiclemod	American Glory	vehiclemod_zombieb_livery_excon_american_flag		c9aa26bb	9 x 16, 15 x 3	0	9	15
+fb670fa9	vehiclemod	Yellow	vehiclemod_cmn_lightmod_neonlights_back_yellow		77a297a9	9 x 15, 13 x 1, 14 x 2, 15 x 1	0	9	14
+381809f8	vehiclespec	'55 Stanier	vehiclespec_stanier55_base_spec_item		4fb82a98	0 x 15, 15 x 4	0	0	15
+60b03d92	weapondeco	The OG	weapondeco_pattern_bonus_003_01		ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
+00e292b5	weaponkit	GRX 556	weaponkit_autorifle_carbine_reward_cmp_wpnex_02		a028f2bb	0 x 14, 15 x 5	0	15	15
+017f9fed	weaponkit	Martha's 1922	weaponkit_pistol_service_excon_secreotrbf_01		8d8d87fd	0 x 16, 15 x 3	0	0	15
+02679e44	weaponkit	Explorer's Knife	weaponkit_melee_knife_diver_discoapp2		856f9a76	0 x 16, 15 x 3	0	0	15
+0bfab262	weaponkit	Eris Fresh DSG	weaponkit_smg_tactical_cmp_goods_01		f1e3cfdd	0 x 15, 15 x 4	0	0	15
+0c7ed785	weaponkit		weaponkit_revolver_long_001		fb6b7132	0 x 15, 15 x 4	0	0	15
+0cb1ac53	weaponkit	Kingfishers W-22	weaponkit_tacrifle_sporting_reward_kfish_01		37451509	0 x 14, 15 x 5	0	15	15
+0d6f81ae	weaponkit	Hostile Super400	weaponkit_shotgun_combat_cmp_grlab_01		3cefcab9	0 x 16, 15 x 3	0	0	15
+0dcc553c	weaponkit	Mercenary LMG 6	weaponkit_heavy_gpmg_puzzscp3_01		9213b824	0 x 16, 15 x 3	0	0	15
+0eb9aede	weaponkit	Stoner K17 MCD	weaponkit_pistol_polymer_auto_excon_discomdd_01		c82204a0	0 x 16, 15 x 3	0	0	15
+11a1b24a	weaponkit	Dirty Drifter	weaponkit_shotgun_sbs_standard_excon_discomc_01		46f4f5ae	0 x 16, 15 x 3	0	0	15
+1eac0ce3	weaponkit	San4San Gorse 425	weaponkit_shotgun_pumpaction_short_reward_s4s_01		823a7f4a	0 x 16, 15 x 3	0	0	15
+24708d4a	weaponkit	Cargo H&L .38	weaponkit_revolver_civilian_excon_puzzscp1d_01		b5454554	0 x 16, 15 x 3	0	0	15
+2734929a	weaponkit	Kolt & Associates Vatra	weaponkit_smg_heavy_reward_kolt_01		d9b93412	0 x 15, 15 x 4	0	0	15
+2c65966e	weaponkit	Pete's KZ-59	weaponkit_autorifle_assault_character_pete_01		1ed24d36	0 x 16, 15 x 3	0	0	15
+2d4b3165	weaponkit	Raul's CQB 556	weaponkit_autorifle_carbine_character_raul_01		214ec277	0 x 16, 15 x 3	0	0	15
+2f1c94e7	weaponkit	Clunker 556	weaponkit_autorifle_carbine_reward_kolt_01		bb18986f	0 x 15, 15 x 4	0	0	15
+38065d83	weaponkit	Chromium W-10	weaponkit_smg_micro_reward_s4s_01		ecec3bff	0 x 16, 15 x 3	0	0	15
+4b76ed28	weaponkit	Zodiac Nipper .38	weaponkit_pistol_civilian_reward_3am_01		63acaf92	0 x 16, 15 x 3	0	0	15
+4b9fc780	weaponkit	Swamp Bait Akulus	weaponkit_revolver_heavy_excon_discocs2_01		8517dc7f	0 x 16, 15 x 3	0	0	15
+4cd636ac	weaponkit	Kingpin Heathen	weaponkit_autorifle_bullpup_cmp_drgkp_01		e89fea99	0 x 15, 15 x 4	0	0	15
+4e1ccd51	weaponkit	EJ's K17	weaponkit_pistol_polymer_excon_discodca_01		5dbc4cb4	0 x 16, 15 x 3	0	0	15
+50b817d4	weaponkit	Hunter's Laird 350	weaponkit_sniper_country_ie_ha_01		453f9a4c	0 x 16, 15 x 3	0	0	15
+50f88a6e	weaponkit	Donnie's Knife	weaponkit_melee_knife_fixed_character_donnie_01		05de3aed	0 x 16, 15 x 3	0	0	15
+51d3a2e9	weaponkit	Convict Kalinga .50	weaponkit_pistol_fiftycal_excon_discopt1_01		1a25d025	0 x 16, 15 x 3	0	0	15
+520e3438	weaponkit	DWNPLY's K17	weaponkit_pistol_polymer_character_dwnply_01		947d0e14	0 x 16, 15 x 3	0	0	15
+555e2464	weaponkit	Little Friend W-10	weaponkit_smg_micro_reward_excon_01		5c9f6cd5	0 x 16, 15 x 3	0	0	15
+56d31b70	weaponkit	Couch Potato Mustang .357	weaponkit_revolver_magnum_excon_discosts_01		6286f90c	0 x 16, 15 x 3	0	0	15
+5a297b68	weaponkit	Brainwasher 1922	weaponkit_pistol_service_excon_dtmku_01		39185bf2	0 x 16, 15 x 3	0	0	15
+5e50e4e2	weaponkit	Copperheads W-14	weaponkit_tacrifle_hunting_excon_puzzscp2_01		6bfa83d6	0 x 16, 15 x 3	0	0	15
+60daf863	weaponkit	Kolt & Associates 556	weaponkit_autorifle_carbine_reward_kolt_02		ed4d7cd8	0 x 15, 15 x 4	0	0	15
+6267136c	weaponkit	Candy Suxxx Bat	weaponkit_melee_bat_reward_candysuxx_01		f45178b4	0 x 16, 15 x 3	0	0	15
+62dd0d81	weaponkit	Cold War 556	weaponkit_autorifle_carbine_excon_puzzbwsh_01		300d4284	0 x 15, 15 x 4	0	0	15
+639ca278	weaponkit	Kingfishers Laird 350	weaponkit_sniper_country_reward_kfish_01		4b57cf56	0 x 15, 15 x 4	0	0	15
+64572c77	weaponkit	Gil's Kalinga .50	weaponkit_pistol_fiftycal_character_gil_01		f02040be	0 x 15, 15 x 4	0	0	15
+65761b58	weaponkit	Bae-Luxe's Bat	weaponkit_melee_bat_character_baelux_01		a856f5b8	0 x 15, 15 x 4	0	0	15
+6856d78e	weaponkit	Guardia Brothers VF5	weaponkit_smg_compact_reward_guardia_01		bb83dafe	0 x 15, 15 x 4	0	0	15
+6e8770ba	weaponkit	Soldier's Combat Knife	weaponkit_melee_knife_combat_excon_discohtot_01		454a2160	0 x 16, 15 x 3	0	0	15
+6ff3db61	weaponkit	Marabunta Grande KZ-59	weaponkit_autorifle_assault_reward_m7_01		564030bf	0 x 15, 15 x 4	0	0	15
+70c4d65d	weaponkit	Raul's 1922	weaponkit_pistol_service_character_raul_01		cdb6edae	0 x 16, 15 x 3	0	0	15
+71500633	weaponkit	Roxy's W-10	weaponkit_smg_micro_character_dimez_01		b0a37c39, db9a6730	0 x 16, 15 x 3	0	0	15
+71ce2f14	weaponkit	Tyrone's W-10	weaponkit_smg_micro_character_tyrone_01		04af6362	0 x 16, 15 x 3	0	0	15
+73196453	weaponkit	FIB SM-69	weaponkit_sniper_hunter_excon_secresdr2_01		12746578	0 x 16, 15 x 3	0	0	15
+79e5735b	weaponkit	Final Chapter KVGA-12	weaponkit_shotgun_auto_reward_fchapter_01		f12f8824	0 x 15, 15 x 4	0	0	15
+7ac01354	weaponkit	Chronic Vatra	weaponkit_smg_heavy_cmp_indwg_01		d17aa571	0 x 16, 15 x 3	0	0	15
+811509a3	weaponkit	Island Poacher FF-50	weaponkit_sniper_heavy_ie_murder_01		04455db3	0 x 16, 15 x 3	0	0	15
+83c4ecc5	weaponkit	Tallaloko Knife	weaponkit_melee_knife_fixed_ie_puzzthp_01		36607104	0 x 16, 15 x 3	0	0	15
+879291fc	weaponkit	Furry DW-9	weaponkit_smg_combatpdw_ie_furpt_01		8944f761, e59214f5	0 x 16, 15 x 3	0	0	15
+8a61ac9b	weaponkit		weaponkit_launched_grenade_001		08f523cb, ce1670ce, fb6b7132	0 x 16, 14 x 3	0	0	14
+8af6ecb7	weaponkit	Raul's Heist 556	weaponkit_autorifle_carbine_character_raul_02		0f059de5	0 x 16, 15 x 3	0	0	15
+8d73e454	weaponkit	Shark Knife	weaponkit_melee_knife_diver_excon_discosc_01		78cc057f	0 x 16, 15 x 3	0	0	15
+92ac39dc	weaponkit	Throttler Verro	weaponkit_shotgun_semiauto_short_reward_fchapter_01		cd5b9b5f	0 x 15, 15 x 4	0	0	15
+95587c52	weaponkit	Monty's 1922	weaponkit_pistol_service_character_monty_01		6772295f	0 x 16, 15 x 3	0	0	15
+95ce7b6c	weaponkit	Money Bag 1922	weaponkit_pistol_service_excon_puzzmba2_02		c33fcfb1	0 x 16, 15 x 3	0	0	15
+97e22c2f	weaponkit	PTT Youngin$ K17	weaponkit_pistol_polymer_reward_ptt_01		3450bac5	0 x 15, 15 x 4	0	0	15
+9b775a81	weaponkit	Bae-Luxe's W-10	weaponkit_smg_micro_character_dimez_02		b0a37c39, c9e0c3bd	0 x 16, 15 x 3	0	0	15
+9ba43839	weaponkit	Gun Nut SMS-01	weaponkit_sniper_hunter_adv_ie_gunnt_01		fdbfe7f1	0 x 16, 15 x 3	0	0	15
+9c1bf672	weaponkit	Francisco's LMG 6	weaponkit_heavy_gpmg_character_kordell_01		b61ca7ec	0 x 16, 15 x 3	0	0	15
+9d09b5d0	weaponkit	Black Eagle Import Kalinga .50	weaponkit_pistol_fiftycal_reward_puzzbew_01		d64cc074	0 x 16, 15 x 3	0	0	15
+9d587f85	weaponkit	Mister Mangrove Laird 350	weaponkit_sniper_country_css_mmgmp_01		ae83d493	0 x 16, 15 x 3	0	0	15
+9da186b7	weaponkit	Crabshack VF5	weaponkit_smg_compact_excon_secrearo_01		40156341	0 x 15, 15 x 4	0	0	15
+9e7557a0	weaponkit	Dumpster K17 MCD	weaponkit_pistol_polymer_auto_ie_dump_01		52fb0e7a	0 x 16, 15 x 3	0	0	15
+9f65abb0	weaponkit	La Polilla Negra VF-G1	weaponkit_autorifle_special_reward_lpn_01		92e4eb4f	0 x 15, 15 x 4	0	0	15
+a0bb0fa6	weaponkit	Gutterball Moreland 850	weaponkit_shotgun_pumpaction_reward_kolt_01		b59506d9	0 x 15, 15 x 4	0	0	15
+a1bf5c2b	weaponkit		weaponkit_heavy_gpmg_001		08f523cb, b41de164, fb6b7132	0 x 16, 14 x 3	0	0	14
+a634a68b	weaponkit	Unpacked Comshot 12	weaponkit_shotgun_assault_excon_discoklmg_01		42823172	0 x 16, 15 x 3	0	0	15
+a8151ff9	weaponkit	Deadringer 1922	weaponkit_pistol_service_excon_puzzmba2_01		654b13d5	0 x 16, 15 x 3	0	0	15
+a9d4522f	weaponkit	CPD Moreland 850	weaponkit_shotgun_pumpaction_reward_law_01		70dc74cf	0 x 16, 15 x 3	0	0	15
+ab657cd9	weaponkit	The Guardian ES18	weaponkit_pistol_military_burst_reward_guardia_01		4f86a3e5	0 x 15, 15 x 4	0	0	15
+b042ca80	weaponkit	Twin's Laird 350	weaponkit_sniper_country_excon_discohs2_01		14693624	0 x 16, 15 x 3	0	0	15
+b1ac303b	weaponkit	Assassin Nipper .38	weaponkit_pistol_civilian_excon_puzzbwsb_01		8219cf9b	0 x 15, 15 x 4	0	0	15
+b45b016e	weaponkit	Lyle's H&L .38	weaponkit_revolver_civilian_excon_secreotrcf_01		4d6ecbbf	0 x 16, 15 x 3	0	0	15
+b8c92e0f	weaponkit	Cursed Knife	weaponkit_melee_knife_fixed_excon_secrelm3_01		8433d1d5	0 x 16, 15 x 3	0	0	15
+ba673de7	weaponkit		weaponkit_launched_rpg_001		08f523cb, 7d650c8c, fb6b7132	0 x 16, 14 x 3	0	0	14
+c40f3ec4	weaponkit	Double Cross Vatra	weaponkit_smg_heavy_excon_puzzys_01		6634646a	0 x 16, 15 x 3	0	0	15
+c487db86	weaponkit	La Polilla Negra KZ-59	weaponkit_autorifle_assault_reward_lpn_01		eac2a9ab	0 x 15, 15 x 4	0	0	15
+c8db537a	weaponkit	San4San K17	weaponkit_pistol_polymer_reward_s4s_01		7e5a91ca	0 x 16, 15 x 3	0	0	15
+cfe4614a	weaponkit	Kingfishers Akulus	weaponkit_revolver_heavy_reward_kfish_01		b4f4f106	0 x 16, 15 x 3	0	0	15
+d127a8df	weaponkit	Cockroach Xtreme 556	weaponkit_autorifle_carbine_excon_discopsu_01		46ff747c	0 x 16, 15 x 3	0	0	15
+d1f59b29	weaponkit	Cruel Huntsman's SM-69	weaponkit_sniper_hunter_excon_discocs2_01		db1939fd	0 x 16, 15 x 3	0	0	15
+d6587a06	weaponkit	Donnie's H&L .38	weaponkit_revolver_civilian_character_donnie_01		6b2fbf18	0 x 15, 15 x 4	0	0	15
+d6856f41	weaponkit	Black Eagle Import M306 TMR	weaponkit_tacrifle_marksman_adv_excon_puzzbew_01		eeeb4dcc	0 x 15, 15 x 4	0	0	15
+d7979f08	weaponkit	Marabunta Grande Hobo	weaponkit_shotgun_sbs_short_ie_tortr_01		a89fd4a3	0 x 16, 15 x 3	0	0	15
+da248785	weaponkit	Brian's 1922	weaponkit_pistol_service_character_brian_01		25037ad6	0 x 16, 15 x 3	0	0	15
+db02c2bc	weaponkit	Buntosaurus Bat	weaponkit_melee_bat_metal_excon_discodw_01		4887fea3	0 x 16, 15 x 3	0	0	15
+dbcadd80	weaponkit	Redneck W-22	weaponkit_tacrifle_sporting_excon_discotif_01		38681045	0 x 16, 15 x 3	0	0	15
+dd6a1fb3	weaponkit	Ride Free H&L .38	weaponkit_revolver_civilian_reward_fchapter_01		27aea44a	0 x 15, 15 x 4	0	0	15
+e0fb4976	weaponkit	Midlife Crisis VF5	weaponkit_smg_compact_ie_psmug_01		991caffa	0 x 16, 15 x 3	0	0	15
+e2d331af	weaponkit	Guardia Brothers FRA	weaponkit_autorifle_battle_reward_guardia_01		a33e3cab	0 x 16, 15 x 3	0	0	15
+e2e00556	weaponkit	Scrapper VF5C	weaponkit_smg_compact_reward_kolt_short_01		ba66eed4	0 x 15, 15 x 4	0	0	15
+e467d276	weaponkit	Turnt Nipper .38	weaponkit_pistol_civilian_excon_discocp1_01		40c7afa7	0 x 16, 15 x 3	0	0	15
+e4e24e72	weaponkit	San4San KZ-59	weaponkit_autorifle_assault_reward_s4s_01		0e747543	0 x 15, 15 x 4	0	0	15
+e60b1c1f	weaponkit	Russo's 1922	weaponkit_pistol_service_excon_puzzbwpb_01		cd878674	0 x 15, 15 x 4	0	0	15
+e6e3a4e2	weaponkit	Final Chapter Shortstraw	weaponkit_shotgun_double_short_cmp_cwash_01		ca5764af	0 x 15, 15 x 4	0	0	15
+e96513dc	weaponkit	Internal Affairs FF-SR	weaponkit_sniper_service_excon_secresdr4_01		6de98e37	0 x 16, 15 x 3	0	0	15
+ec0bdc6a	weaponkit	Drug Mule KZ-59	weaponkit_autorifle_assault_excon_discodps_01		7cae99e8	0 x 16, 15 x 3	0	0	15
+ec552a26	weaponkit	Hellspawn Comshot 12	weaponkit_shotgun_assault_mission_dtchdt_01		b76a1acd	0 x 16, 15 x 3	0	0	15
+f1652289	weaponkit	Smuggler Gorse 425	weaponkit_shotgun_pumpaction_short_excon_discodaic_01		a92dda67	0 x 15, 15 x 4	0	0	15
+f2abae5d	weaponkit	Killtelligence SM-69	weaponkit_sniper_hunter_mission_collehunt_01		aa4fe026	0 x 15, 15 x 4	0	0	15
+f71dd6de	weaponkit	Low Point Nipper .38	weaponkit_pistol_civilian_character_lucia_prologue		6413d066	0 x 16, 15 x 3	0	0	15
+f7d3f9b2	weaponkit	Conspiracist Type 9	weaponkit_smg_machine_excon_discoba_01		854cd0e7	0 x 15, 15 x 4	0	0	15
+f80bfc1e	weaponkit	IAA SMS-01	weaponkit_sniper_hunter_adv_excon_secresdr3_01		fcbec834	0 x 16, 15 x 3	0	0	15
+f823d5f4	weaponkit	Quarter Mile ES9	weaponkit_pistol_military_reward_ccart_01		d7a0b677	0 x 15, 15 x 4	0	0	15
+fa45f3cf	weaponkit	The Patriarch DRX	weaponkit_pistol_tactical_excon_discoopvc_01		b7c7eac2	0 x 16, 15 x 3	0	0	15
+ffb3151d	weaponkit	Marabunta Grande Type 9	weaponkit_smg_machine_reward_m7_01		611174da	0 x 16, 15 x 3	0	0	15
+1fef3cbd	weaponspec	Hauners H-AT	weaponspec_launched_rpg_default		08f523cb, 7d650c8c, fb6b7132	0 x 16, 14 x 3	0	0	14
+29e48687	weaponspec	Baseball Bat	weaponspec_melee_bat_default		f45178b4	0 x 16, 14 x 3	0	0	14
+7115d13a	weaponspec	Deever Tech GLR40	weaponspec_launched_grenade_default		08f523cb, ce1670ce, fb6b7132	0 x 16, 14 x 3	0	0	14
+a856495a	weaponspec	Aluminum Bat	weaponspec_melee_bat_metal		4887fea3, a856f5b8	0 x 15, 14 x 3, 15 x 1	0	0	14
+f2fb85f4	weaponspec	Goodwin LMG 6	weaponspec_heavy_gpmg_default		08f523cb, 9213b824, b41de164, b61ca7ec, fb6b7132	0 x 16, 14 x 3	0	0	14
