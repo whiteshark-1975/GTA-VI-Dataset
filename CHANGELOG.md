@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Distinguish character schedules and house repairs
+
+Across 43 snapshots, each repair marker agreed with its paired flow tag and interaction record. The punching bag has a distinct triplet (af1d92ea, e0cd1902, 5d7be327). It appears in 25 files. Nine of the 34 files marked house complete lack it. Avoid adding the bag from house completion alone.
+
 ## 2026-12-25 - Podcast playback and saved displays
 
 The same 20 episode IDs appear in six series in each of 43 distinct readable snapshots. Normalize signed podcast and episode identifiers to unsigned 32-bit values for lookup only. The table aggregates 860 observations. Series names are mapped. Episode numbers describe order within the save, without a verified episode title.

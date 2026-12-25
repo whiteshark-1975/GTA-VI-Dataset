@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Active schedules](research/index.html#active-schedules) · [Repair evidence](research/index.html#repair-evidence) · Distinguish character schedules and house repairs
+
 [Podcast episodes](research/index.html#podcast-episodes) · [Media displays](research/index.html#media-displays) · Podcast playback and saved displays
 
 [Tutorial records](research/index.html#tutorial-records) · Separate tutorial visibility and exhaustion
