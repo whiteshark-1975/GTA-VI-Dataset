@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Unlock observations](research/index.html#unlock-observations) · Compare every represented award target in the original 19 saves and six further examples.
+
 [Phone settings](research/index.html#phone-settings) · Compare active phone settings by character across 25 distinct files.
 
 [Item templates](research/index.html#item-templates) · Browse 1,811 components and 969 populated slot defaults, including 62 weapon builds, 107 outfits and 28 property templates.

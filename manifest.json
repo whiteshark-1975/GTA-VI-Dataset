@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 11416,
-    "sha256": "094f345279498eda43365278a8b90ca9b713e1be02d581ddb0c5a554827f5277"
+    "bytes": 11623,
+    "sha256": "b8139fbfff60b7259a8fe3e6158f7f8d6314fc1ce726d347a29fbc263ac7e5c1"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 6986,
-    "sha256": "fc616f638c5ea3813fa08b6c3c6c6c44f6d4a544a2793eef61e410df45db7944"
+    "bytes": 7143,
+    "sha256": "2d45c6ee94bc1bbc707268f66ceceef3996a82e75fbbe65f50cfe649bc82fd20"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 21083,
-    "sha256": "75c5ea1229854f7305bd3b1619cd80705ffc8abe6f4eba7a8c64e463f5a71098"
+    "bytes": 21395,
+    "sha256": "f7f388a149e5da87275833196055a1592c85bf22e30d952a19848d4fa9f0075a"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4042,6 +4042,14 @@
   "research/unlock-membership.tsv": {
     "bytes": 2327758,
     "sha256": "f58563c2b11fedcf8a5f012e07bcb74dc2e04427d9cb46d7a3788d9c9442c479"
+  },
+  "research/unlock-observations.js": {
+    "bytes": 274443,
+    "sha256": "4724b549e9546c43281b9589cb2fad7f722f404c7893fb78b7e26e9fac7c0d2e"
+  },
+  "research/unlock-observations.tsv": {
+    "bytes": 239106,
+    "sha256": "e0ba44dde815871a2845c575285727ede4120ef8b328d663b9d50954b4f8bdc3"
   },
   "research/variant-awards.js": {
     "bytes": 10052,

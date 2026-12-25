@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Unlock observations
+
+Ten additional rows appeared, 181 previously constant targets varied and 98 others showed additional values. The sample includes related checkpoints and modified saves.
+
 ## 2026-12-25 - Tool inventory coverage
 
 Expanded the same tool table to 25 saves. Both characters have examples for 23 of the 24 catalogue entries. The sample includes related checkpoints and modified saves.
