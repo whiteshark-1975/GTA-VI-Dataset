@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 10473,
-    "sha256": "0fe435caa5ce45079647ebd963636d0839e7216a216568321799eef17ce26de1"
+    "bytes": 10780,
+    "sha256": "3b6b4feb0d3f2b8023855a39fb6e9ad08b65d5ed968c5fe61c6196c981b15317"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 6657,
-    "sha256": "69d5daaa27449e1c940a768efe3f44d115bcf9ff86d70410dca7114eb54e0cee"
+    "bytes": 6838,
+    "sha256": "3be94b74079aafa1efc2a52dfb17debb2268f98142bcee10f1e12e2244739d04"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 20328,
-    "sha256": "48751dfac8b63b7cf363b5ffd51083b53c4ff6c262276f88f998fe79d17fe7b1"
+    "bytes": 20720,
+    "sha256": "f384bdf3a0069bcbef36354a5ee4415b62a7538528d7e2f77f9ddbfeccf0872b"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3766,6 +3766,14 @@
   "research/item-labels.tsv": {
     "bytes": 1644213,
     "sha256": "0b07f04f0a780cd19f86a5fd18ec6233e796c3f64349b5c9963576d3e243688f"
+  },
+  "research/item-templates.js": {
+    "bytes": 609024,
+    "sha256": "5905d9cee2dcfd44e118fafe978fe2fe61b718aae00db21efd57a494dc214dc2"
+  },
+  "research/item-templates.tsv": {
+    "bytes": 525827,
+    "sha256": "e20f942c090d457b09141524e8efa9eebdd6fbe135de784aefdf91f4be292b5c"
   },
   "research/kit-drawable-evidence.js": {
     "bytes": 23447,

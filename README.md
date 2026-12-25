@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Item templates](research/index.html#item-templates) · Browse 1,811 components and 969 populated slot defaults, including 62 weapon builds, 107 outfits and 28 property templates.
+
 [Award contents](research/index.html#award-contents) · Trace 3,962 direct items and 689 nested records to their slots, quantities and modifier references.
 
 [Payment records](research/index.html#payment-records) · Compare ten payment pairs and their bank recipients, including an enabled but unpaid example.

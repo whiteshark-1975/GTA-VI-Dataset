@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Item templates
+
+Indexed 493 templates with composite contents or populated slot defaults. All 2,780 template and item lookup pairs reproduce their IDs. Slot references remain distinct from item IDs. Empty default slots and single-item self references are excluded from the component count.
+
 ## 2026-12-25 - Availability by editor area
 
 Mapped the 585 comparison rows to editor areas and documented which actions affect inventory, individual bits or paired records. The original observation columns remain unchanged.
