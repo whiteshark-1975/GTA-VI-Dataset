@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Wardrobe shop references
+
+69 item nodes reference 63 distinct garments at nine named shops. Require a unique clothing shop label in the document and an exact catalogue ID. Forty references use the item attribute and 29 use attribute 45194460. They describe location associations only. Two additional garment state IDs and five tattoo state IDs are separate from shop items. Ownership is determined by the inventory of the loaded save.
+
 ## 2026-12-25 - Base-spec option and dependency checks
 
 The consolidated spec table contains 478,315 relationships. There are 51,787 additional verified slot relationships from directly linked modsets on 266 base models, covering 368 distinct mods. These require the same mod in every applicable variant, one unconditional enabled path, an exact slot with existing editor support and a catalogue-confirmed engine item. Preserve separate spec-level conditions. The 48,899 stitching relationships describe 237 colours reused on multiple models.

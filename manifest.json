@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 20183,
-    "sha256": "2bf0af5dda860d44d1b10c96ade75cd4740ad71c507e4aba529f670d6f1cfbc3"
+    "bytes": 20635,
+    "sha256": "f2f8fe85698ac8c0dfdf216bbdc1c52cc9b8c8bb6916b3f5d99ab47788d40346"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 14416,
-    "sha256": "2a4eae79fd32924454fdc7648268f687cf853e2f9adda68c18a04153169c1745"
+    "bytes": 14616,
+    "sha256": "08d94252d363d8f8d478b25f3666e77fcdcaf19b43dad1d735708123be3b9f5e"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 47042,
-    "sha256": "dc6ea0a702b1af4046c31738438a0eb66835feb08372582acd6e866cf2098aad"
+    "bytes": 47854,
+    "sha256": "5f9905d918b68ea8713e4bb2842bf5cae111caeccf857b10db8bdefc60f9e40d"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4754,5 +4754,29 @@
   "research/preset-parts.tsv": {
     "bytes": 4457360,
     "sha256": "1b7e1e1afaf8d157d4dd3db51c498c91aa4168221ef6a365833b35cfabcce6d3"
+  },
+  "research/garment-shop-links.js": {
+    "bytes": 8307,
+    "sha256": "152d157be391303530dcf5a059e359946993950e92ee9dc5afeb910c48891430"
+  },
+  "research/garment-shop-links.tsv": {
+    "bytes": 7148,
+    "sha256": "592d09bbd251191a50845528c035c303f80af0eec6eb8c17803fb1841095d61a"
+  },
+  "research/tree-sources.js": {
+    "bytes": 45211,
+    "sha256": "69cb3ce52efa76f0ce3f24c1b7b950ea40fa6a1d98d5945ce0351099bc1cf2a2"
+  },
+  "research/tree-sources.tsv": {
+    "bytes": 34576,
+    "sha256": "684d508d2c106e5b3fd834e6c453a3cd69185e41f40b76d77501161e3ea43d58"
+  },
+  "research/tree-attributes.js": {
+    "bytes": 5480000,
+    "sha256": "1d7e3646cf973658c8e174e90ae5286f76651a3b46f65758d3a2daf9cb13aa8c"
+  },
+  "research/tree-attributes.tsv": {
+    "bytes": 4154501,
+    "sha256": "89eea2f383253a17ac5c0d6c17f28305c1451956fcb3073e8e8e8d2d3fdfe470"
   }
 }
