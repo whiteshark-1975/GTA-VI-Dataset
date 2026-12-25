@@ -1,0 +1,842 @@
+Kind	Reference ID	Reference name	Model ID	Model	Model count	Existing standout name	Engine standout
+Preset	0047187a	coastguard_base_spec_preset0	f0e46aee	coastguard	1		
+Preset	011f84eb		44623884	caddy	1		
+Preset	01472aa2	maverick_unique_washingtonbeach_redandblack_preset1	9d0450ca	maverick	1		
+Preset	0164f278	vitello_gellhornracers_filler_preset2	78529595	vitello	1		
+Preset	01ab9cd4	comet7_modshop_track_preset_1	440851d8	comet7	1		
+Preset	01cbdef4	cypher_unique_resto_preset1	68a5d1ef	cypher	1	Bareback Cypher	
+Preset	02186abc	greta_streetracers_filler_preset1	edb3aebd	greta	1		
+Preset	02937760	nightblade2_int_billionaireskygarage_preset1	4b70d427	nightblade2	1		
+Preset	0302bd72	slamvan_unique_tw7_22_whs1_preset1	2b7f9de3	slamvan	1	Rocket Slamvan	
+Preset	03149f19	boxville_unique_grassrivers_cherrypopper_preset1	898eccea	boxville	1	Cherry Popper Boxville	yes
+Preset	03675c0e	crake_unique_washingtonbeach_blackandred_preset1	aae49679	crake	1		
+Preset	03ddeef4	penumbra_unique_capri_pink_preset1	e9805550	penumbra	1	Party Girl Penumbra	yes
+Preset	0420945d	baller2_unique_belville_goldenwheels_preset1	08852855	baller2	1	Pink Sunset Baller	yes
+Preset	04364df2	sanchez_mudclubraces_preset3	2ef89e46	sanchez	1	Sunset Sanchez	yes
+Preset	047844df	italirsx_unique_crosstown_statusauto_preset1	bb78956a	italirsx	1	Status RSX	yes
+Preset	048f41da		6f946279	yosemite	1		
+Preset	054d728d	mallard_unique_frogswater_bluesilver_preset1	8c0b8052	mallard	1		
+Preset	05542cd7		c2974024	seashark	1		
+Preset	059c2182	dodo_unique_tw7_30_preset1	ca495705	dodo	1		
+Preset	05e0fdb3	chino_ie_seniorvigilante_preset1	14d69010	chino	1	Sal's Chino	yes
+Preset	06c3d2eb	futo_unique_lummoxcounty_strippedcar_preset1	7836ce2f	futo	1		
+Preset	06e1588a	akane_ie_vrsession_preset1	8777ee43	akane	1		
+Preset	06ec0aec	picador_unique_frogswater_psychedelic_preset1	59e0fbf3	picador	1	Trippin' Picador	
+Preset	0827cb1b	gauntlet4_excon_mascotmystery_preset1	734c5e50	gauntlet4	1	Copperheads Gauntlet	yes
+Preset	084b316a	dominator7_unique_ambrosia_americanaracecar_preset1	196f9418	dominator7	1	Murica Dominator	
+Preset	084f16bc	xls_unique_waningsands_fitnessinfluencer_preset1	47bbcf2e	xls	1		
+Preset	08959b82	dominator_streetracers_filler_preset	04ce68ac	dominator	1		
+Preset	09652dc8	mallard_unique_lummoxcounty_wornpaintjob_preset1	8c0b8052	mallard	1		
+Preset	09695f4e	ganado_excon_orangecar_preset1	cb84df29	ganado	1	Smush! Ganado	yes
+Preset	098bd363	enduro_unique_grassrivers_offroadmotorcycle_preset1	6882fa73	enduro	1	Flipside Enduro	yes
+Preset	0990f6ab	carbonrs_int_billionaireskygarage_preset1	00abb0c0	carbonrs	1		
+Preset	0aa70462	avarus_unique_millport_strippedcar_preset1	81e38f7f	avarus	1	Hellraiser Avarus	yes
+Preset	0ab22d5b	caddy_golfclub_birthdayballoons_preset1	44623884	caddy	1	Partytime Caddy	yes
+Preset	0ae5d97f	growler_gellhornracers_filler_preset1	4dc079d7	growler	1		
+Preset	0b5a1449	manana_excon_sidewalkshooting_preset1	81634188	manana	1	Cereza Manana	yes
+Preset	0c1986e9	fr36_modshop_track_preset1	e43c11e5	fr36	1		
+Preset	0cddb44c	youga2_discoverable_pyschic_preset1	3d29cd2b	youga2	1	Third Eye Youga	
+Preset	0d410244	dubsta_unique_rialtoislands_red_preset1	462fe277	dubsta	1	Fatstaks Dubsta	yes
+Preset	0d85fdd7		4e4efe36	sfb1000	1		
+Preset	0db71d5f	volatus_unique_airport_bluecamo_preset1	920016f1	volatus	1		
+Preset	0e3292e8	mobilityscooter_unique_pinkpattern_preset1	a9cd7aa5	mobilityscooter	1	Seashell Boomazoom	
+Preset	0e744229	landstalker2_csc_farmmonsterman_transform_preset1	ce0b9f22	landstalker2	1		
+Preset	0e9a48bb	hellion_mudclubraces_preset1	ea6a047f	hellion	1		
+Preset	0fb37dd0	elegy_modshop_track_preset2	0bba2261	elegy	1		
+Preset	1003c959	sfb1000_gellhornracers_filler_preset1	4e4efe36	sfb1000	1		
+Preset	10288f9a	picador_ambrosiaraces_preset1	59e0fbf3	picador	1		
+Preset	1066c631	sungrazer_amb_green_preset1	cc891feb	sungrazer	1		
+Preset	10cbdc2b	buffalo6_gellhornracers_filler_preset2	36f2d2cf	buffalo6	1		
+Preset	10db3b5a	rumpo_unique_watsonbay_rustyhook_preset1	4543b74d	rumpo	1		
+Preset	11166813	flatdeck_unique_kellycounty_arrow_preset1	0273c534	flatdeck	1		
+Preset	118fbee6		2a54c47d	supervolito	1		
+Preset	1220ebb7	caracara4x4_unique_portgellhorn_kolt_preset1	f3a5f200	caracara4x4	1	Truth & Justice Caracara	
+Preset	122cd65f	furia_unique_leaflinks_bronze_preset1	3944d5a0	furia	1		
+Preset	12bcbcd0		8332a49a	lurepredator	1		
+Preset	12bee238	emerus_excon_cargo_preset1	4ee74355	emerus	1	Black Widow Emerus	yes
+Preset	13104e5e		b802dd46	rebel	1		
+Preset	134c1165	sanchez_excon_killerkaren_preset1	2ef89e46	sanchez	1	Memorial Sanchez	yes
+Preset	13d7a18d	cypher_unique_crosstown_statusauto_preset1	68a5d1ef	cypher	1	Burning Cypher	yes
+Preset	13f3595a	tailgater2_amb_vandal_preset1	b5d306a4	tailgater2	1		
+Preset	14803efd	tempesta_gellhornracers_filler_preset2	1044926f	tempesta	1		
+Preset	148e3b60	cavalcade3_unique_downtown_narcoscar_preset1	c29f8f4e	cavalcade3	1	Narcos Cavalcade	yes
+Preset	149b25ef	polmav_unique_policespecial_preset1	1517d4d9	polmav	1		
+Preset	14b94cea	woodland_unique_keylento_hippy_preset1	dcbe2e3f	woodland	1	Flower Child Woodland	yes
+Preset	14e23b3c	dodo_mis_smuggler_pelicanvalley_preset1	ca495705	dodo	1		
+Preset	15626535	sfb1000_streetracers_filler_preset	4e4efe36	sfb1000	1		
+Preset	157ad133	pmp700_snapmatic_preset1	20fe4623	pmp700	1		
+Preset	158960e7	swift_unique_rockridge_hospital_preset1	ebc24df2	swift	1		
+Preset	15d40ed3	yougaxl_unique_southbeach_beervan_preset1	1779bdf3	yougaxl	1		
+Preset	162aaa39	sandkingxt_mudclubraces_preset2	5255a737	sandkingxt	1		
+Preset	16cefe2e	maverick_unique_tr_abi_02_preset1	9d0450ca	maverick	1		
+Preset	16fddc93	akane_unique_gellhorn_missingbodypanels_preset1	8777ee43	akane	1		
+Preset	177a4c8a	patriot3_unique_lummoxcounty_buttoutvehicle_preset1	d80f4a44	patriot3	1		
+Preset	178f37a4	yougaxl_unique_millport_strippedcar_preset1	1779bdf3	yougaxl	1	Driveshaft Youga	yes
+Preset	184543ff	mobilityscooter_unique_retro_preset1	a9cd7aa5	mobilityscooter	1	Yesteryear Boomazoom	yes
+Preset	1868974c	erode_excon_forestfigure_preset1	7324e3d9	erode	1	Midsummer Erode	
+Preset	18d98055		8a7c7ac3	ragno	1		
+Preset	19b0b415		9d0450ca	maverick	1		
+Preset	19d4d1ae	coquette4_gellhornrace_filler_preset	3c4e2113	coquette2	1		
+Preset	1a9bcc0a	enduro_mudclubraces_preset1	6882fa73	enduro	1		
+Preset	1aa03d03		b66ead61	azure	1		
+Preset	1aa57d77		ebc24df2	swift	1		
+Preset	1b4f2554	fr36_modshop_track_preset2	e43c11e5	fr36	1		
+Preset	1b8d754f	burrito_unique_waningsands_golf_preset1	afbb2ca4	burrito	1		
+Preset	1baa3324	impaler6_snapmatic_preset1	f55d2f7a	impaler6	1		
+Preset	1bd38367	fcr_mis_club_scuffle_preset1	25676eaf	fcr	1	Dogfight FCR	
+Preset	1bdb0801		2954a08a	iota	1		
+Preset	1be355a5		4543b74d	rumpo	1		
+Preset	1c1470af	vigero3_unique_keylento_custom_preset1	1635c007	vigero3	1	Twinstripe Vigero	
+Preset	1c34e01f	blazer4_mudclubraces_preset3	e5ba6858	blazer4	1	Tormentor Street Blazer	yes
+Preset	1c47e318	squalo_unique_portgellhorn_90s_preset1	17df5ec2	squalo	1		
+Preset	1ce31f57	cliffhanger_unique_gellhorn_metal_preset1	17420102	cliffhanger	1	Sandblasted Cliffhanger	
+Preset	1cf43a71		32e37f93	airgator	1		
+Preset	1da3d0da	rancher_mudclubraces_preset1	52db01e0	rancher	1		
+Preset	1e40db5c	bison900_unique_portgellhorn_powells_preset1	ab092c04	bison900	1		
+Preset	1e64b305	shifter_unique_keylento_shrimpandsave_preset1	ae679517	shifter	1	Shrimp and Save Shifter	yes
+Preset	1ec7514b	cavalcade3_mis_club_scuffle_preset1	c29f8f4e	cavalcade3	1		
+Preset	1ed9ab07	bobcatxl_unique_capri_flamingo_preset1	3fc5d440	bobcatxl	1	Flamingo Bobcat	yes
+Preset	1ef34b80	pmp700_compound_san4san_drughouse	20fe4623	pmp700	1		
+Preset	1f00fa3e	marshall_base_spec_preset0	49863e9c	marshall	1		
+Preset	1f500350	tempesta_excon_police_oceanbeach_preset1	1044926f	tempesta	1		
+Preset	1f553b2f	trailerlivestock_unique_emeraldsprings_esranch_preset1	ea794ba2	trailerlivestock	1		
+Preset	20269d0b	mobilityscooter_unique_camodrunk_preset1	a9cd7aa5	mobilityscooter	1	Spec Ops Boomazoom	yes
+Preset	20597b46	buffalo6_gellhornracers_filler_preset1	36f2d2cf	buffalo6	1		
+Preset	20a45e6f	yosemite1500_ambrosiaraces_preset1	8ef5e388	yosemite1500	1		
+Preset	20d6702f	yougaxl_unique_keylento_customwrap_preset1	1779bdf3	yougaxl	1	Tropic Dawn Youga	yes
+Preset	21211bea	seashark_unique_keylento_customwrap_preset1	c2974024	seashark	1		
+Preset	21414fd0	lectro_gellhornracers_filler_preset2	26321e67	lectro	1		
+Preset	218a42c8	vamos_excon_robbersmystery_preset1	fd128dfd	vamos	1	Martha's Vamos	yes
+Preset	218bb153	banshee_mis_car_export_list_stage0_preset1	c1e908d2	banshee	1		
+Preset	21a134bf		aa8e730d	torlan	1		
+Preset	21ba9c71	vitello_streetracers_filler_preset	78529595	vitello	1		
+Preset	2203de62	sungrazer_unique_southbeach_rusty_preset1	cc891feb	sungrazer	1		
+Preset	22ec830f	paragon_unique_rialtoislands_polishedmetal_preset1	e550775b	paragon	1		
+Preset	22f02d4f	cruiser_excon_ghostbike_preset1	1aba13b5	cruiser	1	Ghost Cruiser	yes
+Preset	22fba983	yougaxl_amb_fortflaccid_preset1	1779bdf3	yougaxl	1	Acid Youga	yes
+Preset	235764f0	walton_unique_donk_preset1	62d848c4	walton	1	Blue Silk Walton	yes
+Preset	23671140	banshee_gellhornracers_filler_preset1	c1e908d2	banshee	1		
+Preset	236b45dd	duster_unique_frogswater_colourful_preset1	39d6779e	duster	1		
+Preset	23f41315		25676eaf	fcr	1		
+Preset	24027f1a	vitello_int_billionaireskygarage_preset1	78529595	vitello	1		
+Preset	2427c93d	vitello_unique_rialtoislands_celebrity_preset1	78529595	vitello	1	Dante's Vitello	
+Preset	24a93b08	cometretro_excon_rarevehicles_preset1	c189e231	cometretro	1	Class Act Comet	yes
+Preset	24c9dc7b	buccaneer_mkt_preset	d756460c	buccaneer	1		
+Preset	24d7af41	mule_unique_vk04_lok2_manatee_preset1	35ed670b	mule	1		
+Preset	2513fc2e		8332a49a	lurepredator	1		
+Preset	251bfbf7	metromule_excon_artpuzzle_preset2	7c034b63	metromule	1		
+Preset	2557bb2f	nimbe_unique_portgellhorn_offroad_preset1	a91f52d1	nimbe	1		
+Preset	25b477f1		fefd644f	bison	1		
+Preset	25fd8a86	comet7_gellhornracers_filler_preset1	440851d8	comet7	1		
+Preset	260152d4	dominator7_kolt_comp_stashhouse_preset1	196f9418	dominator7	1		
+Preset	2631625f	tempesta_gellhornracers_filler_preset1	1044926f	tempesta	1		
+Preset	26cfa846	bison900_unique_gellhorn_gunnutter_preset1	ab092c04	bison900	1		
+Preset	26d127a5	cometretro_unique_peacockbay_magenta_preset1	c189e231	cometretro	1		
+Preset	26e882b2	shifter_modshop_track_preset1	ae679517	shifter	1		
+Preset	272f5e7b	blazer4_atv_cabin_preset1	e5ba6858	blazer4	1		
+Preset	2829477e	reclaimerclassic_unique_grassrivers_sunriselivery_preset1	b9ab1496	reclaimerclassic	1		
+Preset	283ca5fb	caddy_unique_swamp_preset1	44623884	caddy	1	Camo Caddy	yes
+Preset	2858d6bf	paragon_unique_waningsands_blackandgold_preset1	e550775b	paragon	1	Queen Bee Paragon	yes
+Preset	28989ae6	toros_unique_downtown_919car_preset1	ba5334ac	toros	1		
+Preset	28dc3e56	seasparrow_unique_lo_lkl_01_preset1	d4ae63d9	seasparrow	1		
+Preset	295afb0d	blast_amb_toilet_block_preset1	194c4397	blast	1		
+Preset	297ce0d3	furia_unique_rialtoislands_leopard_preset1	3944d5a0	furia	1	Big Cat Furia	yes
+Preset	29d64f03	allander_amb_lockup_preset1	e8ee6ce3	allander	1		
+Preset	2a47d72b	sedna_mis_antique_chase_preset1	e36b87a2	sedna	1		
+Preset	2a7f2d18		b66ead61	azure	1		
+Preset	2aa108bb	italirsx_snapmatic_preset1	bb78956a	italirsx	1		
+Preset	2aad89ea	sovereign107_unique_kellycounty_whiteandturquoise_preset1	0aaa8b43	sovereign107	1	Driveshaft Sovereign	yes
+Preset	2adf61f5	coquette4_unique_rialtoislands_red_preset1	98f65a5e	coquette4	1		
+Preset	2b514ee4	grouse_introcutscene_preset	7eaac5f4	grouse	1		
+Preset	2b9f8a97		3f119114	jet	1		
+Preset	2bd0d939	yosemite1500_unique_watsonbay_lobsterlodge_preset1	8ef5e388	yosemite1500	1		
+Preset	2c3d906a		3a23b2a1	sprayer	1		
+Preset	2c6ff8a5		52db01e0	rancher	1		
+Preset	2d44696c	growler_excon_dancermystery_preset1	4dc079d7	growler	1	Vanessa's Growler	
+Preset	2d4bcb0a	rhode_unique_keylento_customwrap_preset2	f219af13	rhode	1		
+Preset	2db8c802	airgator_unique_swampsafari_rental_preset1	32e37f93	airgator	1		
+Preset	2de7b0d9	swift_unique_tequesta_lombank_preset1	ebc24df2	swift	1		
+Preset	2e17e340	schafters_streetracers_filler_preset1	cff986eb	schafters	1		
+Preset	2f56bea2	bison1800_police_excon_rarevehicles_preset1	17b17bf8	bison1800	1		
+Preset	2f80a234	cypher_unique_southside_dealership_preset1	68a5d1ef	cypher	1		
+Preset	2ffe9be7	hustler_unique_keylento_custom_preset1	23ca25f2	hustler	1	Driveshaft Hustler	yes
+Preset	3054e84c		fefd644f	bison	1		
+Preset	3058448b	reblagts_mis_motel_shootout_preset1	d77e5276	reblagts	1		
+Preset	309e4ff2		e43c11e5	fr36	1		
+Preset	30f18e0c		f219af13	rhode	1		
+Preset	318f45a1		12516aec	swamp	1		
+Preset	31e0f223		a5be6c3c	bison4	1		
+Preset	3235a4b2		e36b87a2	sedna	1		
+Preset	328dcdd4	blista2_unique_portgellhorn_allthat_preset1	3dee5eda	blista2	1	She's All That Blista	yes
+Preset	3390171f	stanierg2_unique_donk_preset1	33f2dea5	stanierg2	1	Peppermint Stanier	yes
+Preset	34157afd	yosemite1500_unique_swampsafari_kinggator_preset1	8ef5e388	yosemite1500	1		
+Preset	346b8515		8ef5e388	yosemite1500	1		
+Preset	34980c21	volatus_unique_downtown_leonidapoint_preset1	920016f1	volatus	1		
+Preset	352265cc	tempesta_unique_tequesta_iridescentgreen_preset1	1044926f	tempesta	1	Mojito Tempesta	yes
+Preset	35df58fd	alvinov1_int_billionaireskygarage_preset1	2d6d913b	alvinov1	1		
+Preset	3612290b	cypher_mis_showroom_trailercar_deliver_preset1	68a5d1ef	cypher	1		
+Preset	366bbeae	schafters_gellhornracers_filler_preset1	cff986eb	schafters	1		
+Preset	3837f3d6	chavosxs_gellhornracers_filler_preset1	16186345	chavosxs	1		
+Preset	38987adc	marshall_excon_beercar_preset1	49863e9c	marshall	1	Beer Monster Marshall	yes
+Preset	389fa419	stallion_unique_waningsands_restomod_preset1	a6a7128a	stallion	1	Rampant Stallion	yes
+Preset	39c1461f	emerus_streetracers_filler_preset	4ee74355	emerus	1		
+Preset	3a47929b	mule_unique_keylento_flamingo_preset1	35ed670b	mule	1		
+Preset	3a827144	tempesta_modshop_track_preset1	1044926f	tempesta	1		
+Preset	3b01913a	azure_unique_littlecuba_iridescent_preset1	b66ead61	azure	1		
+Preset	3b74e693	vitello_gellhornracers_filler_preset1	78529595	vitello	1		
+Preset	3bad7c24	dibnah_unique_arty_preset1	50f2d941	dibnah	1		
+Preset	3bbddba4	bmx_excon_abandoned_swimmingpool_preset1	43779c54	bmx	1	Immortal BMX	yes
+Preset	3c230275	supervolito_unique_tequesta_whiteandred_preset1	2a54c47d	supervolito	1		
+Preset	3c6eeec7	vstr_gellhornracers_filler_preset1	56cdee7d	vstr	1		
+Preset	3cbed4a0	lurepredator_unique_watsonbay_greenboat_preset1	8332a49a	lurepredator	1		
+Preset	3ccf7737	chino_lummoxraces_preset	14d69010	chino	1		
+Preset	3d0ae4d0	picador_unique_ambrosia_racecar_preset1	59e0fbf3	picador	1	Battler Picador	yes
+Preset	3e07a5d6	windsor2_amb_fabulouslypink_preset1	8cf5cae1	windsor2	1	Gilf Windsor	yes
+Preset	3f11808a	speedo_unique_rockridge_cooperscott_preset1	cfb3870c	speedo	1		
+Preset	3f591547	drafter_mis_intro_prologue_preset1	28eab80f	drafter	1		
+Preset	3f809001	elegy_excon_constructionsite_puzzle_preset1	0bba2261	elegy	1	Pixel Elegy	yes
+Preset	3fa2a479		9d0450ca	maverick	1		
+Preset	4027cd57	yosemite1500_unique_portgellhorn_lifted_preset1	8ef5e388	yosemite1500	1	Beer Nuts Yosemite	yes
+Preset	40363069	burrito_unique_keylento_keylentocandy_preset1	afbb2ca4	burrito	1		
+Preset	403f70cb	burrito_comp_kolt_docks_preset2	afbb2ca4	burrito	1		
+Preset	4050a083	slamvan_unique_emeraldsprings_loweredrusty_preset1	2b7f9de3	slamvan	1		
+Preset	40532ff7	chavoxs_unique_keylento_inflatable_preset1	16186345	chavosxs	1		
+Preset	405a1195	stallion_unique_capri_twinstripe_preset1	a6a7128a	stallion	1		
+Preset	410a65dd	verus_unique_leonardcounty_animalprint_preset1	11cbc051	verus	1		
+Preset	41cefa3f	picador_unique_grassrivers_liftedtruck_preset1	59e0fbf3	picador	1		
+Preset	42da2c63		69f61675	clarion	1		
+Preset	42ee79da	jet_base_spec_preset0	3f119114	jet	1		
+Preset	42f6818c	lectro_streetracers_filler_preset	26321e67	lectro	1		
+Preset	43264baf		8332a49a	lurepredator	1		
+Preset	435796fe	dominator9_unique_stockyard_vicevinyl_preset1	e5b3aca1	dominator9	1		
+Preset	43b697f6	rumpo_amb_storagesteal_preset1	4543b74d	rumpo	1		
+Preset	43c03689	xls_csc_cellerica_preset1	47bbcf2e	xls	1		
+Preset	4492c785	asterope2_mis_intro_prologue_preset2	d3d366b1	asterope2	1		
+Preset	44c2b1be		b802dd46	rebel	1		
+Preset	44c53750	lurepredator_unique_capri_blackandorange_preset1	8332a49a	lurepredator	1		
+Preset	45225660	yosemite1500_amb_gunrunner_preset1	8ef5e388	yosemite1500	1		
+Preset	4551ee04	guardiantx2_unique_swampsafari_safaripark_preset1	70cb15b3	guardiantx2	1		
+Preset	4583b443	chavosxs_streetracers_filler_preset1	16186345	chavosxs	1		
+Preset	45a6ccc5	speedo_unique_sn30_cooperscott_preset1	cfb3870c	speedo	1		
+Preset	45fa9ae9	seaenchantress_char_kenton_preset1	65ec9656	seaenchantress	1		
+Preset	46d282bf	thrax_int_billionaireskygarage_preset1	3e3d1f59	thrax	1		
+Preset	47089fa6	yosemite1500_ci_uniqueped_moteljanitor_preset1	8ef5e388	yosemite1500	1		
+Preset	475ecb35	growler_modshop_track_preset2	4dc079d7	growler	1		
+Preset	4790100e	walton_unique_kellycounty_mismatchedcolour_preset1	62d848c4	walton	1		
+Preset	47ff1829		65ec9656	seaenchantress	1		
+Preset	481945fb	youga2_excon_hippynftguy_preset1	3d29cd2b	youga2	1	Interdimensional Youga	yes
+Preset	483c746a	tao_unique_capri_glossyred_preset1	bdfea41a	tao	1		
+Preset	48c566ad	bfinjection4_excon_rarevehicles_preset1	44546439	bfinjection4	1	Sludge Wraith Injection	yes
+Preset	48d105d9	devanity_amb_keys_preset1	fa9d4065	devanity	1		
+Preset	48e2804a	bobcatxl_mis_intro_prologue_preset1	3fc5d440	bobcatxl	1		
+Preset	48fa6177	dominator_amb_storage_facility_preset1	04ce68ac	dominator	1		
+Preset	48fb2149	youga2_unique_portgellhorn_olsonpaperco_preset1	3d29cd2b	youga2	1		
+Preset	49236a47	sandkingxt_snapmatic_preset1	5255a737	sandkingxt	1		
+Preset	49580ef6	rancher_char_yasmani_preset1	52db01e0	rancher	1		
+Preset	49a4901b	tulip2_lummoxraces_preset	1004eda4	tulip2	1		
+Preset	4a35699d	montagnepu_unique_watsonbay_swingercamppu_preset1	4e393796	montagnepu	1		
+Preset	4a4a9eae	hustler_excon_fumigationtent_02_hotel_preset1	23ca25f2	hustler	1	Red Hot Hustler	yes
+Preset	4a6a1805	maverick_stunts_underthebridge_preset1	9d0450ca	maverick	1		
+Preset	4a7ba244	lectro_gellhornracers_filler_preset1	26321e67	lectro	1		
+Preset	4acfe1df	walton_haitian_taptap_preset1	62d848c4	walton	1	Tap-Tap Walton	yes
+Preset	4adb02d1	sanchez_unique_grassrivers_supermoto_preset2	2ef89e46	sanchez	1	Royal Sanchez	yes
+Preset	4b445e4c	walton_excon_giantpeachcar_preset1	62d848c4	walton	1	Fruit Outlet Walton	yes
+Preset	4b45d516	comet7_gellhornracers_filler_preset2	440851d8	comet7	1		
+Preset	4b60a6db	chino_excon_rarevehicles_preset1	14d69010	chino	1	Beast Chino	yes
+Preset	4b666b20	cruiser_ci_beachbumpreacher_preset1	1aba13b5	cruiser	1		
+Preset	4c0c58c6	animus_unique_belville_spiritual_preset1	b98738f8	animus	1		
+Preset	4c1eb8ec	bobcatxl_discoverable_sos_preset1	3fc5d440	bobcatxl	1	Beach Candy Bobcat	yes
+Preset	4c8d1f30	cypher_modshop_track_preset1	68a5d1ef	cypher	1		
+Preset	4ccc29dd	gauntlet4_gellhornracers_filler_preset1	734c5e50	gauntlet4	1		
+Preset	4dae8100	caddy_unique_swampysalspecial_preset1	44623884	caddy	1	Swampy Sal's Caddy	yes
+Preset	4e013ee0	mobilityscooter_ie_mobilityscooter_race_preset1	a9cd7aa5	mobilityscooter	1		
+Preset	4e0f7865	mallard_unique_gellhorn_chrome_preset1	8c0b8052	mallard	1		
+Preset	4ecaf62d		69f61675	clarion	1		
+Preset	4f190a77	swift_unique_downtown_shorefront_preset1	ebc24df2	swift	1		
+Preset	4f2f7dbe	gauntlet4_snapmatic_preset1	734c5e50	gauntlet4	1		
+Preset	4ff9f748		28b67aca	contender	1		
+Preset	5016bd80	toros_unique_leaflinks_golden_preset1	ba5334ac	toros	1	Lustrous Toros	yes
+Preset	503a05a9	caddy_unique_patriotic_preset1	44623884	caddy	1	Sweet Land Caddy	yes
+Preset	50c387a9	bobcatxl_unique_watsonbay_lobsterpickup_preset1	3fc5d440	bobcatxl	1		
+Preset	50ee7560	trailerboats1_char_jason_preset0	1644d1b5	trailerboats1	1		
+Preset	513ad221	bison900_unique_grassrivers_gatorshacktruck_preset1	ab092c04	bison900	1	Gator Shack Bison	yes
+Preset	51729ebf	ridgway_excon_secrethatch_preset1	45990315	ridgway	1		
+Preset	525a88db		070da056	wymankitcar	1		
+Preset	535860ce	stallion_mis_airportheist_prep_drone_preset1	a6a7128a	stallion	1		
+Preset	53a3781b	double_gellhornracers_filler_preset2	9c669788	double	1		
+Preset	53aaedf4	elegy_unique_sb45_intcon3_preset1	0bba2261	elegy	1	Chameleon Elegy	yes
+Preset	540aa6fd	zombieb_unique_washingtonbeach_skyblue_preset1	de05fb87	zombieb	1	Oxygen Zombie Bobber	yes
+Preset	5429b908	ganado_amb_vintagegarage_preset1	cb84df29	ganado	1	Citrus Ganado	yes
+Preset	5431f2d5	banshee_gellhornracers_filler_preset2	c1e908d2	banshee	1		
+Preset	546500c2	emerus_gellhornracers_filler_preset1	4ee74355	emerus	1		
+Preset	54c078b3	walton_unique_kellycounty_prisonheli_preset1	62d848c4	walton	1		
+Preset	54f80f13	mobilityscooter_unique_bling_preset1	a9cd7aa5	mobilityscooter	1	Nugget Boomazoom	yes
+Preset	55beb041	speedo_unique_belville_paperboys_preset1	cfb3870c	speedo	1		
+Preset	55ef2ff7	sultan_rallycross_filler_preset4	39da2754	sultan	1		
+Preset	56af4dc9	sungrazer_modshop_vinyl_preset1	cc891feb	sungrazer	1		
+Preset	56b9d012	zorrusso_excon_rarevehicles_preset1	d757d97d	zorrusso	1	Tsunami Zorrusso	
+Preset	56e2e2f9	phoenix_unique_watsonbay_superchargedcar_preset1	831a21d5	phoenix	1	Soaring Phoenix	yes
+Preset	5772eb1f	dubsta_unique_rialtoislands_goldenwheels_preset1	462fe277	dubsta	1	Gilded Dubsta	yes
+Preset	5795aecd	picador_excon_abandoned_trainyard_preset1	59e0fbf3	picador	1	Caliente Picador	yes
+Preset	57b62991		457926d1	riataclassic	1		
+Preset	57f07d70	reclaimerclassic_mis_intro_prologue_preset1	b9ab1496	reclaimerclassic	1		
+Preset	5882d015	clarion_unique_littlecuba_custompaintjob_preset1	69f61675	clarion	1		
+Preset	58e721f3	dubsta_amb_garagesteal_preset1	462fe277	dubsta	1	Red Queen Dubsta	yes
+Preset	58ea4c00	lurepredator_unique_littlecuba_shark_preset1	8332a49a	lurepredator	1		
+Preset	59445280	wymankitcar_excon_projectcars_preset1	070da056	wymankitcar	1		
+Preset	59885eb9	buzzard_unique_lo_pen_01_preset1	2f03547b	buzzard	1		
+Preset	5988719b		440851d8	comet7	1		
+Preset	5a78660f	youga2_discoverable_psychic_preset2	3d29cd2b	youga2	1		
+Preset	5aac4523		f219af13	rhode	1		
+Preset	5b1f70ee	maverick_unique_downtown_courthouse_preset1	9d0450ca	maverick	1		
+Preset	5b88a42c	sanchez_unique_grassrivers_supermoto_preset1	2ef89e46	sanchez	1	Pharaoh Sanchez	yes
+Preset	5c4535b8	bandito_lummoxraces_preset1	0b6cd7a4	bandito	1		
+Preset	5c491073	tulip2_modshop_track_preset1	1004eda4	tulip2	1		
+Preset	5d4ba9de	coquette4_mkt_preset1	98f65a5e	coquette4	1		
+Preset	5d5118ba	sugoi_streetracers_filler_preset1	3adb9758	sugoi	1		
+Preset	5d6eca10	eboost_unique_belville_celerica_preset1	015e402d	eboost	1		
+Preset	5db2284c	avarus_ie_final_chapter_biker_procession	81e38f7f	avarus	1	Final Chapter Avarus	yes
+Preset	5ddb8dea	akane_unique_keylento_cousincarlo_preset1	8777ee43	akane	1	Cousin Carlo's Akane	yes
+Preset	5f510a3f		00abb0c0	carbonrs	1		
+Preset	5f5d8589		02e19879	tiptruck	1		
+Preset	5f65d515	shifter_char_raul_preset1	ae679517	shifter	1		
+Preset	5fac2690	schafter3_mis_showroom_trailercar_deliver_preset1	a774b5a6	schafter3	1		
+Preset	5fad744c	grouse_char_chester_preset1	7eaac5f4	grouse	1		
+Preset	5fafaf2f	marshall_mudclubraces_preset2	49863e9c	marshall	1	Venomous Marshall	yes
+Preset	5fc39c0a	dominatorclassic_char_vicki_preset1	e2234987	dominatorclassic	1		
+Preset	5fd36bb9	caddy_unique_bling_preset1	44623884	caddy	1	Glamor Caddy	yes
+Preset	60bdcfcd	growler_amb_pinkypink_preset1	4dc079d7	growler	1	Bubblegum Growler	yes
+Preset	60c4b4c6	vamos_snapmatic_preset1	fd128dfd	vamos	1		
+Preset	62135f37	squalo_unique_keylento_customwrap_preset1	17df5ec2	squalo	1		
+Preset	62d89a6a	carbonrs_excon_constructpuzzle_preset1	00abb0c0	carbonrs	1	Smokescreen Carbon RS	yes
+Preset	62e1cf09	tempesta_unique_yellow_preset1	1044926f	tempesta	1		
+Preset	62f5489f	tractor2_unique_chrome_preset	843b73de	tractor2	1		
+Preset	6310f3be	willard_unique_waningsands_nudist_preset1	737daec2	willard	1		
+Preset	633f3de3	nimbus_amb_bootybang_preset1	b2cf7250	nimbus	1		
+Preset	63792026	impaler5_modshop_track_preset1	e3788bb1	impaler5	1		
+Preset	63ff5426	carbonrs_streetracers_filler_preset	00abb0c0	carbonrs	1		
+Preset	64102c46		070da056	wymankitcar	1		
+Preset	64174c95	lurepredator_unique_keylento_customwrap_preset1	8332a49a	lurepredator	1		
+Preset	64951a5d	tao_unique_keylento_customwrap_preset1	bdfea41a	tao	1		
+Preset	653b1b4e	double_gellhornracers_filler_preset1	9c669788	double	1		
+Preset	657d76e2	shifter_unique_bayside_beanmachine_preset1	ae679517	shifter	1		
+Preset	65806164	zion2_unique_belville_pink_preset1	b8e2ae18	zion2	1	Glitterbomb Apoc	yes
+Preset	665c84ac	boxville_ambrosiaraces_preset3	898eccea	boxville	1		
+Preset	66cf79e1	sultan_unique_crosstown_projectcar_preset1	39da2754	sultan	1		
+Preset	67230338	slamvan_modshop_track_preset2	2b7f9de3	slamvan	1		
+Preset	6733de34	jubilee_unique_leaflinks_bronze_preset1	1b8165d3	jubilee	1	Diamond Jubilee	yes
+Preset	67ad1c63	seasparrow_unique_swamp_preset1	d4ae63d9	seasparrow	1		
+Preset	67ae2ad1	caddy2_unique_portgellhorn_candypaint_preset1	dff0594c	caddy2	1	Celebration Caddy	yes
+Preset	67e31a2b		ae679517	shifter	1		
+Preset	67eff570	intruder_unique_ambrosia_progayfish_preset1	34dd8aa1	intruder	1		
+Preset	67f12ebe		f26ceff9	ruiner	1		
+Preset	6843c29c	bandito_unique_hamlet_patrioticbuggy_preset1	0b6cd7a4	bandito	1	Muckspreader Bandito	yes
+Preset	688e0897		2d6d913b	alvinov1	1		
+Preset	69344271	enduro_amb_vintage_preset1	6882fa73	enduro	1		
+Preset	698f5794	elegy_unique_littlecuba_projectcar_preset1	0bba2261	elegy	1		
+Preset	6995ed99	raiden_unique_watsonbay_antioil_preset1	a4d99b7d	raiden	1		
+Preset	6996f73d	comet7_streetracers_filler_preset	440851d8	comet7	1		
+Preset	69ac6a85	parkland_excon_halloweenhouse_preset1	615872f5	parkland	1	Ghosts Exposed Parkland	
+Preset	6a3806d9	tempesta_amb_stolenbling_preset1	1044926f	tempesta	1	Gold Rush Tempesta	
+Preset	6a791e00	rancher_snapmatic_preset1	52db01e0	rancher	1		
+Preset	6aa3be04		70cb15b3	guardiantx2	1		
+Preset	6b11a4ee		edd516c6	buffalo	1		
+Preset	6b189d60	tao_excon_holidayboat_preset1	bdfea41a	tao	1		
+Preset	6b59623f	nightblade2_amb_greencustom_preset1	4b70d427	nightblade2	1	Cultist Nightblade	yes
+Preset	6b5cd6bb	emerus_amb_exotic_cars_preset1	4ee74355	emerus	1	Honeycomb Emerus	yes
+Preset	6b883205	declasse500_unique_grassrivers_jacksheepeclassicpu_preset1	0443b4f4	declasse500	1		
+Preset	6b8cd4ba	squalo_char_jason_scuba_se_boat_preset1	17df5ec2	squalo	1		
+Preset	6cbca134	transgressor_wyman_shell3	59b35f0c	transgressor	1		
+Preset	6d0b2bee	torlan_unique_waningsands_gold_preset1	aa8e730d	torlan	1		
+Preset	6d7489a3	calder_unique_tequesta_pink_preset1	6c2bb75f	calder	1		
+Preset	6dd16cd1	scorcher_char_jason_preset0	f4e1aa15	scorcher	1		
+Preset	6e682d09	bison_mis_keyboss_neighborrent_preset1	fefd644f	bison	1		
+Preset	6e7ed5f0	jubilee_unique_capri_rosegold_preset1	1b8165d3	jubilee	1		
+Preset	6ecf41c4		070da056	wymankitcar	1		
+Preset	6ee5f537	vitello_unique_leaflinks_bronze_preset1	78529595	vitello	1		
+Preset	6f67a153		2ef89e46	sanchez	1		
+Preset	6f691726	zombieb_unique_ambrosia_allgreen_preset1	de05fb87	zombieb	1	Emerald Zombie Bobber	yes
+Preset	6fd0ee70	vitello_excon_tackyhouse_preset1	78529595	vitello	1	Splattered Vitello	yes
+Preset	704bfba8	squalo_unique_keylento_customwrap_preset2	17df5ec2	squalo	1		
+Preset	70792e8b	phantom3_unique_ambrosia_election_preset1	0a90ed5c	phantom3	1		
+Preset	70f06232	sugoi_modshop_vinyl_preset1	3adb9758	sugoi	1		
+Preset	7153e68a	pmp700_unique_hamlet_prisongovernorcar_preset1	20fe4623	pmp700	1		
+Preset	7177d2bf	marshall_mudclubraces_preset1	49863e9c	marshall	1		
+Preset	718cab64	swift_unique_southbeach_pink_preset1	ebc24df2	swift	1		
+Preset	71e3d1fc	mobilityscooter_unique_lowrider_preset1	a9cd7aa5	mobilityscooter	1	Lowrider Boomazoom	yes
+Preset	71fa6e48	cometretro_unique_capri_musician_preset1	c189e231	cometretro	1	Buttermilk Comet Retro	yes
+Preset	72420d19	duster_unique_lummoxcounty_baremetal_preset1	39d6779e	duster	1		
+Preset	72861277	coquette2_unique_capri_restomod_preset1	3c4e2113	coquette2	1		
+Preset	729efea1	comet7_modshop_track_preset_2	440851d8	comet7	1		
+Preset	7306a61c	supervolito_unique_tequesta_grey_preset1	2a54c47d	supervolito	1		
+Preset	734fb006	stanierg2_snapmatic_preset1	33f2dea5	stanierg2	1		
+Preset	740083fa	sungrazer_excon_bigsugarmystery_preset1	cc891feb	sungrazer	1	Holdout Sungrazer	yes
+Preset	741b6911	primo_unique_portgellhorn_vandalized_preset1	bb6b404f	primo	1		
+Preset	74456c3a		ce0b9f22	landstalker2	1		
+Preset	74850508	reclaimer_unique_tw3_14_int_grg_4_preset1	39dd8bb8	reclaimer	1		
+Preset	74d1353f		00abb0c0	carbonrs	1		
+Preset	7501ac20		920016f1	volatus	1		
+Preset	7525caba	kayak_char_jason_preset0	e593f7e3	kayak	1		
+Preset	757c3544	cheetah2_excon_artpuzzle_preset1	0d4e5f4d	cheetah2	1	1010 Cheetah	yes
+Preset	75b440ed	mobilityscooter_unique_waningsands_swinger_preset1	a9cd7aa5	mobilityscooter	1		
+Preset	75dd7e78	cypher_unique_littlecuba_strippeddown_preset1	68a5d1ef	cypher	1		
+Preset	7626fed7	coquette2_char_raul_1	3c4e2113	coquette2	1	Raul's Coquette Classic	yes
+Preset	76cc34f3	sultan_mis_club_deal_preset1	39da2754	sultan	1		
+Preset	774971c3	maverick_stunts_underthebridge_preset2	9d0450ca	maverick	1		
+Preset	777b6fe8	bison900_char_cal_preset	ab092c04	bison900	1		
+Preset	7782a7b6		70cb15b3	guardiantx2	1		
+Preset	77b61b90	walton_ambrosiaraces_preset3	62d848c4	walton	1	Gravekeeper Walton	yes
+Preset	77da0b04	sandkingxt_base_spec_preset0	5255a737	sandkingxt	1		
+Preset	77f73c64	tailgater2_rallycross_filler_preset1	b5d306a4	tailgater2	1		
+Preset	77fc12fc	boxville_modshop_vinyl_preset1	898eccea	boxville	1		
+Preset	78c5a99a	bison1800_amb_security_preset1	17b17bf8	bison1800	1		
+Preset	79acafd0	growler_modshop_track_preset3	4dc079d7	growler	1		
+Preset	79ef795f		aae49679	crake	1		
+Preset	7a4fac1a		2d6d913b	alvinov1	1		
+Preset	7ac835ef	tempesta_int_billionaireskygarage_preset1	1044926f	tempesta	1		
+Preset	7b2b0a02	reclaimerclassic_excon_giantfish_preset1	b9ab1496	reclaimerclassic	1	Finns Reclaimer	yes
+Preset	7b2bc822	sedna_unique_keylento_customwrap_preset1	e36b87a2	sedna	1		
+Preset	7bc324cb	blista2_excon_streetart_preset1	3dee5eda	blista2	1	Ahol Blista	
+Preset	7bef7717	ruiner_unique_keylento_custom_preset1	f26ceff9	ruiner	1	Turbo Ruiner	yes
+Preset	7cbe5c52	vectre_unique_waningsands_copperwrap_preset1	a42fc3a5	vectre	1		
+Preset	7d9a9c51	zorrusso_int_billionaireskygarage_preset1	d757d97d	zorrusso	1		
+Preset	7e9acbf9	mesa_unique_keylento_leroys_preset1	36848602	mesa	1		
+Preset	7f5e17f6	azure_excon_deadseasharker_preset1	b66ead61	azure	1		
+Preset	7feecc53	tailgater2_rallycross_filler_preset2	b5d306a4	tailgater2	1		
+Preset	802701bb	manana_mkt_donk_preset1	81634188	manana	1		
+Preset	806c4277		12516aec	swamp	1		
+Preset	808cc783	penumbra_char_shirley_preset1	e9805550	penumbra	1		
+Preset	80a9e579		070da056	wymankitcar	1		
+Preset	80cb55ba	swift_unique_tequesta_metallicorange_preset1	ebc24df2	swift	1		
+Preset	80ec53ac	emperor_snapmatic_preset1	d7278283	emperor	1		
+Preset	81836fd3	jugular_excon_rarevehicles_preset1	f38c4245	jugular	1	Bloodless Jugular	yes
+Preset	81955c49		457926d1	riataclassic	1		
+Preset	81a0b128	banshee_unique_lummoxcounty_winecoloured_preset1	c1e908d2	banshee	1		
+Preset	81a33838	slamvan_modshop_track_preset3	2b7f9de3	slamvan	1		
+Preset	81f14a66	speedo_unique_capri_rosegold_preset1	cfb3870c	speedo	1		
+Preset	823f16ee		2189d250	apc	1		
+Preset	82495280	vamos_modshop_track_preset1	fd128dfd	vamos	1		
+Preset	825f8389	mb210_mis_airport_heist_finale_preset1	9c46d824	mb210	1		
+Preset	82c55e48	youga2_char_yasmani_preset1	3d29cd2b	youga2	1		
+Preset	83122241	rancher_excon_psychedelic_preset1	52db01e0	rancher	1	Flower Powered Rancher	yes
+Preset	832f0f11	infernus2_streetracers_filler_preset1	ac33179c	infernus2	1		
+Preset	83320098	cavalcade3_unique_peacockbay_bootybang_preset1	c29f8f4e	cavalcade3	1	Booty Bang Cavalcade	yes
+Preset	833d3488		6882fa73	enduro	1		
+Preset	841c4e75		6f946279	yosemite	1		
+Preset	84649bea	penumbraff_streetracers_filler_preset1	d3be5f0c	penumbraff	1		
+Preset	846cd0c6	baller8_unique_portgellhorn_stolen_preset1	cc8a305c	baller8	1		
+Preset	84ca016d	akane_unique_watsonbay_swingercampcar_preset1	8777ee43	akane	1		
+Preset	84e91aa3		63171d46	mambagt	1		
+Preset	8522b18e	burrito_unique_watsonbay_mermaidvan_preset1	afbb2ca4	burrito	1		
+Preset	8543d511	futo_unique_littlecuba_loweredcoupe_preset1	7836ce2f	futo	1		
+Preset	85cfffed	vstr_streetracers_filler_preset	56cdee7d	vstr	1		
+Preset	85e212e7	walton_unique_grassrivers_alientruck_preset1	62d848c4	walton	1		
+Preset	85f06431	contender_unique_balsero_gunclub_preset1	28b67aca	contender	1		
+Preset	86e0d665		831a21d5	phoenix	1		
+Preset	86e55e30	drafter_streetracers_filler_preset	28eab80f	drafter	1		
+Preset	8706e0b5	clarion_mis_coastguard_cargoship_preset1	69f61675	clarion	1		
+Preset	8743ce6f	crake_unique_tequesta_blackandorange_preset1	aae49679	crake	1		
+Preset	883da9e1	dominator7_unique_kellycounty_racecar_preset1	196f9418	dominator7	1	Darkling Dominator	
+Preset	89d1dda0	kamacho_unique_leonardcounty_nodoors_preset1	f8c2e0e7	kamacho	1		
+Preset	8a260029	outlaw_mudclubraces_preset2	185e2ff3	outlaw	1		
+Preset	8a2a186c	sultan_rallycross_filler_preset1	39da2754	sultan	1		
+Preset	8b019187	dominator7_gellhornracers_filler_preset1	196f9418	dominator7	1		
+Preset	8b2152a0	burrito_modshop_vinyl_preset2	afbb2ca4	burrito	1		
+Preset	8b43da03	blista2_unique_waningsands_timemachine_preset1	3dee5eda	blista2	1		
+Preset	8bcd6c57	blazer4_unique_watsonbay_shinyatv_preset1	e5ba6858	blazer4	1	Chrome Street Blazer	yes
+Preset	8c069419	sentinelclassic2_unique_capri_lowered_preset1	fc878c91	sentinelclassic2	1		
+Preset	8c7427be	spritz_unique_catalankey_taatour_preset1	5f1cde43	spritz	1		
+Preset	8cd2f896	growler_unique_watsonbay_stolencar_preset1	4dc079d7	growler	1		
+Preset	8e1331b1	crake_unique_tequesta_blue_preset1	aae49679	crake	1		
+Preset	8e2090c8	speedo_mis_club_deal_preset1	cfb3870c	speedo	1		
+Preset	8e3d68f0	tailgater2_rallycross_filler_preset3	b5d306a4	tailgater2	1		
+Preset	8fad92a8	lowline_police_vicecity_preset0	57a536c6	lowline	1		
+Preset	8fe0b0cc		2a54c47d	supervolito	1		
+Preset	8ffc0d05		3c4e2113	coquette2	1		
+Preset	900f4352	boxville_modshop_vinyl_preset5	898eccea	boxville	1		
+Preset	901541a1		8777ee43	akane	1		
+Preset	905b5a3a	gauntlet4_modshop_track_preset1	734c5e50	gauntlet4	1		
+Preset	90ca9907	caracara4x4_unique_waningsands_retro_preset1	f3a5f200	caracara4x4	1		
+Preset	90ef9dfc	tailgater2_streetracers_filler_preset1	b5d306a4	tailgater2	1		
+Preset	912c5edd	verus_mudclubraces_preset2	11cbc051	verus	1		
+Preset	91f86001	crawler_unique_capri_yellowandred_preset1	cf37bcc3	crawler	1		
+Preset	927d9791	sovereign107_excon_shippingcontainer_preset1	0aaa8b43	sovereign107	1	Obsidian Sovereign	yes
+Preset	928707f8	bison3800_mis_bank_heist_steal_safe_preset1	50a8bee2	bison3800	1		
+Preset	92af362f		63171d46	mambagt	1		
+Preset	9330c9c3	caracara4x4_unique_capri_jackals_preset1	f3a5f200	caracara4x4	1	Jackals Caracara	yes
+Preset	9383dce6	fcr_modshop_vinyl_preset1	25676eaf	fcr	1		
+Preset	9406b65d	rancher_excon_apple_farm_preset1	52db01e0	rancher	1	Red Apple Orchard Rancher	yes
+Preset	9556b575	manchez_unique_kellycounty_street_preset1	a5325278	manchez	1	Pacific Manchez	yes
+Preset	955ba150	mammatus_unique_pink_preset1	97e55d11	mammatus	1		
+Preset	958cf13b	golfcarthotrod_unique_waningsands_flames_preset1	77f52591	golfcarthotrod	1	Brimstone Golfer	yes
+Preset	9658da25	rentalbus_ambrosiaelection_preset1	be819c63	rentalbus	1		
+Preset	96a9e970	phoenix_unique_portgellhorn_flames_preset1	831a21d5	phoenix	1		
+Preset	9703cc21	mambagt_excon_projectcars_preset1	63171d46	mambagt	1	Endurance Mamba GT	
+Preset	9719de59		59e0fbf3	picador	1		
+Preset	97b0faa5	schafters_mis_club_scuffle_preset1	cff986eb	schafters	1		
+Preset	97eba6d1	sugoi_rallycross_filler_preset2	3adb9758	sugoi	1		
+Preset	984166c0	tractor2_unique_emeraldsprings_haybale_preset1	843b73de	tractor2	1		
+Preset	9862ae8e	bison1800_excon_huntingcollectible_preset1	17b17bf8	bison1800	1		
+Preset	993e3cb6	astron_amb_pinkypink_preset1	258c9364	astron	1	Pink Licorice Astron	
+Preset	9955e79d	slamvan_modshop_track_preset1	2b7f9de3	slamvan	1		
+Preset	9a73cc44	intruder_unique_watsonbay_sunrisemotel_preset1	34dd8aa1	intruder	1		
+Preset	9a9b2129		9d0450ca	maverick	1		
+Preset	9b30672e	dominator_gellhornracers_filler_preset1	04ce68ac	dominator	1		
+Preset	9b5807e5	marshall_unique_portgellhorn_olsonpaperco_preset1	49863e9c	marshall	1	Driveshaft Marshall	yes
+Preset	9b73ffb8	lasso_char_zach_preset1	2a083060	lasso	1		
+Preset	9ba51512	sultan_modshop_track_preset1	39da2754	sultan	1		
+Preset	9bf92beb	cypher_unique_bayside_artistcar_preset1	68a5d1ef	cypher	1	Pop Art Cypher	yes
+Preset	9c1ed749	comet7_unique_waningsands_boldcolouredinterior_preset1	440851d8	comet7	1		
+Preset	9c2859e6	caddy_unique_donk_preset1	44623884	caddy	1	Donk Caddy	yes
+Preset	9c63a4a4	outlaw_mudclubraces_preset3	185e2ff3	outlaw	1	Love Buggy Outlaw	yes
+Preset	9c71dbe7	boxville_modshop_vinyl_preset3	898eccea	boxville	1		
+Preset	9c9f68de	montagne_police_leonardcounty_preset0	e1b7c320	montagne	1		
+Preset	9cc2e20e	emperor_unique_lowrider_preset1	d7278283	emperor	1	Sunrise Emperor	yes
+Preset	9cc332fd	emerus_unique_kellycounty_racecar_preset1	4ee74355	emerus	1	Seaspray Emerus	yes
+Preset	9cf77514	penumbraff_snapmatic_preset1	d3be5f0c	penumbraff	1		
+Preset	9d0ad1bc		fefd644f	bison	1		
+Preset	9db987c7	seacab_unique_swampsafari_safaripark_preset1	9a0dc77f	seacab	1		
+Preset	9dbc2e2e	coquette4_streetracers_filler_preset	98f65a5e	coquette4	1		
+Preset	9f91b4b6	thrax_char_andrewnode_preset1	3e3d1f59	thrax	1	Andrew Node's Thrax	
+Preset	a00ef733	sovereign107_amb_fireman_preset1	0aaa8b43	sovereign107	1	Blood Fever Sovereign	yes
+Preset	a09fa47f	furia_int_billionaireskygarage_preset1	3944d5a0	furia	1		
+Preset	a0c42eb1	caddy_amb_highend_preset1	44623884	caddy	1	Punk Putter Caddy	yes
+Preset	a0d6e555	airgator_unique_patriotichunter_preset1	32e37f93	airgator	1		
+Preset	a0e0e4a2	crawler_lummoxraces_preset1	cf37bcc3	crawler	1		
+Preset	a1533edc	airgator_excon_researchoutpost_preset1	32e37f93	airgator	1		
+Preset	a1b67fca	burrito_modshop_vinyl_preset1	afbb2ca4	burrito	1		
+Preset	a26afe59	gauntlet4_modshop_track_preset2	734c5e50	gauntlet4	1		
+Preset	a2d2ecc9		b12314e0	towtruck	1		
+Preset	a368035d	yosemite1500_amb_pawnback_preset1	8ef5e388	yosemite1500	1		
+Preset	a3b91f4a		cbb2be0e	trailers	1		
+Preset	a3d49596	vamos_modshop_track_preset3	fd128dfd	vamos	1		
+Preset	a442345e	vitello_amb_exotic_cars_preset1	78529595	vitello	1	Lipgloss Vitello	yes
+Preset	a450e72b	declasse500_unique_leonardcounty_twotone_preset1	0443b4f4	declasse500	1	Broken Oak Bobcat	yes
+Preset	a5088879	coquette4_excon_police_capri_preset1	98f65a5e	coquette4	1		
+Preset	a57c3cc4	infernus2_excon_rarevehicles_preset1	ac33179c	infernus2	1	Gold Rope Infernus	yes
+Preset	a57c4f10	sultan_rallycross_filler_preset3	39da2754	sultan	1		
+Preset	a5aaf75f	esskey_unique_southside_thicktires_preset1	794cb30c	esskey	1	Thicc Esskey	yes
+Preset	a5f685c8	chavosxs_unique_diydesigner_preset1	16186345	chavosxs	1	DIY Chavos	yes
+Preset	a776e5f5	yakuruna_mis_lifeguard_tower_preset1	c50e1fdc	yakuruna	1		
+Preset	a77c24d1	torlan_unique_southbeach_orange_preset1	aa8e730d	torlan	1		
+Preset	a77fc923		457926d1	riataclassic	1		
+Preset	a7db4790		8a7c7ac3	ragno	1		
+Preset	a7f22e34	reclaimerclassic_unique_kellycounty_lifted_preset1	b9ab1496	reclaimerclassic	1		
+Preset	a826562a		a9cd7aa5	mobilityscooter	1		
+Preset	a86be7ce	reclaimerclassic_char_wyman_preset1	b9ab1496	reclaimerclassic	1		
+Preset	a8afcfc9	baller8_unique_washingtonbeach_black_preset1	cc8a305c	baller8	1	Big Shot Baller-STD	yes
+Preset	a8ce1ef9	lowline_police_preset1	57a536c6	lowline	1		
+Preset	a8deb173	dominatorclassic_unique_waningsands_restomod_preset1	e2234987	dominatorclassic	1		
+Preset	a9048e51	mesa_unique_balsero_gunclub_preset1	36848602	mesa	1		
+Preset	a91efea3	sultan_lummoxraces_preset1	39da2754	sultan	1		
+Preset	a92d3e66	dominator9_streetracers_filler_preset1	e5b3aca1	dominator9	1		
+Preset	a935f59f	blista2_unique_emeraldsprings_hippy_preset1	3dee5eda	blista2	1		
+Preset	a9be7ff5	jet_amb_flyus_preset1	3f119114	jet	1		
+Preset	aa183385	lowline_police_vicedale_preset0	57a536c6	lowline	1		
+Preset	aa3472a9	phantom3_unique_airport_candygreen_preset1	0a90ed5c	phantom3	1		
+Preset	aa5c6802	tempesta_streetracers_filler_preset	1044926f	tempesta	1		
+Preset	aa6be8de	tao_unique_waningsands_redandbeige_preset1	bdfea41a	tao	1		
+Preset	aa97e2f2	infernus2_int_billionaireskygarage_preset1	ac33179c	infernus2	1		
+Preset	aab63904	yosemite_excon_rarevehicles_preset1	6f946279	yosemite	1	Mountain Yosemite	yes
+Preset	ab0e5cc0	verus_cmp_graffitilab_preset2	11cbc051	verus	1		
+Preset	ab232a8e	manana_m7_gang_leader_preset1	81634188	manana	1		
+Preset	ab630871	mammatus_unique_lummoxcounty_wornpaintjob_preset1	97e55d11	mammatus	1		
+Preset	ab9fa91f	burrito_excon_sera_conspiracy_preset1	afbb2ca4	burrito	1	Truther Burrito	yes
+Preset	abf1aaf5	coquette4_gellhornrace_filler_preset2	3c4e2113	coquette2	1		
+Preset	abfa5813	caddy_unique_leaflinks_golfclub_preset2	44623884	caddy	1		
+Preset	acf677a7	lurepredator_unique_policespecial_preset1	8332a49a	lurepredator	1		
+Preset	ad0b00cd	azure_unique_keylento_customwrap_preset1	b66ead61	azure	1		
+Preset	ad609038	emerus_mkt_preset1	4ee74355	emerus	1		
+Preset	ad63973a	rhode_police_spec_preset0	f219af13	rhode	1		
+Preset	adb817c2	chino_snapmatic_preset1	14d69010	chino	1		
+Preset	add130de	caddy_unique_lowrider_preset1	44623884	caddy	1	Lowrider Caddy	yes
+Preset	ae1f0b09	banshee_unique_hamlet_liftedracecar_preset1	c1e908d2	banshee	1	Driveshaft Banshee	yes
+Preset	ae4e9174	grouse_ambrosiaraces_preset1	7eaac5f4	grouse	1	Getaway Grouse	yes
+Preset	ae6205f0	phoenix_gellhornracers_filler_preset1	56cdee7d	vstr	1		
+Preset	ae8dd16e	slamvan_snapmatic_preset1	2b7f9de3	slamvan	1		
+Preset	ae971352	bobcatxl_mis_motel_drivetotown_preset1	3fc5d440	bobcatxl	1		
+Preset	b0a71748	avarus_excon_collectible_preset1	81e38f7f	avarus	1	Midnight Sun Avarus	
+Preset	b0d6247e	sovereign107_unique_grassrivers_preset1	0aaa8b43	sovereign107	1	Peacock Sovereign	yes
+Preset	b110d500	bobcatxl_unique_watsonbay_liftedtruck_preset1	3fc5d440	bobcatxl	1		
+Preset	b1bcc43c	intruder_mis_bankheist_planningroom_preset1	34dd8aa1	intruder	1		
+Preset	b1c9ab7c	dominator7_unique_rockridge_blackwindows_preset1	196f9418	dominator7	1	Kinetic Dominator	yes
+Preset	b23afb77		8ef5e388	yosemite1500	1		
+Preset	b25bda1f	astron_unique_capri_beach_preset1	258c9364	astron	1		
+Preset	b26b1be9	vitello_int_billionaireskygarage_preset2	78529595	vitello	1		
+Preset	b26cbbb3	airgator_unique_kowaachobeespecial_preset1	32e37f93	airgator	1		
+Preset	b2761afa	rumpo_excon_drugbears_preset1	4543b74d	rumpo	1		
+Preset	b2e27d05	walton_amb_fishinghouse_preset1	62d848c4	walton	1		
+Preset	b3f46357	elegy_unique_kellycounty_driftcar_preset1	0bba2261	elegy	1	Drifter Elegy	yes
+Preset	b4143615	vamos_modshop_track_preset2	fd128dfd	vamos	1		
+Preset	b431823b	manchez_excon_bridgejump_fail_preset1	a5325278	manchez	1	Myways Manchez	yes
+Preset	b432af1a	hermes_excon_shippingcontainer_preset1	00e83c17	hermes	1	Cuban Hermes	yes
+Preset	b4a29747	dodo_unique_fh_shl_07_preset1	ca495705	dodo	1		
+Preset	b4b288a3	zion2_char_mandy_preset1	b8e2ae18	zion2	1		
+Preset	b4ceed57	lasso_unique_watsonbay_oddpaintjob_preset1	2a083060	lasso	1		
+Preset	b52f9bf4		ab092c04	bison900	1		
+Preset	b5b18426	coquette4_unique_stockyard_vicevinyl_preset1	98f65a5e	coquette4	1	Vice Vinyl Coquette	yes
+Preset	b5c00ec0	sanchez_activity_stuntjump_berserker_preset1	2ef89e46	sanchez	1	Berserker Sanchez	yes
+Preset	b5ce20e8	metromule_mis_robber_get_vehicle_front_preset1	7c034b63	metromule	1		
+Preset	b5eedf9c	airgator_unique_swampsafari_flames_preset1	32e37f93	airgator	1		
+Preset	b6414144	quadtrailer_compound_kolt_docks_preset1	8ba251f2	quadtrailer	1		
+Preset	b65c2846	yougaxl_excon_sexylady_preset1	1779bdf3	yougaxl	1	Elven Queen Youga	yes
+Preset	b6971685	sfb1000_gellhornracers_filler_preset2	4e4efe36	sfb1000	1		
+Preset	b6a3809e	cheetah2_int_billionaireskygarage_preset1	0d4e5f4d	cheetah2	1		
+Preset	b6a86885	zombieb_unique_lummoxcounty_thicktires_preset1	de05fb87	zombieb	1	Dirt Rocket Zombie Bobber	yes
+Preset	b769cbe3	picador_unique_lowrider_preset1	59e0fbf3	picador	1	Seafoam Picador	yes
+Preset	b7b9afc5	tempesta_int_billionaireskygarage_preset2	1044926f	tempesta	1		
+Preset	b7c6d3b2		070da056	wymankitcar	1		
+Preset	b80c8db9	jubilee_amb_pink_preset1	1b8165d3	jubilee	1	Princess Jubilee	yes
+Preset	b843749e	sultan_rallycross_filler_preset2	39da2754	sultan	1		
+Preset	b86984b6	xls_unique_belville_celerica_preset1	47bbcf2e	xls	1		
+Preset	b86e9a89	gauntlet5_unique_laperle_stolencar_preset1	817afaad	gauntlet5	1		
+Preset	b8758c7b	hustler_modshop_track_preset2	23ca25f2	hustler	1		
+Preset	b8ecfdb0	cypher_gellhornracers_filler_preset	68a5d1ef	cypher	1		
+Preset	b91b407b	fortune_mis_rival_at_sea_preset1	255fc509	fortune	1		
+Preset	b9ddab5a	primo_ambrosiaraces_preset1	bb6b404f	primo	1		
+Preset	ba2d1fdc	dodo_char_brian_preset	ca495705	dodo	1		
+Preset	ba8dfc4c	bmx_amb_paydaystoreroom_preset1	43779c54	bmx	1	Millionaire BMX	yes
+Preset	bb27f000	rebel_ambrosiaraces_preset1	b802dd46	rebel	1	Cheshire Rebel	yes
+Preset	bbab0b7e		2a54c47d	supervolito	1		
+Preset	bbb30f19		a5be6c3c	bison4	1		
+Preset	bbb49691	coquette2_unique_crosstown_rustyclassic_preset1	3c4e2113	coquette2	1	Oubliette Coquette	yes
+Preset	bc1f0515	skivvy_excon_merman_preset1	928c8bbc	skivvy	1		
+Preset	bccd0607	alvinov1_gellhornracers_filler_preset1	2d6d913b	alvinov1	1		
+Preset	bce463cc	mallard_knifefight_blackdragon_preset2	8c0b8052	mallard	1		
+Preset	bcf5705f	youga2_unique_grassrivers_liftedvan_preset1	3d29cd2b	youga2	1		
+Preset	bd20af62	landstalker2_compound_s4s_drughouse	ce0b9f22	landstalker2	1		
+Preset	bd3535d5	slamvan_excon_rarevehicles_preset1	2b7f9de3	slamvan	1	Grady's Slamvan	yes
+Preset	bd71ac8e	mammatus_unique_lummoxcounty_wornpaintjob_preset2	97e55d11	mammatus	1		
+Preset	be493c95	shifter_unique_portgellhorn_unclejacks_preset1	ae679517	shifter	1		
+Preset	be4c711f	speedo_mis_club_deal_preset2	cfb3870c	speedo	1		
+Preset	be4c8989		cbb2be0e	trailers	1		
+Preset	bea54383	dubsta_css_survivalcompound_preset1	462fe277	dubsta	1	Freddie's Dubsta	
+Preset	bf21b971	dominatorclassic_unique_bayside_parkinglot_preset1	e2234987	dominatorclassic	1	Anarchist Dominator	yes
+Preset	c0fdb773	mallard_unique_grassrivers_coolsmallplane_preset1	8c0b8052	mallard	1		
+Preset	c13af6f6	montagnexl_unique_millport_redgreenyellow_preset1	16c43d15	montagnexl	1		
+Preset	c174e22c	stallion_excon_prisontunnel_preset1	a6a7128a	stallion	1	Emancipator Stallion	yes
+Preset	c1c8abb6	bobcatxl_unique_ambrosia_rodeo_preset1	3fc5d440	bobcatxl	1		
+Preset	c1d8b9da	landstalker2_unique_waningsands_nudist_preset1	ce0b9f22	landstalker2	1		
+Preset	c24f27d1	boxville_modshop_vinyl_preset4	898eccea	boxville	1		
+Preset	c2e345d2	comet7_unique_leaflinks_peach_preset1	440851d8	comet7	1		
+Preset	c32d3008	crawler_unique_kellycounty_red_preset1	cf37bcc3	crawler	1		
+Preset	c364f9fd	scorcher_unique_portgellhorn_candypaint_preset1	f4e1aa15	scorcher	1	Candyman Scorcher	yes
+Preset	c3d668aa	coquette2_unique_capri_evelyns_preset1	3c4e2113	coquette2	1		
+Preset	c3f415e1	enduro_char_jason_preset0	6882fa73	enduro	1		
+Preset	c548f5d6		ae679517	shifter	1		
+Preset	c59a674b	cypher_streetracers_filler_preset1	68a5d1ef	cypher	1		
+Preset	c5f27585	phoenix_ambrosiaraces_wesley_preset	831a21d5	phoenix	1		
+Preset	c60d73e7		ca495705	dodo	1		
+Preset	c632596d	schafters_unique_tequesta_iridescentgreen_preset1	cff986eb	schafters	1	Lagoon Schafter	yes
+Preset	c67da6f8	caddy2_unique_watsonbay_sunrisemotel_preset1	dff0594c	caddy2	1		
+Preset	c6ab28e6	hustler_modshop_track_preset1	23ca25f2	hustler	1		
+Preset	c6b649e2	growler_modshop_track_preset1	4dc079d7	growler	1		
+Preset	c71f5d78		1779bdf3	yougaxl	1		
+Preset	c77fb601		ca495705	dodo	1		
+Preset	c7b68315	blazer4_unique_pink_preset1	e5ba6858	blazer4	1	Azalea Street Blazer	yes
+Preset	c88ad31d	buffalo6_streetracers_filler_preset	36f2d2cf	buffalo6	1		
+Preset	c8e1c6c0	skivvy_unique_swampsafari_camo_preset1	928c8bbc	skivvy	1		
+Preset	c95256dc	montagnexl_char_linda_preset1	16c43d15	montagnexl	1		
+Preset	c9bd063c		b12314e0	towtruck	1		
+Preset	c9c8417d	moocher_ci_conspiracypreacher_rants_preset1	3e5dc117	moocher	1	Preacher's Moocher	yes
+Preset	ca351ff3	gauntlet5_unique_ambrosia_bigblock_preset1	817afaad	gauntlet5	1	Revenant Gauntlet	yes
+Preset	ca6e6a67	maverick_unique_tequesta_redwhiteblue_preset1	9d0450ca	maverick	1		
+Preset	ca82007f	mallard_mis_farmmonsterman_cropdusting_preset1	8c0b8052	mallard	1		
+Preset	caa6b0d0	carbonrs_gellhornracers_filler_preset2	00abb0c0	carbonrs	1		
+Preset	cad4df57	transgressor_excon_projectcars_preset1	59b35f0c	transgressor	1		
+Preset	cafea011	burrito_mis_dealer_preset1	afbb2ca4	burrito	1		
+Preset	cb96b655	zombieb_excon_substations_preset1	de05fb87	zombieb	1	Malibu Zombie Bobber	yes
+Preset	cbb02426	rhode_ambrosiaelection_preset1	f219af13	rhode	1		
+Preset	cc9ebc40	boxville_modshop_vinyl_preset2	898eccea	boxville	1		
+Preset	ccbc906e	sugoi_rallycross_filler_preset1	3adb9758	sugoi	1		
+Preset	cd049996	paragon_int_billionaireskygarage_preset1	e550775b	paragon	1		
+Preset	cd82c3a5		81e38f7f	avarus	1		
+Preset	cdbe9f3b		dff0594c	caddy2	1		
+Preset	cdf173c6	tulip2_modshop_track_preset2	1004eda4	tulip2	1		
+Preset	ce090daf		3a23b2a1	sprayer	1		
+Preset	ce3a5cb6	walton_unique_keylento_musician_preset1	62d848c4	walton	1		
+Preset	ce446241	italirsx_mis_showroom_preset1	bb78956a	italirsx	1		
+Preset	ce4dde2a		8a7c7ac3	ragno	1		
+Preset	cfa9a40d	burrito_excon_bugstars_preset1	afbb2ca4	burrito	1	Bugstars Burrito	yes
+Preset	cfba8241		4e4efe36	sfb1000	1		
+Preset	cfc7b912	minivan_unique_watsonbay_sunrisemotel_preset1	ed7eada4	minivan	1		
+Preset	d0539257	buffalo_gellhorn_racers_preset1	edd516c6	buffalo	1		
+Preset	d122e505	erode_unique_portgellhorn_bluewheels_preset1	7324e3d9	erode	1	Glacier Erode	yes
+Preset	d18e47bc	blast_excon_rarevehicles_preset1	194c4397	blast	1		
+Preset	d1c6b30c	penumbraff_unique_ambrosia_racecar_preset1	d3be5f0c	penumbraff	1	Blue Drake Penumbra	yes
+Preset	d1df916e	seashark_char_jason_preset0	c2974024	seashark	1		
+Preset	d1e4f6c0	caddy_unique_pink_preset1	44623884	caddy	1	Pink Champagne Caddy	yes
+Preset	d23ac207	ambulance_mis_motel_ambulance_preset1	45d56ada	ambulance	1		
+Preset	d2f83f52	comet7_modshop_track_preset_3	440851d8	comet7	1		
+Preset	d36e36b2		50f2d941	dibnah	1		
+Preset	d3781128	mesa_amb_huntingbro_preset1	36848602	mesa	1		
+Preset	d3a56f9f	caracara4x4_cmp_industrial_weedgrow_preset6	f3a5f200	caracara4x4	1		
+Preset	d4487e3e	vigero3_streetracers_filler_preset1	1635c007	vigero3	1		
+Preset	d4dd9a2f	rhode_unique_keylento_customwrap_preset1	f219af13	rhode	1		
+Preset	d5613464	furia_gellhornracers_filler_preset1	3944d5a0	furia	1		
+Preset	d594522a		ca495705	dodo	1		
+Preset	d5a96ff8	gauntlet5_unique_grayson_rustedout_preset1	817afaad	gauntlet5	1	Driveshaft Gauntlet	yes
+Preset	d610ac22	seashark_mis_billionaire_fun_preset1	c2974024	seashark	1		
+Preset	d65a4319	rebel_compound_breedingcamp_preset1	b802dd46	rebel	1		
+Preset	d692f2ff		e36b87a2	sedna	1		
+Preset	d6e3f2e6		44623884	caddy	1		
+Preset	d793f0c2	metromule_mis_robber_get_vehicle_preset1	7c034b63	metromule	1		
+Preset	d7b51b29	youga2_unique_grassrivers_souvenirvan_preset1	3d29cd2b	youga2	1		
+Preset	d7e30c70	italirsx_int_billionaireskygarage_preset1	bb78956a	italirsx	1		
+Preset	d8ff9c0a	mallard_knifefight_blackdragon_preset1	8c0b8052	mallard	1		
+Preset	d93e2ca2	crawler_excon_celltower_preset1	cf37bcc3	crawler	1	Nancy's Crawler	yes
+Preset	d946b6ac	shifter_unique_capri_vet_preset1	ae679517	shifter	1		
+Preset	d9510b52	lectro_amb_gasgarage_preset1	26321e67	lectro	1	Emilio's Lectro	yes
+Preset	d98acc4f	carbonizzare_int_billionaireskygarage_preset1	7b8ab45f	carbonizzare	1		
+Preset	d98d0905	stanier_ambrosiaraces_preset1	a7ede74d	stanier	1		
+Preset	d9b15405	bison4_mudclubraces_preset2	a5be6c3c	bison4	1		
+Preset	d9d2cf28	carbonrs_gellhornracers_filler_preset1	00abb0c0	carbonrs	1		
+Preset	d9e17a3a		de05fb87	zombieb	1		
+Preset	d9f9a700		ca495705	dodo	1		
+Preset	da123d40	benson_unique_watsonbay_refrigeratedtruck_preset1	7a61b330	benson	1		
+Preset	da5351fa	crake_unique_downtown_limit_preset1	aae49679	crake	1		
+Preset	dbad8e5d	journey_unique_watsonbay_rustyrv_preset1	f8d48e7a	journey	1		
+Preset	dbe0e491	primo_unique_ambrosia_serialkiller_preset1	bb6b404f	primo	1		
+Preset	dbe431eb		457926d1	riataclassic	1		
+Preset	dc4c9e07	rhode_unique_portgellhorn_shark_preset1	f219af13	rhode	1		
+Preset	dccbf737	bombora_char_jas0n_scuba_preset0	270b486f	bombora	1		
+Preset	dcf0ee51	bombora_unique_keylento_customwrap_preset1	270b486f	bombora	1		
+Preset	dcfa746e	italirsx_unique_vi_05b_garage_preset1	bb78956a	italirsx	1	Dolce Vita RSX	
+Preset	dcfe4eab	bison1800_unique_ambrosia_copperheads_preset1	17b17bf8	bison1800	1		
+Preset	dd0be2c2		28eab80f	drafter	1		
+Preset	dd3ad68c	sanchez_unique_leonardcounty_animalprint_preset1	2ef89e46	sanchez	1	Jackals Sanchez	yes
+Preset	dd3e678a	reclaimer_unique_capri_castoff_preset1	39dd8bb8	reclaimer	1		
+Preset	dd5463c6	blade500_unique_southbeach_airbrushed_preset1	3c7261b2	blade500	1		
+Preset	dd59de5f	dorado_amb_silver_preset1	d2389392	dorado	1		
+Preset	dd9cf98b	asterope2_mis_intro_prologue_preset1	d3d366b1	asterope2	1		
+Preset	de8284c2	transgressor_wyman_shell1	59b35f0c	transgressor	1		
+Preset	df7b4c9c	buccaneer_ambrosiaraces_bailey_preset	d756460c	buccaneer	1		
+Preset	df9cbd9e	bandito_excon_rarevehicles_preset1	0b6cd7a4	bandito	1	Blood Moon Bandito	yes
+Preset	dfa69d26	carbonizzare_streetracers_filler_preset	7b8ab45f	carbonizzare	1		
+Preset	dfad0ea9	journey_unique_watsonbay_swingerrv_preset1	f8d48e7a	journey	1		
+Preset	dfcd02d2	airgator_excon_gatortrainer_preset1	32e37f93	airgator	1		
+Preset	e02049e2	furia_gellhornracers_filler_preset2	3944d5a0	furia	1		
+Preset	e08d84cf	growler_gellhornracers_filler_preset2	4dc079d7	growler	1		
+Preset	e0a6273e	minivan_unique_southbeach_airbrushed_preset1	ed7eada4	minivan	1		
+Preset	e0d7d883	enduro_mudclubraces_preset2	6882fa73	enduro	1		
+Preset	e10576e1	grouse_ambrosiaraces_preset2	7eaac5f4	grouse	1	Thirsty Grouse	yes
+Preset	e2220fd2	buccaneer_gang_boss_preset1	d756460c	buccaneer	1		
+Preset	e2bc5c92	maverick_char_giorgio_preset1	9d0450ca	maverick	1		
+Preset	e3517767	caracara4x4_unique_ambrosia_elections_preset1	f3a5f200	caracara4x4	1	Old Glory Caracara	yes
+Preset	e36c819b	meritlx_mis_intro_prologue_preset1	8a6354b8	meritlx	1		
+Preset	e39dd5a4	sungrazer_unique_capri_green_preset1	cc891feb	sungrazer	1	Springtime Sungrazer	
+Preset	e3e5c7e9	caddy_unique_leaflinks_golfclub_preset1	44623884	caddy	1		
+Preset	e404e399	hustler_modshop_track_preset3	23ca25f2	hustler	1		
+Preset	e4644f6b	verus_cmp_graffitilab_preset1	11cbc051	verus	1		
+Preset	e46f6244	mambagt_modshop_vinyl_preset1	63171d46	mambagt	1		
+Preset	e477c482	rebel_excon_bustedcheater_preset1	b802dd46	rebel	1	Busted Cheater Rebel	yes
+Preset	e4a66ed0	bandito_unique_gellhorn_patriot_preset1	0b6cd7a4	bandito	1	Beer Buggy Bandito	yes
+Preset	e4ba05c8	lurepredator_unique_leonardcounty_orange_preset1	8332a49a	lurepredator	1		
+Preset	e4cf4783	sandkingxt_mudclubraces_preset1	5255a737	sandkingxt	1		
+Preset	e53b3054	shamal_unique_reward_preset1	b79c1bf5	shamal	1		
+Preset	e53f59e4	vitello_snapmatic_preset1	78529595	vitello	1		
+Preset	e559992c	caracara4x4_unique_waningsands_bullbars_preset1	f3a5f200	caracara4x4	1		
+Preset	e55b138e	stallion_ambrosiaraces_preset3	a6a7128a	stallion	1	Apocalypse Stallion	yes
+Preset	e563923d	duster2_excon_researchoutpost_preset1	05071b2d	duster2	1		
+Preset	e5d7cb9a	picador_unique_ambrosia_goldandgreen_preset1	59e0fbf3	picador	1		
+Preset	e6347ed2	cliffhanger_excon_rarevehicles_preset1	17420102	cliffhanger	1	Magma Cliffhanger	yes
+Preset	e68dd8a1	gauntlet5_streetracers_filler_preset	817afaad	gauntlet5	1		
+Preset	e6d3ea5c	burrito_unique_watsonbay_fishvan_preset1	afbb2ca4	burrito	1		
+Preset	e7145a95	alvinov1_gellhornracers_filler_preset2	2d6d913b	alvinov1	1		
+Preset	e8a84be0	rumpo_unique_keylento_redsnapper_preset1	4543b74d	rumpo	1		
+Preset	e8b561e0	parkland_unique_kellycounty_lifted_preset1	615872f5	parkland	1		
+Preset	e9239ab2	rancher_lummoxraces_preset1	52db01e0	rancher	1		
+Preset	e9427925	willard_unique_watsonbay_sunrisemotel_preset1	737daec2	willard	1		
+Preset	e94cbd08	montagnepu_amb_beachtheme_preset1	4e393796	montagnepu	1		
+Preset	ea6b65aa		63171d46	mambagt	1		
+Preset	eae06459		e43c11e5	fr36	1		
+Preset	eaf6042a	rebel_mudclubraces_preset3	b802dd46	rebel	1		
+Preset	eb17c5b2	bombora_char_jason_fishing_preset0	270b486f	bombora	1		
+Preset	eba05d1e	swamp_mudclubraces_preset1	12516aec	swamp	1		
+Preset	ec158775	hustler_snapmatic_preset1	23ca25f2	hustler	1		
+Preset	ec32d168	boxville_excon_harpercrematorium_preset1	898eccea	boxville	1		
+Preset	ec526709	windsor2_unique_blackandgold_preset1	8cf5cae1	windsor2	1	Gold Scarab Windsor	yes
+Preset	ec7e898f	dorado_unique_ambrosia_election_preset1	d2389392	dorado	1	Allegiance Dorado	yes
+Preset	ecb1223f	rebel_excon_hunting_preset1	b802dd46	rebel	1	Bret's Rebel	yes
+Preset	ed2d2a0c	stockade_unique_southbeach_lombank_preset1	6827cf72	stockade	1		
+Preset	ed34eb13	emerus_snapmatic_preset1	4ee74355	emerus	1		
+Preset	eda1958b	cheetah2_mkt_preset1	0d4e5f4d	cheetah2	1		
+Preset	ee2193c7	yakuruna_unique_waningsands_red_preset1	c50e1fdc	yakuruna	1		
+Preset	ee805833	alvinov1_unique_rialtoislands_polishedmetal_preset1	2d6d913b	alvinov1	1	Burnished Alvino	
+Preset	ef0dc26a	maverick_unique_crosstown_courthouse_preset1	9d0450ca	maverick	1		
+Preset	ef1d450a	double_unique_laperle_sound4sound_preset1	9c669788	double	1	Crushed Velvet Double-T	yes
+Preset	ef1f0416		270b486f	bombora	1		
+Preset	ef7f83e0	trailersmall_mis_keyboss_neighborrent_preset1	2a72beab	trailersmall	1		
+Preset	efbb7105	paragon_unique_littlecuba_stolen_preset1	e550775b	paragon	1		
+Preset	efbcec69	yougaxl_excon_circlesofhell_preset1	1779bdf3	yougaxl	1	Circles of Hell Youga	yes
+Preset	eff827ad	transgressor_wyman_shell2	59b35f0c	transgressor	1		
+Preset	f024b91a	coquette2_keylento_houseparty_preset1	3c4e2113	coquette2	1	Spiderweb Coquette	yes
+Preset	f0a6d024	devanity_excon_farmhousegarage_preset1	fa9d4065	devanity	1	Driveshaft Devanity	
+Preset	f1390a96	shifter_unique_rialtoislands_zoovan_preset1	ae679517	shifter	1		
+Preset	f388c1d5	youga2_amb_lovefist_preset1	3d29cd2b	youga2	1	Love Fist Youga	yes
+Preset	f39a8e8f	growler_unique_southbeach_midlyf_preset1	4dc079d7	growler	1	Hornet Growler	yes
+Preset	f3bac7c7	fcr_unique_airport_goldenwheels_preset1	25676eaf	fcr	1	Booty FCR 1000	yes
+Preset	f44cf988	italirsx_modshop_track_preset1	bb78956a	italirsx	1		
+Preset	f49d3698	yosemite1500_mudclubraces_preset1	8ef5e388	yosemite1500	1		
+Preset	f509ccb1	yosemite1500_lummoxraces_preset1	8ef5e388	yosemite1500	1		
+Preset	f549e07e	zion2_unique_southside_dealership_preset1	b8e2ae18	zion2	1		
+Preset	f5598f67	chino_unique_laperle_classicprojectcar_preset1	14d69010	chino	1		
+Preset	f6f782c9	gauntlet5_excon_shippingcontainer_preset1	817afaad	gauntlet5	1	Bullion Gauntlet	yes
+Preset	f76fa526	hellion_unique_grayson_retro_preset1	ea6a047f	hellion	1		
+Preset	f7f4b8ee	mobilityscooter_unique_patriotic_preset1	a9cd7aa5	mobilityscooter	1		yes
+Preset	f836013f		63171d46	mambagt	1		
+Preset	f8c1c329		c50e1fdc	yakuruna	1		
+Preset	f916eb7d	rebel_ambrosiaraces_preset2	b802dd46	rebel	1	Trash Rebel	yes
+Preset	f9629b12	outlaw_lummoxraces_preset1	185e2ff3	outlaw	1		
+Preset	f9e846db	dibnah_unique_luxury_preset1	50f2d941	dibnah	1		
+Preset	fa2f8c2f	shamal_amb_lovefist_preset1	b79c1bf5	shamal	1		
+Preset	fa6ba697	metromule_excon_artpuzzle_preset1	7c034b63	metromule	1		
+Preset	fa72ba83		bdfea41a	tao	1		
+Preset	fadfeb84	reclaimer_unique_keylento_vet_preset1	39dd8bb8	reclaimer	1		
+Preset	faf983a8	greta_mis_intro_prologue_preset1	edb3aebd	greta	1		
+Preset	fb423331	aleutian_unique_decordistrict_radiocar_preset1	fdaebf27	aleutian	1		
+Preset	fb94d563	mobilityscooter_unique_donk_preset1	a9cd7aa5	mobilityscooter	1	Donk Boomazoom	yes
+Preset	fbe1cf65		7c034b63	metromule	1		
+Preset	fc524b60		a5be6c3c	bison4	1		
+Preset	fc5fd0b1	emerus_gellhornracers_filler_preset2	4ee74355	emerus	1		
+Preset	fcdd35e0	devanity_unique_flamingo_house_preset1	fa9d4065	devanity	1	Cotton Candy Devanity	yes
+Preset	fd180fc3	rancher_mudclubraces_preset3	52db01e0	rancher	1	Mud Crasher Rancher	yes
+Preset	fd3b19df	caddy_unique_offroad_preset1	44623884	caddy	1	Tactical Caddy	yes
+Preset	fd79d95d	elegy_modshop_track_preset1	0bba2261	elegy	1		
+Preset	fdb76e7b		ca495705	dodo	1		
+Preset	fdbc4121	sandkingxt_unique_emeraldsprings_esranch_preset1	5255a737	sandkingxt	1		
+Preset	fdd4b4ad	youga2_unique_watsonbay_campownervan_preset1	3d29cd2b	youga2	1	King of Swing Youga	yes
+Preset	fe039346	baller8_unique_waningsands_powderblue_preset1	cc8a305c	baller8	1		
+Preset	fe194dc7		3dee5eda	blista2	1		
+Preset	fe3139e5	feroci_mis_intro_prologue_preset1	3a196cea	feroci	1		
+Preset	fe47e2a3	windsor2_mis_billionaire_penthouse_finale_preset1	8cf5cae1	windsor2	1		
+Preset	fe5917c2		a5be6c3c	bison4	1		
+Preset	ff27da44	yosemite1500_unique_watsonbay_nodoor_preset1	8ef5e388	yosemite1500	1		
+Preset	ff28a063	windsor2_unique_rialtoislands_celebrity_preset1	8cf5cae1	windsor2	1		
+Preset	ff980124	stanier_mis_bank_heist_finale_preset1	a7ede74d	stanier	1		
+Preset	fff5cf09	declasse500_excon_applefarm_preset1	0443b4f4	declasse500	1	Applesauce Bobcat	yes
+Recipe	0d60957e	avarus_used	81e38f7f	avarus	1		
+Recipe	19cc5f05	feroci_tarnished	3a196cea	feroci	1		
+Recipe	1d2758b0	sovereign107_used	0aaa8b43	sovereign107	1		
+Recipe	1d4c6267	asterope2_tarnished	d3d366b1	asterope2	1		
+Recipe	1d868bf7	dinghy_clean	3d961290	dinghy	1		
+Recipe	2243ae7b	buffalo_gang_cashcity	edd516c6	buffalo	1		
+Recipe	2cd757f8	dinghy_police_main	3d961290	dinghy	1		
+Recipe	2d8e0802	stanierg2_tarnished	33f2dea5	stanierg2	1		
+Recipe	2e6ea3fa	bogan_tarnished	ff2cd77b	bogan	1		
+Recipe	36fdf24a	avarus_tarnished	81e38f7f	avarus	1		
+Recipe	402eadd6	nightblade2_tarnished	4b70d427	nightblade2	1		
+Recipe	48b966d0	valkyrie_military_main	a09e15fd	valkyrie	1		
+Recipe	49949d7f	nightblade2_used	4b70d427	nightblade2	1		
+Recipe	547dceb1	zombieb_tarnished	de05fb87	zombieb	1		
+Recipe	75bea87c	eboost_brand_blast	015e402d	eboost	1		
+Recipe	a219e006	stockade_whiteonly_used	6827cf72	stockade	1		
+Recipe	aeaa14fb	sovereign107_tarnished	0aaa8b43	sovereign107	1		
+Recipe	c41893ba	emperor_used	d7278283	emperor	1		
+Recipe	c5a0e3a3	arcturus_tarnished	32f45821	arcturus	1		
+Recipe	c7b3ed35	zombieb_used	de05fb87	zombieb	1		
+Recipe	d7ca6902	blista2_tarnished	3dee5eda	blista2	1		
+Recipe	f27f79c1	buffalo6_gang_cashcity	36f2d2cf	buffalo6	1		
+Recipe	f69e22b7	polmav_police_main	1517d4d9	polmav	1		
+Recipe	fde6aa56	ruiner_used	f26ceff9	ruiner	1		
+Recipe	fe0ecca3	grouse_tarnished	7eaac5f4	grouse	1		

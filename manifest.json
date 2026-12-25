@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 16941,
-    "sha256": "397ac2ccc6a0b031c75f2f3db6862c99147b693edfe669470b28dc4f5edcbf88"
+    "bytes": 17248,
+    "sha256": "363832e1dbd5d718265840bde7ed4ec84c93f83b9dff83a7a70dfe90463d04fd"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 10265,
-    "sha256": "a20f6f84b0fc890d7aba67f4529934d85000d5e7350105bb41cd7dc6b3569875"
+    "bytes": 10792,
+    "sha256": "68712a244e4e4044399670a14637a5bcdfb2d018a99c44d0b2362a674f4f6d1f"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 31395,
-    "sha256": "7ebdab42f2e7fef472f6db59420ebc81f3348754b0b24c08e001b6adf1e8a7a7"
+    "bytes": 33373,
+    "sha256": "b4aaf4e0b5626b04b672734430259b80d1f9666260e0873e7e6115584d6d8f84"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4354,5 +4354,53 @@
   "research/surface-texture-references.tsv": {
     "bytes": 7699968,
     "sha256": "5386a53a67c79c126819795c3dd8031f6a7a0777f439c18c643df4097b78dcfc"
+  },
+  "research/handling-hierarchy.js": {
+    "bytes": 163077,
+    "sha256": "efce39fe60a00c63178fdfcd3d8aaf2464b4535d789094d04198d10dc18c04e0"
+  },
+  "research/handling-hierarchy.tsv": {
+    "bytes": 141078,
+    "sha256": "7337b4de3f35c0535d5878acd99b94575586047699e6684892a83becdbade69d"
+  },
+  "research/vehicle-handling-reference.js": {
+    "bytes": 65804,
+    "sha256": "1c47c45cafef4bac9e8f259d7bd0fbf38146f78517103940d4d522bffdbacb96"
+  },
+  "research/vehicle-handling-reference.tsv": {
+    "bytes": 56899,
+    "sha256": "0be375b745a9b232c43317c17ac3ed2d3605967b290d6908035e3f145bd9f094"
+  },
+  "research/vehicle-modelsets.js": {
+    "bytes": 1169669,
+    "sha256": "2e73e17aae44165b4a2c9023affce66d5bcf374c38d84467fee4eba8ab546a1c"
+  },
+  "research/vehicle-modelsets.tsv": {
+    "bytes": 986590,
+    "sha256": "cc9b66d8b4edb10548815bb8f90731f3ad9c6420cca5f1a206a8fa3a1007eb3a"
+  },
+  "research/vehicle-modelset-preset-recipe-links.js": {
+    "bytes": 177112,
+    "sha256": "15d15896cdd3e35325508a8bb260eaac709d1f8c222982c9284367fc0d8ce57a"
+  },
+  "research/vehicle-modelset-preset-recipe-links.tsv": {
+    "bytes": 157053,
+    "sha256": "be63e5958e86c3e9b4cd57dd728c0342dc68fb719a3c2bf8062f97f6bcd378fd"
+  },
+  "research/vehicle-unique-reference-links.js": {
+    "bytes": 77612,
+    "sha256": "f580e48ae8f432653e8f1a4a95c37dd41cdc79e55900bfefdbc4eaa810d3dafa"
+  },
+  "research/vehicle-unique-reference-links.tsv": {
+    "bytes": 62417,
+    "sha256": "42d649b4222ad99f47e3f52b44f51804af3014416741cc0349733296be441057"
+  },
+  "research/vehicle-preset-save-observations.js": {
+    "bytes": 5946,
+    "sha256": "cd0138df5c226ef782033092339adbe2c6fa01e396e370757f6ae95d05fdea57"
+  },
+  "research/vehicle-preset-save-observations.tsv": {
+    "bytes": 4913,
+    "sha256": "1a021701d101221fbb7c97116c5f8e7c4a2e3338f4c0b563e4137f9bd5ab288b"
   }
 }

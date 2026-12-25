@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Vehicle handling and model-set evidence
+
+The four model-set families contain 3,505 sets and 7,039 model rows. Among 816 unambiguous preset-to-model links, 198 match prior standout labels and 618 establish only the associated model. A further 25 unique recipe links identify one model each.
+
 ## 2026-12-25 - Player body shapes from kit settings
 
 The game defines 486 shape kits in 38 groups. This includes nine Jason RPG choices, eleven Lucia RPG choices and 466 generic entries in 36 groups. 432 of 438 IDs from the earlier external table match. Keep distinct choices with the same weight. Avoid interpreting the suffix on a kit name as a percentage.

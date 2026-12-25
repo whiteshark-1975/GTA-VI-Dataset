@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Handling hierarchy](research/index.html#handling-hierarchy) · [Vehicle handling reference](research/index.html#vehicle-handling-reference) · [Vehicle modelsets](research/index.html#vehicle-modelsets) · [Vehicle modelset preset recipe links](research/index.html#vehicle-modelset-preset-recipe-links) · [Vehicle unique reference links](research/index.html#vehicle-unique-reference-links) · [Vehicle preset save observations](research/index.html#vehicle-preset-save-observations) · Vehicle handling and model-set evidence
+
 [Body shape options](research/index.html#body-shape-options) · [Body shape observations](research/index.html#body-shape-observations) · [Surface maps](research/index.html#surface-maps) · [Surface texture references](research/index.html#surface-texture-references) · Player body shapes from kit settings
 
 [Weapon cores](research/index.html#weapon-cores) · [Weapon specs](research/index.html#weapon-specs) · [Weapon damage profiles](research/index.html#weapon-damage-profiles) · [Weapon part compatibility](research/index.html#weapon-part-compatibility) · [Weapon preset components](research/index.html#weapon-preset-components) · [Weapon preset part sets](research/index.html#weapon-preset-part-sets) · [Weapon recipe preset links](research/index.html#weapon-recipe-preset-links) · Typed weapon specifications and part sets
