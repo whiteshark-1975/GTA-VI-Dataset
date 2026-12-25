@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Salon labels
+
+Matched three blank availability labels by exact item ID against the engine’s English item names. The 585 entries now have 568 display labels. Internal lookups and observed save values are unchanged.
+
 ## 2026-12-25 - Award contents
 
 Reconciled every direct item by award, position and item ID. Preserved 689 nested entries to depth four. All 4,651 item lookups reproduce their IDs. Quantities are recorded before any award modifiers.

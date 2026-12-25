@@ -8,8 +8,8 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 10014,
-    "sha256": "72760fea9c9b8f9b0b52170c73c28082563dff4216cf89aa209a65138169f685"
+    "bytes": 10247,
+    "sha256": "af3fc215f1db6accfa08c942aabe3ff6cabed9bfffc2d1efc7cdb7c0a9de0378"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
@@ -3548,12 +3548,12 @@
     "sha256": "90ba356be633c0167f8bcea3f1255550f07aac58fb4e7d23110e9bf3a5a66ad8"
   },
   "research/availability-evidence.js": {
-    "bytes": 78991,
-    "sha256": "39352231fda592f78474ba7ff5a1c1686dcdffbe692b59913044900eb8f79b70"
+    "bytes": 79053,
+    "sha256": "85cff6daf61de1ce12df104bc9acd9ef7a3441083efa8feca2a699d1ce4aad35"
   },
   "research/availability-evidence.tsv": {
-    "bytes": 66060,
-    "sha256": "94b103a84689c8ce0c80b4e00fde75d17d571d5e0e0b7b263f20b5b8150ea12a"
+    "bytes": 66122,
+    "sha256": "1f39e27c5614ce41d518ecb5cd6f06db78a9ec5cec40f03f73c3666f5d7fad14"
   },
   "research/award-contents.js": {
     "bytes": 1972757,

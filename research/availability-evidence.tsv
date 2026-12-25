@@ -56,7 +56,7 @@ e3c07ceb	character	Bathrobe	character_player_outfit_robes_001		63eeb1cd, 80c046d
 6ae0cfb9	cosmetic	Rodgers Ranch	cosmetic_s01_tattoo_award_shoot_002_001_01		28729bae	0 x 16, 14 x 3	0	0	14
 6b2b262a	cosmetic	Gothic Garnet	cosmetic_mpr_gen_facefull_00125		b22124ed, fb6b7132	0 x 16, 15 x 3	0	0	15
 6b9e2714	cosmetic	Pop Star	cosmetic_mpr_gen_facefull_00127		ab1116f9, fb6b7132	0 x 16, 15 x 3	0	0	15
-747a2e80	cosmetic		cosmetic_mpr_gen_facefull_00177		ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
+747a2e80	cosmetic	80s Soft Smoky Glam	cosmetic_mpr_gen_facefull_00177		ef8feb56	0 x 15, 14 x 3, 15 x 1	0	0	14
 77ec6679	cosmetic	No Limits Biker	cosmetic_s01_tattoo_award_racing_007_001_01		608c347b	0 x 16, 14 x 3	0	0	14
 792e6562	cosmetic	Orca	cosmetic_s01_tattoo_personal_ch5_007_001_00		632356a0	0 x 16, 14 x 3	0	0	14
 7a742763	cosmetic	Brothers	cosmetic_s01_tattoo_personal_ch4_002_001		99012745	0 x 16, 14 x 3	0	0	14
@@ -112,7 +112,7 @@ d443bae2	cosmetic	The Tower Tarot	cosmetic_s01_tattoo_award_collectible_001_001	
 d4444e29	cosmetic	The Bridge to Enlightenment	cosmetic_s01_tattoo_award_collectible_004_001_01		883b284e	0 x 16, 14 x 3	0	0	14
 d558e750	cosmetic	Fishing Slogans	cosmetic_s01_tattoo_award_fishing_007_001		2b4879ec	0 x 16, 14 x 3	0	0	14
 d60e4b04	cosmetic	Fairyland Forest Gnome	cosmetic_s01_tattoo_award_collectible_021_001		7d7f11be	0 x 16, 14 x 3	0	0	14
-d7286217	cosmetic		cosmetic_mpr_gen_facefull_00037		1727eef9, fb6b7132	0 x 16, 15 x 3	0	0	15
+d7286217	cosmetic	80s Pop Shimmer	cosmetic_mpr_gen_facefull_00037		1727eef9, fb6b7132	0 x 16, 15 x 3	0	0	15
 d74b5511	cosmetic	Home Street Home	cosmetic_s01_tattoo_award_collectible_007_001_00		bbb50f11	0 x 16, 14 x 3	0	0	14
 d9eb8871	cosmetic	San Andreas Knights	cosmetic_s01_tattoo_award_bball_001_001_01		839406b4	0 x 16, 14 x 3	0	0	14
 d9fa7d43	cosmetic	Brainwashed	cosmetic_s01_tattoo_award_mkultra_002_001		a445afa2	0 x 16, 14 x 3	0	0	14
@@ -365,7 +365,7 @@ acbf2958	groom	Pixie Cut	groom_s01_hairpixie_fr1_001_straight_l03_001		98eac7ce,
 ae3555cf	groom	Cecilia Chop	groom_s01_hairbob_fr1_006_wavy_l06_000		a3d83582, fb6b7132	0 x 15, 14 x 1, 15 x 3	0	0	15
 bd5de29f	groom	Spiky Bun & Framing	groom_s01_hairtopknot_fr1_004_straight_l05_000		d5e041c0, fb6b7132	0 x 16, 15 x 3	0	0	15
 cce8414e	groom	Induction Cut	groom_s01_hairbuzzcut_mr1_000_straight_l01_000		29aec1fe	0 x 15, 14 x 3, 15 x 1	0	0	14
-cdb118a2	groom		groom_s01_hairlob_fr1_037_straight_l06_001		6b066c06, fb6b7132	0 x 16, 15 x 3	0	0	15
+cdb118a2	groom	Lilac-Brown 90s Beachy Waves	groom_s01_hairlob_fr1_037_straight_l06_001		6b066c06, fb6b7132	0 x 16, 15 x 3	0	0	15
 254bc70b	groomset	High Bun & MyMy Clip	groomset_s01_hairtopknot_fr1_001_straight_l07_000_004		873c2475	0 x 16, 15 x 3	0	0	15
 27cb6724	groomset	Floral Bun & Wavy Framing	groomset_s01_hairbun_fr1_008_wavy_l07_000_001		a63d6273, fb6b7132	0 x 16, 15 x 3	0	0	15
 4f7220bc	groomset	Mutton Chops	groomset_s01_face_mr1_042		3ce98d0b, fb6b7132	0 x 16, 15 x 3	0	0	15
