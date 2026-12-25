@@ -1,5 +1,5 @@
 Reference ID	Reference	Match	Weapon ID	Specification	Weapon name	Weapon file	Reference offset	Occurrences	Player entries
-34c4b39f	lo_mission_default_pistol_no_equip	Unresolved						1	0
+34c4b39f	lo_mission_default_pistol_no_equip	Nested loadout name. References preset 25df60b3. Runtime expansion unverified.						1	0
 9e22de33	weaponpreset_autorifle_assault_ambient_cashcity_short_01	Adjacent pair	01b42dd9	weaponspec_autorifle_assault_short	Kozlov Hind	weapon_autorifle_assault/weaponinfo	102472	1	0
 70d983a1	weaponpreset_autorifle_assault_ambient_cashcity_short_02	Adjacent pair	01b42dd9	weaponspec_autorifle_assault_short	Kozlov Hind	weapon_autorifle_assault/weaponinfo	102552	1	0
 d4fbc7a4	weaponpreset_autorifle_assault_ambient_generic_02	Adjacent pair	5dd5e66d	weaponspec_autorifle_assault_default	Kozlov KZ-59	weapon_autorifle_assault/weaponinfo	101192	1	0

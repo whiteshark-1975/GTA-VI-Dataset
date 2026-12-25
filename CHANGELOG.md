@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Nested mission loadout reference
+
+LO_BIL_CONFR_GIORGIO_BASE uses LO_MISSION_DEFAULT_PISTOL_NO_EQUIP (34c4b39f) inside WeaponPreset with zero ammo. The named loadout lists WEAPONPRESET_PISTOL_POLYMER_STANDARD (25df60b3), a typed Klose K17 preset. Runtime expansion of the nested name is unverified. Keep it separate from loadouts that reference an actual preset directly. The five other unresolved IDs and names appear only in loadouts.meta among retained metadata. No corresponding definition is available.
+
 ## 2026-12-25 - Drone launch hubs and route identities
 
 Each of 14 act_drn launch hub labels reduces to an exact Stats owner. Every matching drn route token supplies one of the letters A, B and C. This gives a unique catalogue crosswalk for all 42 routes. For example, act_drn_dai labels Dalton Island while act_drn_di labels Draper Island.

@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Weapon references](research/index.html#weapon-references) · Nested mission loadout reference
+
 [Drone route joins](research/index.html#drone-route-joins) · Drone launch hubs and route identities
 
 [Datb save links](research/index.html#datb-save-links) · [World unlock links](research/index.html#world-unlock-links) · World event unlock identities
