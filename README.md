@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Weapon cores](research/index.html#weapon-cores) · [Weapon specs](research/index.html#weapon-specs) · [Weapon damage profiles](research/index.html#weapon-damage-profiles) · [Weapon part compatibility](research/index.html#weapon-part-compatibility) · [Weapon preset components](research/index.html#weapon-preset-components) · [Weapon preset part sets](research/index.html#weapon-preset-part-sets) · [Weapon recipe preset links](research/index.html#weapon-recipe-preset-links) · Typed weapon specifications and part sets
+
 [Model recipes](research/index.html#model-recipes) · [Recipe parts](research/index.html#recipe-parts) · Vehicle style and part associations
 
 [Loot entries](research/index.html#loot-entries) · [Bag observations](research/index.html#bag-observations) · OpenSix valuables and bag contexts

@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 15990,
-    "sha256": "df9f7d3334ae9c7cfd81ec8d6db01907222cf6f99f39495f371479857716256c"
+    "bytes": 16580,
+    "sha256": "60e4392aeda3b2a2275eeca9aa194ba6826ae70374e65f666e47a01bbcde43dd"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 9430,
-    "sha256": "900fe7432719ae2da288adbae95b8cc36361a2bd3eea080fc19c573fe1a3eb3a"
+    "bytes": 9957,
+    "sha256": "077eacd7e251a2f74331880ce32af52f32e9edfc70e8871abf2338c3cd20c8c8"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 27951,
-    "sha256": "bec84b5937fc9808a25cf4b6a048a7cff907e234c9010f1cfb202230b77089fa"
+    "bytes": 30107,
+    "sha256": "1a538e5b1822c0d360339ff571315264ad54ed5008557b0c438eca6f04c7a917"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4266,5 +4266,61 @@
   "research/recipe-parts.tsv": {
     "bytes": 243193,
     "sha256": "f92027e9016de94c5936df335cacf64786d5f44bba403a0ce55c494e731fe40d"
+  },
+  "research/weapon-cores.js": {
+    "bytes": 23087,
+    "sha256": "d6e5ff5a6e11e9c425c32d1346f36cd60c39af80d2ee1fb0d810f0264548a7b9"
+  },
+  "research/weapon-cores.tsv": {
+    "bytes": 20336,
+    "sha256": "f3ce85fb2ed02d2e7c5d5460562135a9b4f828e6092a7f043bb3a940834d43a4"
+  },
+  "research/weapon-specs.js": {
+    "bytes": 34813,
+    "sha256": "e40e73bcb78b8eddba7d520b532420717fdc80f404f56fc9f059c0db280c653c"
+  },
+  "research/weapon-specs.tsv": {
+    "bytes": 31056,
+    "sha256": "b9d6ce50004ed1f24021b52a87909bc4d55bac4ad0f5a2deb4c01b45616b71ea"
+  },
+  "research/weapon-damage-profiles.js": {
+    "bytes": 20973,
+    "sha256": "a8c78905c03214ae9f2d8d5ecf83d97e2d6a135d379b79731565c8a7296fd08f"
+  },
+  "research/weapon-damage-profiles.tsv": {
+    "bytes": 18250,
+    "sha256": "fad28f62b5ee63ad83e7b7e0091e2fdfa279d912a287c4e0260daff76fbaa6fb"
+  },
+  "research/weapon-part-compatibility.js": {
+    "bytes": 546931,
+    "sha256": "596433a96003d69ef311afaf78efc2db9f9fcafef6461572f929b26b15242133"
+  },
+  "research/weapon-part-compatibility.tsv": {
+    "bytes": 489488,
+    "sha256": "8dc75004839397786303abe5870f4b0bf7f76f464401b501e8e4e9f8f6fa51a0"
+  },
+  "research/weapon-preset-components.js": {
+    "bytes": 1343936,
+    "sha256": "18ab51d202f6bd6819395dfebee21b269215d3e40ac07f0dff59dcfc36c81a39"
+  },
+  "research/weapon-preset-components.tsv": {
+    "bytes": 1203223,
+    "sha256": "cd3db693c83b12705562fbf26becf9fc3fbd3886a54efeede0d29839a090ddf3"
+  },
+  "research/weapon-preset-part-sets.js": {
+    "bytes": 163596,
+    "sha256": "5914f1e0f48de55420703524d2aa5e6f0fcc1924539b79a969fc6c15f597df7b"
+  },
+  "research/weapon-preset-part-sets.tsv": {
+    "bytes": 148689,
+    "sha256": "33a379d9b2e834c0f81cb4fe50a3d9b939aa34392e11f5032042c50b6c3ba298"
+  },
+  "research/weapon-recipe-preset-links.js": {
+    "bytes": 214266,
+    "sha256": "54e70e4489ffca7c95bf574b837261e73210cb0b9b6c84b8028afc2b64f5b370"
+  },
+  "research/weapon-recipe-preset-links.tsv": {
+    "bytes": 192587,
+    "sha256": "3829176672dd110b6d0e51f56c1121b60e97beddf95f5d501f5420a55df209ef"
   }
 }
