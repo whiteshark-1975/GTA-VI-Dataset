@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 18157,
-    "sha256": "9a124f86ace3f5d4cdf1417ba20c19f7f4ef61d4ada3678583025d2ecf8824d1"
+    "bytes": 18575,
+    "sha256": "557a3337ac41861ace94cc23b53817a8e8ef92313af08045dd521e6248b9bad3"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 11241,
-    "sha256": "09d4a5bc403ce7dd6d0484bb0a7a44da5555451b95052f21914e550f778776d7"
+    "bytes": 11660,
+    "sha256": "2958d854c55020cdb1b21fffb2683bb3f99764aa9d03e5a61609d0404d6509a5"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 34897,
-    "sha256": "32e2dbfa368132454904fd7f826c97f18716bc36f468a5183251cf2706ab4ffc"
+    "bytes": 36420,
+    "sha256": "7e64f8628fcd35c0aa7e48ba577bc5fe1757646bcb3567596d63b57b662449a2"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -4434,5 +4434,45 @@
   "research/persistent-character-death-observations.tsv": {
     "bytes": 9189,
     "sha256": "a4b40201b245ce9cf36c54c53e1568ec87a79fea8a4839cb969bae4af1a6d7b5"
+  },
+  "research/character-kit-material-links.js": {
+    "bytes": 1824691,
+    "sha256": "0cc4e4db422564b9236e0edc0e3a5528f51e7f782df4bef048a3af24e38ff8c3"
+  },
+  "research/character-kit-material-links.tsv": {
+    "bytes": 1642372,
+    "sha256": "f45fc4bfd2a0177ba2b9e90ab32179094333b124c7df10e07f1aa6d5a4407cb3"
+  },
+  "research/composite-kit-members.js": {
+    "bytes": 1891314,
+    "sha256": "a0202444c35e2874c916592a04f02e1369a5b6ccf815d3ddc02a800364b540d3"
+  },
+  "research/composite-kit-members.tsv": {
+    "bytes": 1661883,
+    "sha256": "206a602a000b836f1fe7824eed9aba809c8ce8106c95495b26a647d3153b204d"
+  },
+  "research/item-shop-swatches.js": {
+    "bytes": 2467403,
+    "sha256": "45a0d0abe13721a6724ad7afe7430bde81cf6618bc7109b2d3905769c3475d7c"
+  },
+  "research/item-shop-swatches.tsv": {
+    "bytes": 2221580,
+    "sha256": "f8f530f316dbc0ecdd1efa808dad782ebe090a618143c050b488a3bc09f7dd2e"
+  },
+  "research/item-shop-texture-keys.js": {
+    "bytes": 13351,
+    "sha256": "a7079a0fb283aecec24e6475f75cc1ea7cbaa8786778a687a1da4dbce265d457"
+  },
+  "research/item-shop-texture-keys.tsv": {
+    "bytes": 12112,
+    "sha256": "56b01ec7987160760a3db4dee7d9a1ea0529fc558c35a3199ec6ccb5307a35d1"
+  },
+  "research/typed-character-kit-states.js": {
+    "bytes": 4343151,
+    "sha256": "c7e786d51643cd198e0dbf8f11bb80017ed35b153abd20a240bb4d65c9731e13"
+  },
+  "research/typed-character-kit-states.tsv": {
+    "bytes": 3952788,
+    "sha256": "1a410a301bc24890bd2a54a4d6b4ce6ce80a6b43b9c690b6df07909b542b5d8d"
   }
 }

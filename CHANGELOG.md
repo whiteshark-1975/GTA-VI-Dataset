@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Native shop colours and encoded clothing groups
+
+The shop swatch definitions match 5,636 existing editor items. 5,252 have a nontransparent primary value. Read packed colour from the low bytes in red, green, blue order. Red ff1b3dc2 yields #c23d1b and Blue Glossy ffcc9769 yields #6997cc. Never turn a transparent primary into a black chip. Textures and material tints can change the rendered result.
+
 ## 2026-12-25 - Persistent character death records
 
 The PersChars section (56e4cf96) holds DeathInfos (24447d1b). All 18 distinct observed character IDs match named definitions among 3,689 persistent characters. The 43-snapshot review found 194 entries, including repeated checkpoints. The observed entry has d8469403 wrapping the character ID in $data and 1f9173b0 set to true. Remove the entry to clear recorded membership. A false row was never observed.

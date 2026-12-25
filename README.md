@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Character kit material links](research/index.html#character-kit-material-links) · [Composite kit members](research/index.html#composite-kit-members) · [Item shop swatches](research/index.html#item-shop-swatches) · [Item shop texture keys](research/index.html#item-shop-texture-keys) · [Typed character kit states](research/index.html#typed-character-kit-states) · Native shop colours and encoded clothing groups
+
 [Persistent character identities](research/index.html#persistent-character-identities) · [Persistent character death observations](research/index.html#persistent-character-death-observations) · Persistent character death records
 
 [Weapon runtime slot bridges](research/index.html#weapon-runtime-slot-bridges) · [Weapon missing item slot leads](research/index.html#weapon-missing-item-slot-leads) · Weapon slot evidence and outstanding part IDs
