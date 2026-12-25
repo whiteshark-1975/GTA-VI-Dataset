@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Drone launch hubs and route identities
+
+Each of 14 act_drn launch hub labels reduces to an exact Stats owner. Every matching drn route token supplies one of the letters A, B and C. This gives a unique catalogue crosswalk for all 42 routes. For example, act_drn_dai labels Dalton Island while act_drn_di labels Draper Island.
+
 ## 2026-12-25 - World event unlock identities
 
 Applying the same UUID derivation to the 4,454 indexed records explains all 1,489 distinct members of UnlockedWorldEvents in 43 snapshots. There are 687 independently hashed internal names and 136 distinct entries with catalogue labels. Other records keep their type and stable identity. No duplicate members were observed. The smallest sample has 49 entries and the largest has 1,268. These counts are observations, not a limit or a progress total.

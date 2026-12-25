@@ -1,5 +1,7 @@
 # Whiteshark GTA VI dataset
 
+[Drone route joins](research/index.html#drone-route-joins) · Drone launch hubs and route identities
+
 [Datb save links](research/index.html#datb-save-links) · [World unlock links](research/index.html#world-unlock-links) · World event unlock identities
 
 [All activity aliases](research/index.html#all-activity-aliases) · [All activity overlaps](research/index.html#all-activity-overlaps) · [All activity summary](research/index.html#all-activity-summary) · [All result operands](research/index.html#all-result-operands) · [All tree contentids](research/index.html#all-tree-contentids) · [Datb contentids](research/index.html#datb-contentids) · [Activity content stat joins](research/index.html#activity-content-stat-joins) · [Range pool corrections](research/index.html#range-pool-corrections) · [Actual stats observations](research/index.html#actual-stats-observations) · Verified activity identity bridge
