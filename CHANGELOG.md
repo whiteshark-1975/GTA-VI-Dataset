@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Wardrobe budget eligibility
+
+Verified 4,529 of 4,635 clothing prices against their conditional rows. Existing price tables already contain all the required values.
+
 ## 2026-12-25 - Distinguish character schedules and house repairs
 
 Across 43 snapshots, each repair marker agreed with its paired flow tag and interaction record. The punching bag has a distinct triplet (af1d92ea, e0cd1902, 5d7be327). It appears in 25 files. Nine of the 34 files marked house complete lack it. Avoid adding the bag from house completion alone.
