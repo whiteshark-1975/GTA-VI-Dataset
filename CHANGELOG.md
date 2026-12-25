@@ -1,5 +1,9 @@
 # Change history
 
+## 2026-12-25 - Top Fun payment records
+
+Added the 14 venue-specific payment pairs and separate numbered pair to the existing payment table. All 15 enable awards include the same Top Fun recipient. Only the numbered pair explicitly clears its opposite flag.
+
 ## 2026-12-25 - Item templates
 
 Indexed 493 templates with composite contents or populated slot defaults. All 2,780 template and item lookup pairs reproduce their IDs. Slot references remain distinct from item IDs. Empty default slots and single-item self references are excluded from the component count.

@@ -4,7 +4,7 @@
 
 [Award contents](research/index.html#award-contents) · Trace 3,962 direct items and 689 nested records to their slots, quantities and modifier references.
 
-[Payment records](research/index.html#payment-records) · Compare ten payment pairs and their bank recipients, including an enabled but unpaid example.
+[Payment records](research/index.html#payment-records) · Compare 25 payment pairs and nine recipient records, including 14 drone venues and the separate Top Fun 001 pair.
 
 [Availability evidence](research/index.html#availability-evidence) · Compare 585 award targets across 19 snapshots, including 208 clothing and accessory flags.
 

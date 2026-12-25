@@ -8,16 +8,16 @@
     "sha256": "410d232adfab0e0963091bab43f472e710a4a591e6e75725b041db17d3f1d6d1"
   },
   "CHANGELOG.md": {
-    "bytes": 10780,
-    "sha256": "3b6b4feb0d3f2b8023855a39fb6e9ad08b65d5ed968c5fe61c6196c981b15317"
+    "bytes": 11039,
+    "sha256": "40d4276b792c47772cce9ef469b74c71e8ff8c782c602305d320d856f8bf00a7"
   },
   "Hashmap.txt": {
     "bytes": 53239643,
     "sha256": "81a50840bc2c43a6c7622b23d48542608aa40c33aab6f8da6e1ae28bba9b8d08"
   },
   "README.md": {
-    "bytes": 6838,
-    "sha256": "3be94b74079aafa1efc2a52dfb17debb2268f98142bcee10f1e12e2244739d04"
+    "bytes": 6858,
+    "sha256": "1d22336ab85d7b89891c44e6dbe49505648683a773e882e283163e5b40e9b385"
   },
   "VERSION": {
     "bytes": 6,
@@ -3612,8 +3612,8 @@
     "sha256": "6c5ad5e026b8ba8246f283cdad32d70c1850b19b6dcfc7988034df4e090105a4"
   },
   "research/catalog.js": {
-    "bytes": 20720,
-    "sha256": "f384bdf3a0069bcbef36354a5ee4415b62a7538528d7e2f77f9ddbfeccf0872b"
+    "bytes": 20754,
+    "sha256": "a523a605fc7e1bc42688e99fb2508d5c50d4d1cdbffc86f75c4a888734408b60"
   },
   "research/catalogue-overlap.js": {
     "bytes": 1335,
@@ -3856,12 +3856,12 @@
     "sha256": "868cfd424b563cfdf30047ad63585a3741de43d74563b36b20e85d5ae746bc36"
   },
   "research/payment-records.js": {
-    "bytes": 2778,
-    "sha256": "b2d38354eec92897706cf202df5291afa5bf7ee4a4a488184e8d031cfdbce255"
+    "bytes": 5179,
+    "sha256": "93d13969450dfda12b74ea2a56719ecf38ad6acef9ccbfd0a22ad114843332b6"
   },
   "research/payment-records.tsv": {
-    "bytes": 2139,
-    "sha256": "058d4008104db44e6016654d703064a1d7acced87264a249007276d00a563878"
+    "bytes": 4090,
+    "sha256": "3ba1a5a4bf528b32b492d5787cb87107e31e25c72d1e3afcd44fdff2e36ad2c4"
   },
   "research/phone-cases.js": {
     "bytes": 5080,

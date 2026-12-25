@@ -9,6 +9,21 @@ wyman_kit_car_payment_enabled	43ed8f0a	40ef6512	69755627	63b8f275	2967b92f	bank_
 wyman_mamba_gt_payment_enabled	7ca58b33	231c17a1	48890ce5	08aeb9f9	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
 wyman_riata_classic_payment_enabled	63e41c9a	3ca65f46	3bb9df7b	82c96543	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
 wyman_transgressor_payment_enabled	7e625942	7317c23a	9ba5554a	15ac5dcf	2967b92f	bank_npc_wyman	16	0	3	0	3	c83ae766	48c58e62
+drone_racing_payment_001_enabled	52ad8bff	bb522bdb	5c5a6668	2e47957f	d16bd277	bank_npc_top_fun	19	0	0	0	4	c83ae766	48c58e62
+drone_racing_payment_ambrosia_enabled	6b63d7d3	47094af7	9ce55430	7279147f	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_balsero_enabled	e28d1316	fc2edb2c	a552fd60	9a50ead1	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_buckskin_swamp_enabled	1aa07f2e	a16902b2	1358049a	af0d730a	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_capri_enabled	3cab3fbd	c24a963e	ed34df7b	9b063829	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_dalton_island_enabled	ee8c3d1b	31da7953	0c363e31	a5250d21	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_downtown_enabled	0ba9e00f	490134e2	4fcc5af0	e3370cc1	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_draper_island_enabled	0af5ae57	f27f1787	b5266717	e330f024	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_hamlet_enabled	57c60a46	e70c60ac	97a92824	554848c9	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_millport_enabled	b2cd18ee	dac773b8	748f1d53	d32a951e	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_moreau_enabled	521b33a0	644a2f68	471e0e7b	0c75cb73	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_port_gellhorn_enabled	36cbac3a	062ff891	aeecbaee	ab15fe71	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_vice_beach_enabled	3da16596	42cf9475	ae68628e	2cfface1	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_waning_sands_enabled	69f01f38	d92ca95e	08625afc	97369f22	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
+drone_racing_payment_watson_bay_enabled	dc10b3e0	c6558264	3cbaa1d1	b55aa37a	d16bd277	bank_npc_top_fun	16	0	0	3	4	c83ae766	48c58e62
 Recipient record					0674a4ae	bank_npc_lucretia_law_group					3	c83ae766	48c58e62
 Recipient record					2967b92f	bank_npc_wyman					3	c83ae766	48c58e62
 Recipient record					46c1eb21	bank_npc_parole_officer					0		
